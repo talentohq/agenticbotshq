@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://agenticbotshq.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/setup.md</loc>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/llms.txt</loc>
+  </url>
+</urlset>

@@ -1,0 +1,29 @@
+service: agenticbotshq
+image: talentohq/agenticbotshq
+
+servers:
+  web:
+    - YOUR_SERVER_IP # Replace with your target server IP address
+
+proxy:
+  ssl: true
+  hosts:
+    - agenticbotshq.com
+    - www.agenticbotshq.com
+  app_port: 80
+  healthcheck:
+    path: /up
+    interval: 3
+    timeout: 3
+
+registry:
+  server: ghcr.io
+  username: talentohq # Or the GitHub username owning the PAT
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+
+builder:
+  arch: amd64 # Change to arm64 if deploying to an ARM server
+
+# ssh:
+#   user: root

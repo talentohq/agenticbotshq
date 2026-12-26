@@ -1,0 +1,30 @@
+# AgenticBotsHQ
+
+> CRM, invoicing, expenses, quotes, projects, booking calendars, documents, and time tracking — managed by your own AI bot in any language. Powered by TalentoHQ.
+
+## Product Summary
+- **Target audience:** Sole traders, freelancers, and micro businesses (<10 people) worldwide.
+- **Offer:** 14-day free trial (no credit card), then €10/month or €100/year flat.
+- **Model:** Tools only — bring your own AI bot (Grok Bot, Muse, Dots, Hermes, OpenClaw, or any AI bot). €0 AI credits, €0 usage charges, no built-in assistant.
+- **Supported currencies:** EUR, USD, GBP.
+- **Languages:** Landing pages ship in EN, ES, DE, FR, and IT; users can talk to their bot in any language worldwide.
+- **v1 scope:** CRM, sales invoicing (with unpaid/overdue lookups), expenses & purchases, quotes, projects & tasks, booking calendars, documents, and time tracking. HR modules are switched off; accounting reports are not in v1.
+- **Safety:** Every draft invoice previews exact server-calculated totals before saving, and issuing requires explicit owner confirmation.
+- **Attribution:** Powered by TalentoHQ.
+
+## Automated Setup for Bots
+- [Bot Setup Guide (/setup.md)](https://agenticbotshq.com/setup.md): Canonical English skill-style Markdown instructions covering TalentoHQ account creation, 6-digit email verification, automatic CLI (`talento`) or MCP (`https://mcp.talentohq.com/mcp`) setup, managed skill installation (`talento skill install`), OAuth approval, verification checks, and mandatory safety rules.
+
+## Localized Landing Pages
+- [English](https://agenticbotshq.com/)
+- [Español](https://agenticbotshq.com/es/)
+- [Deutsch](https://agenticbotshq.com/de/)
+- [Français](https://agenticbotshq.com/fr/)
+- [Italiano](https://agenticbotshq.com/it/)
+
+## Direct Signup
+- English: https://talentohq.com/signup-redirect?locale=en
+- Spanish: https://talentohq.com/signup-redirect?locale=es
+- German: https://talentohq.com/signup-redirect?locale=de
+- French: https://talentohq.com/signup-redirect?locale=fr
+- Italian: https://talentohq.com/signup-redirect?locale=it
