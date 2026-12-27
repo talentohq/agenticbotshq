@@ -11,7 +11,6 @@
 # Ignore bundler config.
 /.bundle
 *.swp
-*.png
 .mcp.json
 
 # kamal
@@ -37,7 +36,6 @@
 /storage/*
 !/storage/.keep
 
-/public/assets
 .byebug_history
 
 /lib/tasks/migration

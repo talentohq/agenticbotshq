@@ -3,7 +3,7 @@ image: talentohq/agenticbotshq
 
 servers:
   web:
-    - YOUR_SERVER_IP # Replace with your target server IP address
+    - 195.201.20.22
 
 proxy:
   ssl: true
