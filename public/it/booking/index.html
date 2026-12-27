@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendari di prenotazione e appuntamenti — AgenticBotsHQ</title>
+<meta name="description" content="Condividi link di prenotazione, controlla l’agenda e gestisci gli appuntamenti parlando con il tuo bot.">
+<link rel="canonical" href="https://agenticbotshq.com/it/booking/">
+<link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/">
+<link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/">
+<link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/booking/">
+<link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/booking/">
+<link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/booking/">
+<link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/booking/">
+<link rel="alternate" type="text/markdown" href="/setup.md" title="Automated bot setup guide">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgenticBotsHQ">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Calendari di prenotazione e appuntamenti — AgenticBotsHQ">
+<meta property="og:description" content="Condividi link di prenotazione, controlla l’agenda e gestisci gli appuntamenti parlando con il tuo bot.">
+<meta property="og:url" content="https://agenticbotshq.com/it/booking/">
+<meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@agenticbotshq">
+<meta name="twitter:title" content="Calendari di prenotazione e appuntamenti — AgenticBotsHQ">
+<meta name="twitter:description" content="Condividi link di prenotazione, controlla l’agenda e gestisci gli appuntamenti parlando con il tuo bot.">
+<meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/it/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+    <nav class="site-nav" aria-label="Navigazione principale">
+      <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menu</span>
+      </button>
+      <div id="site-menu" class="site-menu" popover="auto">
+        <ul class="nav-links">
+          <li class="nav-drop">
+            <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="modules-menu">Moduli
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="modules-menu" class="nav-drop-panel">
+              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Bozza, emissione e incassi</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Proposte da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e briefing</span></a></li><li><a href="/it/booking/" aria-current="page"><b>Prenotazioni</b><span>Appuntamenti e link di prenotazione</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Contratti e file dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Ore che diventano fattura</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/it/guide/">Guida</a></li>
+          <li><a href="/it/#pricing">Prezzi</a></li>
+          <li><a href="/setup/">Configurazione</a></li>
+        </ul>
+        <div class="menu-meta">
+          <ul class="langs" aria-label="Lingua">
+            <li><a href="/booking/" hreflang="en">EN</a></li>
+            <li><a href="/es/booking/" hreflang="es">ES</a></li>
+            <li><a href="/de/booking/" hreflang="de">DE</a></li>
+            <li><a href="/fr/booking/" hreflang="fr">FR</a></li>
+            <li><a href="/it/booking/" aria-current="page" hreflang="it">IT</a></li>
+          </ul>
+          <a class="btn btn-brand btn-sm menu-cta" href="https://talentohq.com/signup-redirect?locale=it">Prova gratuita</a>
+        </div>
+      </div>
+      <div class="header-langs"><ul class="langs" aria-label="Lingua">
+            <li><a href="/booking/" hreflang="en">EN</a></li>
+            <li><a href="/es/booking/" hreflang="es">ES</a></li>
+            <li><a href="/de/booking/" hreflang="de">DE</a></li>
+            <li><a href="/fr/booking/" hreflang="fr">FR</a></li>
+            <li><a href="/it/booking/" aria-current="page" hreflang="it">IT</a></li>
+          </ul></div>
+      <a class="btn btn-brand btn-sm header-cta" href="https://talentohq.com/signup-redirect?locale=it">Prova gratuita</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="mod-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="/it/">Home</a> · <span>Moduli</span> · <span>Prenotazioni</span></p>
+      <p class="label">Prenotazioni</p>
+      <h1>Il cliente sceglie un orario. Tu tieni l’agenda in una frase.</h1>
+      <p class="lede">Chiedi chi arriva domani, blocca una mattina o condividi un link di prenotazione. Il bot controlla il calendario al posto tuo.</p>
+      <div class="mod-hero-actions">
+        <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=it">Inizia la prova di 14 giorni</a>
+        <a class="btn btn-soft" href="/it/guide/">Guida</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="mod-intro">
+    <div class="wrap mod-intro-grid">
+      <article class="mod-panel">
+        <h2>Cosa ti toglie di dosso</h2>
+        <p>Imposti gli orari in cui si può prenotare. Il bot può elencare gli appuntamenti, aggiungere una visita o dirti se giovedì pomeriggio è libero.</p>
+      </article>
+      <article class="mod-panel soft">
+        <h2>Il mal di testa quotidiano</h2>
+        <p>Messaggi avanti e indietro per trovare uno slot. Doppia prenotazione. Un’agenda di carta che non è mai in borsa quando chiama un cliente.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Tu dici → Il tuo bot</p>
+        <h2>Prenotazioni</h2>
+      </div>
+      <div class="talk-grid">
+        <article class="talk-card">
+          <p class="talk-kicker">Consulente · oggi</p>
+          <div class="chat">
+            <p class="msg you">Chi vedo oggi?</p>
+            <div class="msg bot">Due appuntamenti. Marta alle 10:00, poi una chiamata conoscitiva con Owen alle 15:30.
+              <div class="reply-card"><strong>Oggi</strong><ul><li><span>10:00</span><span>Marta Ruiz · studio</span></li><li><span>15:30</span><span>Owen Blake · videochiamata</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-booking-1">Chi vedo oggi?</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-1" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Studio · bloccare</p>
+          <div class="chat">
+            <p class="msg you">Blocca martedì mattina. Sono in shooting.</p>
+            <div class="msg bot">Martedì mattina è bloccato. Quegli orari non compariranno nel link di prenotazione.
+              <div class="reply-card"><strong>Martedì</strong><ul><li><span>Mattina</span><span>Bloccata · shooting</span></li><li><span>Pomeriggio</span><span>Ancora libero</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-booking-2">Blocca martedì mattina.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-2" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Artigiano · nuova visita</p>
+          <div class="chat">
+            <p class="msg you">Prenota un sopralluogo con García giovedì alle 9.</p>
+            <div class="msg bot">Giovedì alle 9:00 è libero. Ho preparato la visita. Conferma e la salvo.
+              <div class="reply-card"><strong>Appuntamento in bozza</strong><ul><li><span>Cliente</span><span>García</span></li><li><span>Quando</span><span>Giovedì 9:00</span></li><li><span>Tipo</span><span>Sopralluogo</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-booking-3">Prenota un sopralluogo con García giovedì alle 9.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-3" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Freelance · link</p>
+          <div class="chat">
+            <p class="msg you">Dammi il link di prenotazione per le chiamate introduttive da 30 minuti.</p>
+            <div class="msg bot">Ecco il link delle chiamate introduttive. Puoi incollarlo in una email o sul sito.
+              <div class="reply-card"><strong>Link di prenotazione</strong><ul><li><span>Durata</span><span>30 minuti</span></li><li><span>Nome</span><span>Chiamata introduttiva</span></li><li><span>Stato</span><span>Attivo</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-booking-4">Dammi il link di prenotazione per le chiamate da 30 minuti.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-4" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Ditta individuale · slot libero</p>
+          <div class="chat">
+            <p class="msg you">Venerdì pomeriggio è libero?</p>
+            <div class="msg bot">Venerdì dalle 14:00 è libero. La mattina c’è la revisione Blake.
+              <div class="reply-card"><strong>Venerdì</strong><ul><li><span>10:00</span><span>Revisione Blake</span></li><li><span>14:00–17:00</span><span>Libero</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-booking-5">Venerdì pomeriggio è libero?</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-5" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Microimpresa · spostare</p>
+          <div class="chat">
+            <p class="msg you">Sposta Marta a mercoledì alle 11. Ha chiesto di cambiare.</p>
+            <div class="msg bot">Modifica preparata: Marta da martedì 10:00 a mercoledì 11:00. Conferma e aggiorno.
+              <div class="reply-card"><strong>Cambio appuntamento</strong><ul><li><span>Prima</span><span>Martedì 10:00</span></li><li><span>Ora</span><span>Mercoledì 11:00</span></li><li><span>Stato</span><span>In attesa di te</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-booking-6">Sposta Marta a mercoledì alle 11.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-6" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Si collega a</p>
+        <h2>Come le prenotazioni si collegano al resto dell’attività</h2>
+      </div>
+      <ol class="flow-strip">
+          <li><h3>Conosci la persona</h3><p>Gli appuntamenti restano sulla scheda cliente.</p><a href="/it/crm/">Apri il CRM</a></li>
+          <li><h3>Una visita diventa lavoro</h3><p>Un lavoro prenotato può aprire attività e una scadenza.</p><a href="/it/projects/">Apri i progetti</a></li>
+          <li><h3>Poi fatturi il tempo</h3><p>Le ore della visita possono diventare una fattura.</p><a href="/it/time-tracking/">Apri la registrazione ore</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="control-callout">
+        <div>
+          <p class="label">Il controllo resta tuo</p>
+          <h2>Il controllo resta tuo</h2>
+          <p>Il bot può controllare l’agenda e preparare una modifica. Non sposta né cancella l’appuntamento di un cliente finché non confermi.</p>
+          <ul class="ticks"><li>Le nuove visite si mostrano prima di essere salvate</li><li>Il tempo bloccato resta bloccato finché non lo riapri</li><li>I clienti vedono solo gli orari che offri tu</li></ul>
+        </div>
+        <div class="guard">
+          <span class="lock">Il controllo resta tuo</span>
+          <p class="msg bot">Due appuntamenti. Marta alle 10:00, poi una chiamata conoscitiva con Owen alle 15:30.</p>
+          <div class="reply-card"><strong>Oggi</strong>
+            <ul><li><span>10:00</span><span>Marta Ruiz · studio</span></li><li><span>15:30</span><span>Owen Blake · videochiamata</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Si collega a</p>
+        <h2>Si collega a</h2>
+      </div>
+      <div class="related-grid">
+          <a class="related-card" href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a>
+          <a class="related-card" href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e briefing</span></a>
+          <a class="related-card" href="/it/time-tracking/"><b>Registrazione ore</b><span>Ore che diventano fattura</span></a>
+          <a class="related-card" href="/it/guide/"><b>Guida</b><span>Nuovo con i bot di IA? Leggi la guida per principianti</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-cta">
+    <div class="wrap">
+      <div class="final-card">
+        <h2>Inizia la prova di 14 giorni</h2>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Il tuo bot crea l'account, ti fa poche domande brevi e lo adatta alla tua attività.</p>
+        <div class="prompt">
+          <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
+          <code id="prompt-booking">Configura il mio account AgenticBotsHQ e adattalo alla mia attività usando https://agenticbotshq.com/setup.md</code>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="prompt-booking" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia per il mio bot</button>
+            <span class="tip" role="status"></span>
+          </span>
+        </div>
+        <p style="margin:1.2rem 0 0;color:#efeaff">14 giorni di prova, senza carta. Poi 10 €/mese o 100 €/anno. Solo strumenti: il bot lo porti tu.</p>
+        <a class="btn btn-soft" href="https://talentohq.com/signup-redirect?locale=it">Inizia la prova di 14 giorni</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="brand" href="/it/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+          <p>CRM, fatturazione e gestione dell'attività, affidati al tuo bot di IA.</p>
+        </div>
+        <nav class="footer-col" aria-label="Moduli">
+          <h2>Moduli</h2>
+          <ul>
+          <li><a href="/it/crm/">CRM</a></li>
+          <li><a href="/it/invoicing/">Fatturazione</a></li>
+          <li><a href="/it/expenses/">Spese</a></li>
+          <li><a href="/it/quotes/">Preventivi</a></li>
+          <li><a href="/it/projects/">Progetti</a></li>
+          <li><a href="/it/booking/">Prenotazioni</a></li>
+          <li><a href="/it/documents/">Documenti</a></li>
+          <li><a href="/it/time-tracking/">Registrazione ore</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Impara">
+          <h2>Impara</h2>
+          <ul>
+            <li><a href="/it/guide/">Guida</a></li>
+            <li><a href="/setup/">Configurazione</a></li>
+            <li><a href="/setup.md">/setup.md</a></li>
+            <li><a href="/llms.txt">/llms.txt</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Fiducia">
+          <h2>Fiducia</h2>
+          <ul>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Termini</a></li>
+            <li><a href="/support/">Supporto</a></li>
+            <li><a href="/security/">Sicurezza</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <ul class="footer-langs" aria-label="Lingua">
+            <li><a href="/booking/" hreflang="en">EN</a></li>
+            <li><a href="/es/booking/" hreflang="es">ES</a></li>
+            <li><a href="/de/booking/" hreflang="de">DE</a></li>
+            <li><a href="/fr/booking/" hreflang="fr">FR</a></li>
+            <li><a href="/it/booking/" aria-current="page" hreflang="it">IT</a></li>
+          </ul>
+      <span class="powered">Powered by <b>TalentoHQ</b></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

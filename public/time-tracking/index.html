@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time tracking — AgenticBotsHQ</title>
+<meta name="description" content="Clock in, log hours against clients and projects, and turn worked time into invoices by talking to your bot.">
+<link rel="canonical" href="https://agenticbotshq.com/time-tracking/">
+<link rel="alternate" hreflang="en" href="https://agenticbotshq.com/time-tracking/">
+<link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/time-tracking/">
+<link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/time-tracking/">
+<link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/time-tracking/">
+<link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/time-tracking/">
+<link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/time-tracking/">
+<link rel="alternate" type="text/markdown" href="/setup.md" title="Automated bot setup guide">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgenticBotsHQ">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Time tracking — AgenticBotsHQ">
+<meta property="og:description" content="Clock in, log hours against clients and projects, and turn worked time into invoices by talking to your bot.">
+<meta property="og:url" content="https://agenticbotshq.com/time-tracking/">
+<meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@agenticbotshq">
+<meta name="twitter:title" content="Time tracking — AgenticBotsHQ">
+<meta name="twitter:description" content="Clock in, log hours against clients and projects, and turn worked time into invoices by talking to your bot.">
+<meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+    <nav class="site-nav" aria-label="Main">
+      <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menu</span>
+      </button>
+      <div id="site-menu" class="site-menu" popover="auto">
+        <ul class="nav-links">
+          <li class="nav-drop">
+            <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="modules-menu">Modules
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="modules-menu" class="nav-drop-panel">
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Draft, issue and chase payments</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Proposals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and booking links</span></a></li><li><a href="/documents/"><b>Documents</b><span>Find contracts and files in chat</span></a></li><li><a href="/time-tracking/" aria-current="page"><b>Time tracking</b><span>Hours that can become invoices</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/guide/">Guide</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/setup/">Setup</a></li>
+        </ul>
+        <div class="menu-meta">
+          <ul class="langs" aria-label="Languages">
+            <li><a href="/time-tracking/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/time-tracking/" hreflang="es">ES</a></li>
+            <li><a href="/de/time-tracking/" hreflang="de">DE</a></li>
+            <li><a href="/fr/time-tracking/" hreflang="fr">FR</a></li>
+            <li><a href="/it/time-tracking/" hreflang="it">IT</a></li>
+          </ul>
+          <a class="btn btn-brand btn-sm menu-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
+        </div>
+      </div>
+      <div class="header-langs"><ul class="langs" aria-label="Languages">
+            <li><a href="/time-tracking/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/time-tracking/" hreflang="es">ES</a></li>
+            <li><a href="/de/time-tracking/" hreflang="de">DE</a></li>
+            <li><a href="/fr/time-tracking/" hreflang="fr">FR</a></li>
+            <li><a href="/it/time-tracking/" hreflang="it">IT</a></li>
+          </ul></div>
+      <a class="btn btn-brand btn-sm header-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="mod-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="/">Home</a> · <span>Modules</span> · <span>Time tracking</span></p>
+      <p class="label">Time tracking</p>
+      <h1>Log the hours while you still remember them.</h1>
+      <p class="lede">Say “3 hours on Acme today.” Your bot records it. At the end of the week those hours can become a draft invoice.</p>
+      <div class="mod-hero-actions">
+        <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=en">Start 14-day free trial</a>
+        <a class="btn btn-soft" href="/guide/">Guide</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="mod-intro">
+    <div class="wrap mod-intro-grid">
+      <article class="mod-panel">
+        <h2>What this takes off your plate</h2>
+        <p>You clock in, add a block of time, or ask how many hours a client used this month. When you are ready, the same hours can feed a draft invoice.</p>
+      </article>
+      <article class="mod-panel soft">
+        <h2>The daily headache</h2>
+        <p>Friday arrives and the week is a blur. Hours get guessed. Unbilled time is money you already earned.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">You say → Your bot</p>
+        <h2>Time tracking</h2>
+      </div>
+      <div class="talk-grid">
+        <article class="talk-card">
+          <p class="talk-kicker">Freelancer · end of day</p>
+          <div class="chat">
+            <p class="msg you">Log 3 hours on Acme today for homepage design.</p>
+            <div class="msg bot">Logged 3 hours on Acme, homepage design, today.
+              <div class="reply-card"><strong>Time entry</strong><ul><li><span>Client</span><span>Acme</span></li><li><span>Hours</span><span>3.0</span></li><li><span>Note</span><span>Homepage design</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-time-tracking-1">Log 3 hours on Acme today for homepage design.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-1" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Consultant · clock in</p>
+          <div class="chat">
+            <p class="msg you">Clock me in on the Nórdico workshop.</p>
+            <div class="msg bot">Clocked in on Nórdico workshop. Tell me when to clock out.
+              <div class="reply-card"><strong>Clocked in</strong><ul><li><span>Project</span><span>Nórdico workshop</span></li><li><span>Started</span><span>Now</span></li><li><span>Status</span><span>Running</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-time-tracking-2">Clock me in on the Nórdico workshop.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-2" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Studio · week total</p>
+          <div class="chat">
+            <p class="msg you">How many hours did we log for Acme this week?</p>
+            <div class="msg bot">11.5 hours on Acme this week, across design and review.
+              <div class="reply-card"><strong>Acme · this week</strong><ul><li><span>Design</span><span>8.0 h</span></li><li><span>Review</span><span>3.5 h</span></li><li><span>Total</span><span>11.5 h</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-time-tracking-3">How many hours did we log for Acme this week?</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-3" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Trades · site day</p>
+          <div class="chat">
+            <p class="msg you">I was on the García site from 8 to 2, with a 30-minute break.</p>
+            <div class="msg bot">Logged 5.5 hours on García kitchen for today.
+              <div class="reply-card"><strong>García kitchen</strong><ul><li><span>On site</span><span>8:00–14:00</span></li><li><span>Break</span><span>30 min</span></li><li><span>Logged</span><span>5.5 h</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-time-tracking-4">Log García site time from 8 to 2 with a 30-minute break.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-4" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Sole trader · unbilled</p>
+          <div class="chat">
+            <p class="msg you">Which hours have not been invoiced yet?</p>
+            <div class="msg bot">18 unbilled hours. Most of them are Acme and Lena Vogel.
+              <div class="reply-card"><strong>Unbilled hours</strong><ul><li><span>Acme</span><span>11.5 h</span></li><li><span>Lena Vogel</span><span>4.0 h</span></li><li><span>Marta Ruiz</span><span>2.5 h</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-time-tracking-5">Which hours have not been invoiced yet?</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-5" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Micro business · to invoice</p>
+          <div class="chat">
+            <p class="msg you">Turn this week’s Acme hours into a draft invoice.</p>
+            <div class="msg bot">Draft ready from 11.5 hours. Check the totals before anything is issued.
+              <div class="reply-card"><strong>Draft invoice from hours</strong><ul><li><span>Acme · 11.5 h</span><span>€690.00</span></li><li><span>VAT 21%</span><span>€144.90</span></li><li><span>Total</span><span>€834.90</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-time-tracking-6">Turn this week&#x27;s Acme hours into a draft invoice.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-6" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Works with</p>
+        <h2>How time tracking connects with the rest of the business</h2>
+      </div>
+      <ol class="flow-strip">
+          <li><h3>Hours sit on the job</h3><p>Time is logged against the project and client.</p><a href="/projects/">Open Projects</a></li>
+          <li><h3>Hours become a bill</h3><p>Unbilled time turns into a draft invoice.</p><a href="/invoicing/">Open Invoicing</a></li>
+          <li><h3>Then you follow up</h3><p>Unpaid checks start from the invoice you issued.</p><a href="/crm/">Open CRM</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="control-callout">
+        <div>
+          <p class="label">You stay in control</p>
+          <h2>You stay in control</h2>
+          <p>Logged hours stay a record until you ask for an invoice. The draft still shows exact totals, and issuing waits for your confirmation.</p>
+          <ul class="ticks"><li>You can correct a time entry before it is billed</li><li>Invoice drafts from hours still need your check</li><li>Nothing is issued without your say-so</li></ul>
+        </div>
+        <div class="guard">
+          <span class="lock">You stay in control</span>
+          <p class="msg bot">Logged 3 hours on Acme, homepage design, today.</p>
+          <div class="reply-card"><strong>Time entry</strong>
+            <ul><li><span>Client</span><span>Acme</span></li><li><span>Hours</span><span>3.0</span></li><li><span>Note</span><span>Homepage design</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Works with</p>
+        <h2>Works with</h2>
+      </div>
+      <div class="related-grid">
+          <a class="related-card" href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a>
+          <a class="related-card" href="/invoicing/"><b>Invoicing</b><span>Draft, issue and chase payments</span></a>
+          <a class="related-card" href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a>
+          <a class="related-card" href="/guide/"><b>Guide</b><span>New to AI bots? Read the beginner's guide</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-cta">
+    <div class="wrap">
+      <div class="final-card">
+        <h2>Start 14-day free trial</h2>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Your bot will create the account, then ask a few short questions and tailor the workspace to your business.</p>
+        <div class="prompt">
+          <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
+          <code id="prompt-time-tracking">Set up my AgenticBotsHQ account and tailor it to my business using https://agenticbotshq.com/setup.md</code>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="prompt-time-tracking" data-copied-label="Copied" data-failed-label="Copy failed">Copy for my bot</button>
+            <span class="tip" role="status"></span>
+          </span>
+        </div>
+        <p style="margin:1.2rem 0 0;color:#efeaff">14-day free trial, no credit card. Then €10/month or €100/year. Tools only — bring your own bot.</p>
+        <a class="btn btn-soft" href="https://talentohq.com/signup-redirect?locale=en">Start 14-day free trial</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+          <p>CRM, invoicing and business admin, run by your own AI bot.</p>
+        </div>
+        <nav class="footer-col" aria-label="Modules">
+          <h2>Modules</h2>
+          <ul>
+          <li><a href="/crm/">CRM</a></li>
+          <li><a href="/invoicing/">Invoicing</a></li>
+          <li><a href="/expenses/">Expenses</a></li>
+          <li><a href="/quotes/">Quotes</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/documents/">Documents</a></li>
+          <li><a href="/time-tracking/">Time tracking</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Learn">
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="/guide/">Guide</a></li>
+            <li><a href="/setup/">Setup</a></li>
+            <li><a href="/setup.md">/setup.md</a></li>
+            <li><a href="/llms.txt">/llms.txt</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Trust">
+          <h2>Trust</h2>
+          <ul>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+            <li><a href="/support/">Support</a></li>
+            <li><a href="/security/">Security</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <ul class="footer-langs" aria-label="Languages">
+            <li><a href="/time-tracking/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/time-tracking/" hreflang="es">ES</a></li>
+            <li><a href="/de/time-tracking/" hreflang="de">DE</a></li>
+            <li><a href="/fr/time-tracking/" hreflang="fr">FR</a></li>
+            <li><a href="/it/time-tracking/" hreflang="it">IT</a></li>
+          </ul>
+      <span class="powered">Powered by <b>TalentoHQ</b></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

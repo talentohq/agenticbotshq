@@ -66,10 +66,9 @@
     });
   }
 
-  // Responsive navigation popover sync
   const menu = document.getElementById('site-menu');
+  const wideQuery = window.matchMedia('(min-width: 961px)');
   if (menu) {
-    const wideQuery = window.matchMedia('(min-width: 961px)');
     const syncMenu = () => {
       if (wideQuery.matches) {
         menu.removeAttribute('popover');
@@ -88,7 +87,41 @@
     });
   }
 
-  // Monthly / yearly billing fallback for browsers without :has()
+  const drops = [...document.querySelectorAll('.nav-drop')];
+  function setDrop(drop, open) {
+    drop.classList.toggle('is-open', open);
+    const button = drop.querySelector('.nav-drop-btn');
+    if (button) button.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  function closeDrops(except) {
+    drops.forEach((drop) => {
+      if (drop !== except) setDrop(drop, false);
+    });
+  }
+  drops.forEach((drop) => {
+    const button = drop.querySelector('.nav-drop-btn');
+    if (!button) return;
+    button.addEventListener('click', (event) => {
+      event.preventDefault();
+      const open = !drop.classList.contains('is-open');
+      closeDrops(drop);
+      setDrop(drop, open);
+    });
+    drop.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        setDrop(drop, false);
+        button.focus();
+      }
+    });
+  });
+  document.addEventListener('click', (event) => {
+    if (!event.target.closest('.nav-drop')) closeDrops();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeDrops();
+  });
+  wideQuery.addEventListener('change', () => closeDrops());
+
   const pricingSection = document.querySelector('.pricing');
   if (pricingSection) {
     pricingSection.addEventListener('change', (event) => {

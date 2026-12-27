@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expenses and suppliers — AgenticBotsHQ</title>
+<meta name="description" content="Log expenses, purchase invoices and orders, and keep suppliers organised by talking to your bot. Built for freelancers and micro businesses.">
+<link rel="canonical" href="https://agenticbotshq.com/expenses/">
+<link rel="alternate" hreflang="en" href="https://agenticbotshq.com/expenses/">
+<link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/expenses/">
+<link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/expenses/">
+<link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/expenses/">
+<link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/expenses/">
+<link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/expenses/">
+<link rel="alternate" type="text/markdown" href="/setup.md" title="Automated bot setup guide">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgenticBotsHQ">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Expenses and suppliers — AgenticBotsHQ">
+<meta property="og:description" content="Log expenses, purchase invoices and orders, and keep suppliers organised by talking to your bot. Built for freelancers and micro businesses.">
+<meta property="og:url" content="https://agenticbotshq.com/expenses/">
+<meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@agenticbotshq">
+<meta name="twitter:title" content="Expenses and suppliers — AgenticBotsHQ">
+<meta name="twitter:description" content="Log expenses, purchase invoices and orders, and keep suppliers organised by talking to your bot. Built for freelancers and micro businesses.">
+<meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+    <nav class="site-nav" aria-label="Main">
+      <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menu</span>
+      </button>
+      <div id="site-menu" class="site-menu" popover="auto">
+        <ul class="nav-links">
+          <li class="nav-drop">
+            <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="modules-menu">Modules
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="modules-menu" class="nav-drop-panel">
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Draft, issue and chase payments</span></a></li><li><a href="/expenses/" aria-current="page"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Proposals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and booking links</span></a></li><li><a href="/documents/"><b>Documents</b><span>Find contracts and files in chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Hours that can become invoices</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/guide/">Guide</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/setup/">Setup</a></li>
+        </ul>
+        <div class="menu-meta">
+          <ul class="langs" aria-label="Languages">
+            <li><a href="/expenses/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/expenses/" hreflang="es">ES</a></li>
+            <li><a href="/de/expenses/" hreflang="de">DE</a></li>
+            <li><a href="/fr/expenses/" hreflang="fr">FR</a></li>
+            <li><a href="/it/expenses/" hreflang="it">IT</a></li>
+          </ul>
+          <a class="btn btn-brand btn-sm menu-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
+        </div>
+      </div>
+      <div class="header-langs"><ul class="langs" aria-label="Languages">
+            <li><a href="/expenses/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/expenses/" hreflang="es">ES</a></li>
+            <li><a href="/de/expenses/" hreflang="de">DE</a></li>
+            <li><a href="/fr/expenses/" hreflang="fr">FR</a></li>
+            <li><a href="/it/expenses/" hreflang="it">IT</a></li>
+          </ul></div>
+      <a class="btn btn-brand btn-sm header-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="mod-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="/">Home</a> · <span>Modules</span> · <span>Expenses</span></p>
+      <p class="label">Expenses &amp; suppliers</p>
+      <h1>Log the receipt while it is still in your pocket.</h1>
+      <p class="lede">A train ticket, a supplier bill, a new parts order — tell your bot in one line and it files the expense.</p>
+      <div class="mod-hero-actions">
+        <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=en">Start 14-day free trial</a>
+        <a class="btn btn-soft" href="/guide/">Guide</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="mod-intro">
+    <div class="wrap mod-intro-grid">
+      <article class="mod-panel">
+        <h2>What this takes off your plate</h2>
+        <p>You mention what you paid, who you paid, and why. Your bot records the expense, keeps the supplier, and can find the bill later when you need it.</p>
+      </article>
+      <article class="mod-panel soft">
+        <h2>The daily headache</h2>
+        <p>Receipts fade in a wallet. Supplier invoices sit in email. At the end of the month you cannot remember which card paid for the software.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">You say → Your bot</p>
+        <h2>Expenses &amp; suppliers</h2>
+      </div>
+      <div class="talk-grid">
+        <article class="talk-card">
+          <p class="talk-kicker">Consultant · travel</p>
+          <div class="chat">
+            <p class="msg you">Log a €38.60 train ticket to Manchester for the Acme workshop.</p>
+            <div class="msg bot">Expense saved. €38.60, rail, tagged to the Acme workshop.
+              <div class="reply-card"><strong>Expense · rail</strong><ul><li><span>Amount</span><span>€38.60</span></li><li><span>Supplier</span><span>Trainline</span></li><li><span>Project</span><span>Acme workshop</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-expenses-1">Log a €38.60 train ticket for the Acme workshop.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-expenses-1" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Studio · software</p>
+          <div class="chat">
+            <p class="msg you">The design tool renewed today, €14.99 on the business card.</p>
+            <div class="msg bot">Logged the renewal. I used the supplier already on file.
+              <div class="reply-card"><strong>Expense · software</strong><ul><li><span>Amount</span><span>€14.99</span></li><li><span>Supplier</span><span>Design tool</span></li><li><span>Paid with</span><span>Business card</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-expenses-2">Log the €14.99 design tool renewal.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-expenses-2" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Trades · supplier bill</p>
+          <div class="chat">
+            <p class="msg you">Add the timber invoice from Oak &amp; Pine, €246.80, due Friday.</p>
+            <div class="msg bot">Purchase invoice saved. Oak &amp; Pine, €246.80, due Friday. I have not marked it paid.
+              <div class="reply-card"><strong>Purchase invoice</strong><ul><li><span>Supplier</span><span>Oak &amp; Pine</span></li><li><span>Amount</span><span>€246.80</span></li><li><span>Due</span><span>Friday</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-expenses-3">Add the Oak &amp; Pine timber invoice for €246.80.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-expenses-3" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Sole trader · new supplier</p>
+          <div class="chat">
+            <p class="msg you">Add BrightPrint as a supplier. They print our flyers.</p>
+            <div class="msg bot">BrightPrint is saved as a supplier. I can attach their next bill to this record.
+              <div class="reply-card"><strong>Supplier</strong><ul><li><span>Name</span><span>BrightPrint</span></li><li><span>What they do</span><span>Flyer printing</span></li><li><span>Status</span><span>Active</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-expenses-4">Add BrightPrint as a supplier.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-expenses-4" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Micro business · order</p>
+          <div class="chat">
+            <p class="msg you">Create a purchase order for 200 business cards from BrightPrint.</p>
+            <div class="msg bot">Draft order ready. Check the quantity and supplier before I save it.
+              <div class="reply-card"><strong>Purchase order · draft</strong><ul><li><span>Supplier</span><span>BrightPrint</span></li><li><span>Item</span><span>200 business cards</span></li><li><span>Status</span><span>Waiting for you</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-expenses-5">Draft a purchase order for 200 business cards from BrightPrint.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-expenses-5" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Freelancer · find a bill</p>
+          <div class="chat">
+            <p class="msg you">Find last month’s phone bill.</p>
+            <div class="msg bot">Found it. €42.10 from City Mobile, logged on 3 March.
+              <div class="reply-card"><strong>Phone bill</strong><ul><li><span>Supplier</span><span>City Mobile</span></li><li><span>Amount</span><span>€42.10</span></li><li><span>Date</span><span>3 March</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-expenses-6">Find last month&#x27;s phone bill.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-expenses-6" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Works with</p>
+        <h2>How expenses connect with the rest of the business</h2>
+      </div>
+      <ol class="flow-strip">
+          <li><h3>A job has costs</h3><p>Travel and materials can sit next to the project.</p><a href="/projects/">Open Projects</a></li>
+          <li><h3>Keep the paperwork</h3><p>The receipt or supplier PDF can be filed with the expense.</p><a href="/documents/">Open Documents</a></li>
+          <li><h3>Know the client work</h3><p>Billable costs stay tied to the client record.</p><a href="/crm/">Open CRM</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="control-callout">
+        <div>
+          <p class="label">You stay in control</p>
+          <h2>You stay in control</h2>
+          <p>Your bot records what you tell it. It does not mark a supplier bill as paid unless you say the money left the account.</p>
+          <ul class="ticks"><li>Draft purchase orders wait for your check</li><li>Supplier names come from records you already saved</li><li>You decide when a bill is paid</li></ul>
+        </div>
+        <div class="guard">
+          <span class="lock">rail</span>
+          <p class="msg bot">Expense saved. €38.60, rail, tagged to the Acme workshop.</p>
+          <div class="reply-card"><strong>Expense · rail</strong>
+            <ul><li><span>Amount</span><span>€38.60</span></li><li><span>Supplier</span><span>Trainline</span></li><li><span>Project</span><span>Acme workshop</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Works with</p>
+        <h2>Works with</h2>
+      </div>
+      <div class="related-grid">
+          <a class="related-card" href="/documents/"><b>Documents</b><span>Find contracts and files in chat</span></a>
+          <a class="related-card" href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a>
+          <a class="related-card" href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a>
+          <a class="related-card" href="/guide/"><b>Guide</b><span>New to AI bots? Read the beginner's guide</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-cta">
+    <div class="wrap">
+      <div class="final-card">
+        <h2>Start 14-day free trial</h2>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Your bot will create the account, then ask a few short questions and tailor the workspace to your business.</p>
+        <div class="prompt">
+          <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
+          <code id="prompt-expenses">Set up my AgenticBotsHQ account and tailor it to my business using https://agenticbotshq.com/setup.md</code>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="prompt-expenses" data-copied-label="Copied" data-failed-label="Copy failed">Copy for my bot</button>
+            <span class="tip" role="status"></span>
+          </span>
+        </div>
+        <p style="margin:1.2rem 0 0;color:#efeaff">14-day free trial, no credit card. Then €10/month or €100/year. Tools only — bring your own bot.</p>
+        <a class="btn btn-soft" href="https://talentohq.com/signup-redirect?locale=en">Start 14-day free trial</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+          <p>CRM, invoicing and business admin, run by your own AI bot.</p>
+        </div>
+        <nav class="footer-col" aria-label="Modules">
+          <h2>Modules</h2>
+          <ul>
+          <li><a href="/crm/">CRM</a></li>
+          <li><a href="/invoicing/">Invoicing</a></li>
+          <li><a href="/expenses/">Expenses</a></li>
+          <li><a href="/quotes/">Quotes</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/documents/">Documents</a></li>
+          <li><a href="/time-tracking/">Time tracking</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Learn">
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="/guide/">Guide</a></li>
+            <li><a href="/setup/">Setup</a></li>
+            <li><a href="/setup.md">/setup.md</a></li>
+            <li><a href="/llms.txt">/llms.txt</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Trust">
+          <h2>Trust</h2>
+          <ul>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+            <li><a href="/support/">Support</a></li>
+            <li><a href="/security/">Security</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <ul class="footer-langs" aria-label="Languages">
+            <li><a href="/expenses/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/expenses/" hreflang="es">ES</a></li>
+            <li><a href="/de/expenses/" hreflang="de">DE</a></li>
+            <li><a href="/fr/expenses/" hreflang="fr">FR</a></li>
+            <li><a href="/it/expenses/" hreflang="it">IT</a></li>
+          </ul>
+      <span class="powered">Powered by <b>TalentoHQ</b></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

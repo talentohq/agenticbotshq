@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facturación y cobros — AgenticBotsHQ</title>
+<meta name="description" content="Prepara facturas hablando, revisa los totales exactos, confirma antes de emitir, mira impagos y registra cobros con tu bot.">
+<link rel="canonical" href="https://agenticbotshq.com/es/invoicing/">
+<link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/">
+<link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/">
+<link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/invoicing/">
+<link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/invoicing/">
+<link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/invoicing/">
+<link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/invoicing/">
+<link rel="alternate" type="text/markdown" href="/setup.md" title="Automated bot setup guide">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgenticBotsHQ">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Facturación y cobros — AgenticBotsHQ">
+<meta property="og:description" content="Prepara facturas hablando, revisa los totales exactos, confirma antes de emitir, mira impagos y registra cobros con tu bot.">
+<meta property="og:url" content="https://agenticbotshq.com/es/invoicing/">
+<meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@agenticbotshq">
+<meta name="twitter:title" content="Facturación y cobros — AgenticBotsHQ">
+<meta name="twitter:description" content="Prepara facturas hablando, revisa los totales exactos, confirma antes de emitir, mira impagos y registra cobros con tu bot.">
+<meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/es/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+    <nav class="site-nav" aria-label="Principal">
+      <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menú</span>
+      </button>
+      <div id="site-menu" class="site-menu" popover="auto">
+        <ul class="nav-links">
+          <li class="nav-drop">
+            <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="modules-menu">Módulos
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="modules-menu" class="nav-drop-panel">
+              <li><a href="/es/crm/"><b>CRM</b><span>Clientes, contactos y seguimientos</span></a></li><li><a href="/es/invoicing/" aria-current="page"><b>Facturación</b><span>Borradores, emisión y cobros</span></a></li><li><a href="/es/expenses/"><b>Gastos</b><span>Tickets, facturas y proveedores</span></a></li><li><a href="/es/quotes/"><b>Presupuestos</b><span>Propuestas que pasan a factura</span></a></li><li><a href="/es/projects/"><b>Proyectos</b><span>Tareas, plazos y resumen del día</span></a></li><li><a href="/es/booking/"><b>Reservas</b><span>Citas y enlaces para reservar</span></a></li><li><a href="/es/documents/"><b>Documentos</b><span>Contratos y archivos por el chat</span></a></li><li><a href="/es/time-tracking/"><b>Control horario</b><span>Horas que pueden facturarse</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/es/guide/">Guía</a></li>
+          <li><a href="/es/#pricing">Precio</a></li>
+          <li><a href="/setup/">Configuración</a></li>
+        </ul>
+        <div class="menu-meta">
+          <ul class="langs" aria-label="Idioma">
+            <li><a href="/invoicing/" hreflang="en">EN</a></li>
+            <li><a href="/es/invoicing/" aria-current="page" hreflang="es">ES</a></li>
+            <li><a href="/de/invoicing/" hreflang="de">DE</a></li>
+            <li><a href="/fr/invoicing/" hreflang="fr">FR</a></li>
+            <li><a href="/it/invoicing/" hreflang="it">IT</a></li>
+          </ul>
+          <a class="btn btn-brand btn-sm menu-cta" href="https://talentohq.com/signup-redirect?locale=es">Probar gratis</a>
+        </div>
+      </div>
+      <div class="header-langs"><ul class="langs" aria-label="Idioma">
+            <li><a href="/invoicing/" hreflang="en">EN</a></li>
+            <li><a href="/es/invoicing/" aria-current="page" hreflang="es">ES</a></li>
+            <li><a href="/de/invoicing/" hreflang="de">DE</a></li>
+            <li><a href="/fr/invoicing/" hreflang="fr">FR</a></li>
+            <li><a href="/it/invoicing/" hreflang="it">IT</a></li>
+          </ul></div>
+      <a class="btn btn-brand btn-sm header-cta" href="https://talentohq.com/signup-redirect?locale=es">Probar gratis</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="mod-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="/es/">Inicio</a> · <span>Módulos</span> · <span>Facturación</span></p>
+      <p class="label">Facturación</p>
+      <h1>Dicta la factura en una frase. Emítela solo cuando tú lo digas.</h1>
+      <p class="lede">Dile a tu bot a quién facturar y por qué. Primero muestra los totales exactos. No se emite nada hasta que confirmas.</p>
+      <div class="mod-hero-actions">
+        <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=es">Empezar prueba de 14 días</a>
+        <a class="btn btn-soft" href="/es/guide/">Guía</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="mod-intro">
+    <div class="wrap mod-intro-grid">
+      <article class="mod-panel">
+        <h2>Qué te quita de encima</h2>
+        <p>Describes el trabajo con palabras normales. Tu bot prepara un borrador, muestra cada línea y el total, y espera. Luego puedes preguntar quién no ha pagado o registrar un cobro que acaba de llegar.</p>
+      </article>
+      <article class="mod-panel soft">
+        <h2>El dolor de cabeza diario</h2>
+        <p>Las tardes se van en plantillas. Los totales se copian dos veces. Las facturas vencidas se esconden en una carpeta hasta que falta caja.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Tú dices → Tu bot</p>
+        <h2>Facturación</h2>
+      </div>
+      <div class="talk-grid">
+        <article class="talk-card">
+          <p class="talk-kicker">Diseñadora freelance · borrador</p>
+          <div class="chat">
+            <p class="msg you">Factura a Marta las 6 horas de diseño de la semana pasada, a 45 € la hora.</p>
+            <div class="msg bot">Aquí tienes el borrador. Todavía no se ha guardado nada. Revisa los totales.
+              <div class="reply-card"><strong>INV-0046 · Marta Ruiz · Borrador</strong><ul><li><span>Diseño · 6 h × 45 €</span><span>270,00 €</span></li><li><span>IVA 21 %</span><span>56,70 €</span></li><li><span>Total</span><span>326,70 €</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-invoicing-1">Factura a Marta 6 horas de diseño a 45 € la hora.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-1" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Consultora · confirmar</p>
+          <div class="chat">
+            <p class="msg you">Está bien. Emítela.</p>
+            <div class="msg bot">Emitida. Marta debe ahora 980,10 € en 2 facturas. No la he enviado por correo hasta que me lo pediste.
+              <div class="reply-card"><strong>INV-0046 · Emitida</strong><ul><li><span>Cliente</span><span>Marta Ruiz</span></li><li><span>Total</span><span>326,70 €</span></li><li><span>Estado</span><span>Impagada · vence en 14 días</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-invoicing-2">Está bien. Emite la factura de Marta.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-2" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Estudio · impagos</p>
+          <div class="chat">
+            <p class="msg you">¿Quién no me ha pagado?</p>
+            <div class="msg bot">Quedan 1.853,40 € abiertos. Studio Nórdico lleva 12 días de retraso.
+              <div class="reply-card"><strong>Facturas impagadas</strong><ul><li><span>Studio Nórdico</span><span>1.210,00 € · 12 días tarde</span></li><li><span>Marta Ruiz</span><span>326,70 € · vence en 3 días</span></li><li><span>Total abierto</span><span>1.853,40 €</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-invoicing-3">¿Quién no me ha pagado?</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-3" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Oficio · vencidas</p>
+          <div class="chat">
+            <p class="msg you">¿Qué está vencido este mes?</p>
+            <div class="msg bot">Hay dos facturas vencidas. Puedo preparar un recordatorio amable y no lo enviaré hasta que me lo digas.
+              <div class="reply-card"><strong>Vencidas este mes</strong><ul><li><span>INV-0039 · Nórdico</span><span>12 días tarde</span></li><li><span>INV-0041 · Blake &amp; Co</span><span>4 días tarde</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-invoicing-4">¿Qué facturas están vencidas este mes?</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-4" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Autónoma · cobro</p>
+          <div class="chat">
+            <p class="msg you">Marta acaba de pagar la INV-0046 por transferencia.</p>
+            <div class="msg bot">Cobro registrado. La INV-0046 queda pagada. El saldo abierto de Marta es ahora 653,40 €.
+              <div class="reply-card"><strong>Cobro registrado</strong><ul><li><span>Factura</span><span>INV-0046</span></li><li><span>Importe</span><span>326,70 €</span></li><li><span>Estado</span><span>Pagada</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-invoicing-5">Registra el pago de Marta de la INV-0046.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-5" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+        <article class="talk-card">
+          <p class="talk-kicker">Microempresa · desde horas</p>
+          <div class="chat">
+            <p class="msg you">Factura a Acme las horas que apuntamos esta semana.</p>
+            <div class="msg bot">Borrador listo a partir de 11,5 horas. Revisa las líneas antes de que guarde nada.
+              <div class="reply-card"><strong>Borrador desde el control horario</strong><ul><li><span>Acme · 11,5 h</span><span>690,00 €</span></li><li><span>IVA 21 %</span><span>144,90 €</span></li><li><span>Total</span><span>834,90 €</span></li></ul></div>
+            </div>
+          </div>
+          <div class="prompt-chip">
+            <code id="talk-invoicing-6">Factura a Acme las horas de esta semana.</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Encaja con</p>
+        <h2>Cómo encaja la facturación con el resto del negocio</h2>
+      </div>
+      <ol class="flow-strip">
+          <li><h3>Las horas se vuelven factura</h3><p>El tiempo apuntado pasa a un borrador con totales exactos.</p><a href="/es/time-tracking/">Ver control horario</a></li>
+          <li><h3>Un sí se vuelve factura</h3><p>Un presupuesto aceptado puede convertirse en factura.</p><a href="/es/quotes/">Ver presupuestos</a></li>
+          <li><h3>Luego reclamas</h3><p>Los impagos y vencidos salen de las facturas que emitiste.</p><a href="/es/crm/">Ver CRM</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="control-callout">
+        <div>
+          <p class="label">Tú tienes el control</p>
+          <h2>Tú tienes el control</h2>
+          <p>Los borradores muestran los totales exactos antes de guardar nada. Emitir siempre espera tu confirmación. Tu bot no inventa datos de facturación ni números fiscales.</p>
+          <ul class="ticks"><li>Totales exactos a la vista antes de guardar</li><li>Tú confirmas antes de emitir</li><li>Los recordatorios se preparan y no se envían hasta que lo digas</li></ul>
+        </div>
+        <div class="guard">
+          <span class="lock">Borrador</span>
+          <p class="msg bot">Aquí tienes el borrador. Todavía no se ha guardado nada. Revisa los totales.</p>
+          <div class="reply-card"><strong>INV-0046 · Marta Ruiz · Borrador</strong>
+            <ul><li><span>Diseño · 6 h × 45 €</span><span>270,00 €</span></li><li><span>IVA 21 %</span><span>56,70 €</span></li><li><span>Total</span><span>326,70 €</span></li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Encaja con</p>
+        <h2>Encaja con</h2>
+      </div>
+      <div class="related-grid">
+          <a class="related-card" href="/es/time-tracking/"><b>Control horario</b><span>Horas que pueden facturarse</span></a>
+          <a class="related-card" href="/es/quotes/"><b>Presupuestos</b><span>Propuestas que pasan a factura</span></a>
+          <a class="related-card" href="/es/crm/"><b>CRM</b><span>Clientes, contactos y seguimientos</span></a>
+          <a class="related-card" href="/es/guide/"><b>Guía</b><span>¿Nuevo con los bots de IA? Lee la guía para empezar</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-cta">
+    <div class="wrap">
+      <div class="final-card">
+        <h2>Empezar prueba de 14 días</h2>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Tu bot creará la cuenta, te hará unas preguntas breves y la adaptará a tu negocio.</p>
+        <div class="prompt">
+          <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
+          <code id="prompt-invoicing">Configura mi cuenta de AgenticBotsHQ y adáptala a mi negocio usando https://agenticbotshq.com/setup.md</code>
+          <span class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="prompt-invoicing" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar para mi bot</button>
+            <span class="tip" role="status"></span>
+          </span>
+        </div>
+        <p style="margin:1.2rem 0 0;color:#efeaff">14 días de prueba, sin tarjeta. Después 10 €/mes o 100 €/año. Solo herramientas: tú traes tu bot.</p>
+        <a class="btn btn-soft" href="https://talentohq.com/signup-redirect?locale=es">Empezar prueba de 14 días</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="brand" href="/es/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+          <p>CRM, facturación y gestión del negocio, a cargo de tu propio bot de IA.</p>
+        </div>
+        <nav class="footer-col" aria-label="Módulos">
+          <h2>Módulos</h2>
+          <ul>
+          <li><a href="/es/crm/">CRM</a></li>
+          <li><a href="/es/invoicing/">Facturación</a></li>
+          <li><a href="/es/expenses/">Gastos</a></li>
+          <li><a href="/es/quotes/">Presupuestos</a></li>
+          <li><a href="/es/projects/">Proyectos</a></li>
+          <li><a href="/es/booking/">Reservas</a></li>
+          <li><a href="/es/documents/">Documentos</a></li>
+          <li><a href="/es/time-tracking/">Control horario</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Aprender">
+          <h2>Aprender</h2>
+          <ul>
+            <li><a href="/es/guide/">Guía</a></li>
+            <li><a href="/setup/">Configuración</a></li>
+            <li><a href="/setup.md">/setup.md</a></li>
+            <li><a href="/llms.txt">/llms.txt</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Confianza">
+          <h2>Confianza</h2>
+          <ul>
+            <li><a href="/privacy/">Privacidad</a></li>
+            <li><a href="/terms/">Términos</a></li>
+            <li><a href="/support/">Soporte</a></li>
+            <li><a href="/security/">Seguridad</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <ul class="footer-langs" aria-label="Idioma">
+            <li><a href="/invoicing/" hreflang="en">EN</a></li>
+            <li><a href="/es/invoicing/" aria-current="page" hreflang="es">ES</a></li>
+            <li><a href="/de/invoicing/" hreflang="de">DE</a></li>
+            <li><a href="/fr/invoicing/" hreflang="fr">FR</a></li>
+            <li><a href="/it/invoicing/" hreflang="it">IT</a></li>
+          </ul>
+      <span class="powered">Powered by <b>TalentoHQ</b></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

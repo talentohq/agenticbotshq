@@ -5,7 +5,11 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1] / "public"
+MODULES = ("crm", "invoicing", "expenses", "quotes", "projects", "booking", "documents", "time-tracking", "guide")
 CLEAN = {"/privacy", "/terms", "/support", "/security", "/setup"}
+CLEAN.update("/" + slug for slug in MODULES)
+for lang in ("es", "de", "fr", "it"):
+    CLEAN.update(f"/{lang}/{slug}" for slug in MODULES)
 
 
 class Handler(SimpleHTTPRequestHandler):

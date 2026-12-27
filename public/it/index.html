@@ -34,7 +34,6 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Vai al contenuto</a>
-
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/it/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
@@ -45,11 +44,16 @@
       </button>
       <div id="site-menu" class="site-menu" popover="auto">
         <ul class="nav-links">
-          <li><a href="#how">Come funziona</a></li>
-          <li><a href="#features">Funzioni</a></li>
-          <li><a href="#connect">Collegamento</a></li>
+          <li class="nav-drop">
+            <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="modules-menu">Moduli
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="modules-menu" class="nav-drop-panel">
+              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Bozza, emissione e incassi</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Proposte da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e briefing</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e link di prenotazione</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Contratti e file dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Ore che diventano fattura</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/it/guide/">Guida</a></li>
           <li><a href="#pricing">Prezzi</a></li>
-          <li><a href="#faq">FAQ</a></li>
           <li><a href="/setup/">Configurazione</a></li>
         </ul>
         <div class="menu-meta">
@@ -84,12 +88,13 @@
 
       <div class="prompt">
         <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
-        <code id="prompt-hero">Configura il mio account AgenticBotsHQ usando https://agenticbotshq.com/setup.md</code>
+        <code id="prompt-hero">Configura il mio account AgenticBotsHQ e adattalo alla mia attività usando https://agenticbotshq.com/setup.md</code>
         <span class="copy">
           <button type="button" class="copy-button" command="--copy" commandfor="prompt-hero" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia per il mio bot</button>
           <span class="tip" role="status"></span>
         </span>
       </div>
+      <p class="hero-sub" style="margin-top:0.9rem"><span>Il tuo bot crea l'account, ti fa poche domande brevi e lo adatta alla tua attività.</span></p>
       <div class="hero-sub">
         <span>Incollalo in Grok Bot, Codex, Claude Code o nel tuo assistente MCP</span>
         <span class="or">oppure</span>
@@ -167,16 +172,30 @@
         <p>Dal CRM alle ore, pronti dal primo giorno. Le risorse umane sono disattivate e i report contabili non fanno parte della v1.</p>
       </div>
       <div class="grid">
-        <article class="feat"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20c-.5-2.6-2-4.4-4-5.1"/></svg></div><h3>CRM</h3><p>Clienti, contatti e storico in un unico posto.</p><q>Aggiungi Lena Vogel come cliente</q></article>
-        <article class="feat"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h9l4 4v15H6z"/><path d="M14.5 2.5v4.5h4.5M9 12h7M9 16h5"/></svg></div><h3>Fatturazione attiva</h3><p>Bozza, anteprima ed emissione. Controlla subito le fatture non pagate o scadute.</p><q>Quali fatture sono scadute?</q></article>
-        <article class="feat"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5h14v19l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><h3>Spese e acquisti</h3><p>Ricevute e fatture fornitori registrate subito.</p><q>Registra un biglietto del treno di 38,60 €</q></article>
-        <article class="feat"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Preventivi</h3><p>Prepara preventivi e seguine lo stato.</p><q>Prepara un preventivo per Acme</q></article>
-        <article class="feat"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="3"/><path d="m7.5 12 3 3 6-6"/></svg></div><h3>Progetti e attività</h3><p>Progetti, attività e scadenze sempre in ordine.</p><q>Cosa scade venerdì?</q></article>
-        <article class="feat"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><h3>Calendari di prenotazione</h3><p>Appuntamenti e fasce orarie prenotabili dai clienti.</p><q>Blocca martedì mattina</q></article>
-        <article class="feat"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Documenti</h3><p>Contratti e file sempre facili da trovare.</p><q>Cerca il contratto Nórdico</q></article>
-        <article class="feat"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg></div><h3>Registrazione ore</h3><p>Ore registrate per cliente e progetto.</p><q>Segna 3 ore su Acme oggi</q></article>
+        <a class="feat" href="/it/crm/"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20c-.5-2.6-2-4.4-4-5.1"/></svg></div><h3>CRM</h3><p>Clienti, contatti e storico in un unico posto.</p><q>Aggiungi Lena Vogel come cliente</q><span class="feat-more">Scopri →</span></a>
+        <a class="feat" href="/it/invoicing/"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h9l4 4v15H6z"/><path d="M14.5 2.5v4.5h4.5M9 12h7M9 16h5"/></svg></div><h3>Fatturazione attiva</h3><p>Bozza, anteprima ed emissione. Controlla subito le fatture non pagate o scadute.</p><q>Quali fatture sono scadute?</q><span class="feat-more">Scopri →</span></a>
+        <a class="feat" href="/it/expenses/"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5h14v19l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><h3>Spese e acquisti</h3><p>Ricevute e fatture fornitori registrate subito.</p><q>Registra un biglietto del treno di 38,60 €</q><span class="feat-more">Scopri →</span></a>
+        <a class="feat" href="/it/quotes/"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Preventivi</h3><p>Prepara preventivi e seguine lo stato.</p><q>Prepara un preventivo per Acme</q><span class="feat-more">Scopri →</span></a>
+        <a class="feat" href="/it/projects/"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="3"/><path d="m7.5 12 3 3 6-6"/></svg></div><h3>Progetti e attività</h3><p>Progetti, attività e scadenze sempre in ordine.</p><q>Cosa scade venerdì?</q><span class="feat-more">Scopri →</span></a>
+        <a class="feat" href="/it/booking/"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><h3>Calendari di prenotazione</h3><p>Appuntamenti e fasce orarie prenotabili dai clienti.</p><q>Blocca martedì mattina</q><span class="feat-more">Scopri →</span></a>
+        <a class="feat" href="/it/documents/"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Documenti</h3><p>Contratti e file sempre facili da trovare.</p><q>Cerca il contratto Nórdico</q><span class="feat-more">Scopri →</span></a>
+        <a class="feat" href="/it/time-tracking/"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg></div><h3>Registrazione ore</h3><p>Ore registrate per cliente e progetto.</p><q>Segna 3 ore su Acme oggi</q><span class="feat-more">Scopri →</span></a>
       </div>
       <p class="scope">Pensato per freelance e microimprese. I moduli per le risorse umane sono disattivati e i report contabili non sono inclusi nella v1.</p>
+    </div>
+  </section>
+
+
+  <section class="guide-bridge">
+    <div class="wrap">
+      <div class="guide-bridge-card">
+        <div>
+          <p class="label">Nuovo con i bot di IA?</p>
+          <h2>Inizia dalla guida in linguaggio chiaro.</h2>
+          <p>Guarda com'è parlare con un bot di attività e 15 cose da chiedere nella prima settimana.</p>
+        </div>
+        <a class="btn btn-brand" href="/it/guide/">Leggi la guida per principianti</a>
+      </div>
     </div>
   </section>
 
@@ -356,7 +375,7 @@
         <h2>Il tuo bot è pronto per lavorare davvero.</h2>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
-          <code id="prompt-final">Configura il mio account AgenticBotsHQ usando https://agenticbotshq.com/setup.md</code>
+          <code id="prompt-final">Configura il mio account AgenticBotsHQ e adattalo alla mia attività usando https://agenticbotshq.com/setup.md</code>
           <span class="copy">
             <button type="button" class="copy-button" command="--copy" commandfor="prompt-final" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia per il mio bot</button>
             <span class="tip" role="status"></span>
@@ -371,19 +390,43 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
-      <div class="footer-brand">
-        <a class="brand" href="/it/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
-        <p>CRM, fatturazione e gestione dell'attività, affidati al tuo bot di IA.</p>
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="brand" href="/it/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+          <p>CRM, fatturazione e gestione dell'attività, affidati al tuo bot di IA.</p>
+        </div>
+        <nav class="footer-col" aria-label="Moduli">
+          <h2>Moduli</h2>
+          <ul>
+          <li><a href="/it/crm/">CRM</a></li>
+          <li><a href="/it/invoicing/">Fatturazione</a></li>
+          <li><a href="/it/expenses/">Spese</a></li>
+          <li><a href="/it/quotes/">Preventivi</a></li>
+          <li><a href="/it/projects/">Progetti</a></li>
+          <li><a href="/it/booking/">Prenotazioni</a></li>
+          <li><a href="/it/documents/">Documenti</a></li>
+          <li><a href="/it/time-tracking/">Registrazione ore</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Impara">
+          <h2>Impara</h2>
+          <ul>
+            <li><a href="/it/guide/">Guida</a></li>
+            <li><a href="/setup/">Configurazione</a></li>
+            <li><a href="/setup.md">/setup.md</a></li>
+            <li><a href="/llms.txt">/llms.txt</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Fiducia">
+          <h2>Fiducia</h2>
+          <ul>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Termini</a></li>
+            <li><a href="/support/">Supporto</a></li>
+            <li><a href="/security/">Sicurezza</a></li>
+          </ul>
+        </nav>
       </div>
-      <nav aria-label="Configurazione">
-        <a href="/setup/">Configurazione</a>
-        <a href="/setup.md">/setup.md</a>
-        <a href="/llms.txt">/llms.txt</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Termini</a>
-        <a href="/support/">Supporto</a>
-        <a href="/security/">Sicurezza</a>
-      </nav>
     </div>
     <div class="footer-bottom">
       <ul class="footer-langs" aria-label="Lingua">
