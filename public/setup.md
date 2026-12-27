@@ -2,6 +2,8 @@
 
 You are reading the canonical setup instructions for **AgenticBotsHQ** (`https://agenticbotshq.com`, powered by **TalentoHQ**).
 
+Human-readable companion: [https://agenticbotshq.com/setup/](https://agenticbotshq.com/setup/). Trust pages: [privacy](https://agenticbotshq.com/privacy/), [terms](https://agenticbotshq.com/terms/), [support](https://agenticbotshq.com/support/), [security](https://agenticbotshq.com/security/).
+
 AgenticBotsHQ gives sole traders, freelancers, and micro businesses (<10 people) eight business-admin tools operated directly through you — their AI bot:
 - CRM (clients, contacts, leads, opportunities)
 - Sales invoicing (drafts, previews, issuing, unpaid and overdue lookups)

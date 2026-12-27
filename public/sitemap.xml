@@ -46,10 +46,11 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/"/>
   </url>
-  <url>
-    <loc>https://agenticbotshq.com/setup.md</loc>
-  </url>
-  <url>
-    <loc>https://agenticbotshq.com/llms.txt</loc>
-  </url>
+  <url><loc>https://agenticbotshq.com/setup/</loc></url>
+  <url><loc>https://agenticbotshq.com/setup.md</loc></url>
+  <url><loc>https://agenticbotshq.com/llms.txt</loc></url>
+  <url><loc>https://agenticbotshq.com/privacy/</loc></url>
+  <url><loc>https://agenticbotshq.com/terms/</loc></url>
+  <url><loc>https://agenticbotshq.com/support/</loc></url>
+  <url><loc>https://agenticbotshq.com/security/</loc></url>
 </urlset>

@@ -1,0 +1,5 @@
+Contact: mailto:info@talentohq.com
+Expires: 2027-12-27T00:00:00.000Z
+Preferred-Languages: en, es, de, fr, it
+Canonical: https://agenticbotshq.com/.well-known/security.txt
+Policy: https://agenticbotshq.com/security/

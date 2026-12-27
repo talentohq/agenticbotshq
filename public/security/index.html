@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security — AgenticBotsHQ</title>
+<meta name="description" content="Security practices for AgenticBotsHQ: OAuth, invoice confirmation, and how to report a vulnerability.">
+<link rel="canonical" href="https://agenticbotshq.com/security/">
+<link rel="alternate" hreflang="en" href="https://agenticbotshq.com/security/">
+<link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/security/">
+<link rel="alternate" type="text/markdown" href="/setup.md" title="Automated bot setup guide">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgenticBotsHQ">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Security — AgenticBotsHQ">
+<meta property="og:description" content="Security practices for AgenticBotsHQ: OAuth, invoice confirmation, and how to report a vulnerability.">
+<meta property="og:url" content="https://agenticbotshq.com/security/">
+<meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Security — AgenticBotsHQ">
+<meta name="twitter:description" content="Security practices for AgenticBotsHQ: OAuth, invoice confirmation, and how to report a vulnerability.">
+<meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+    <nav class="site-nav" aria-label="Main">
+      <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menu</span>
+      </button>
+      <div id="site-menu" class="site-menu" popover="auto">
+        <ul class="nav-links">
+          <li><a href="/#how">How it works</a></li>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#connect">Connect</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/setup/">Setup</a></li>
+        </ul>
+        <div class="menu-meta">
+          <ul class="langs" aria-label="Language">
+            <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/" hreflang="es">ES</a></li>
+            <li><a href="/de/" hreflang="de">DE</a></li>
+            <li><a href="/fr/" hreflang="fr">FR</a></li>
+            <li><a href="/it/" hreflang="it">IT</a></li>
+          </ul>
+          <a class="btn btn-brand btn-sm menu-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
+        </div>
+      </div>
+      <div class="header-langs">
+        <ul class="langs" aria-label="Language">
+          <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
+          <li><a href="/es/" hreflang="es">ES</a></li>
+          <li><a href="/de/" hreflang="de">DE</a></li>
+          <li><a href="/fr/" hreflang="fr">FR</a></li>
+          <li><a href="/it/" hreflang="it">IT</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-brand btn-sm header-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="label">Security</p>
+      <h1>Security</h1>
+      <p class="lede">OAuth for bot access, draft previews before invoices are saved, and explicit confirmation before anything is issued.</p>
+    </div>
+  </div>
+  <article class="prose">
+    <div class="wrap">
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <h3>OAuth access</h3>
+          <p>MCP and CLI connections use OAuth. You approve access in the browser. Tokens are not pasted into chat.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Invoice confirmation</h3>
+          <p>Drafts show exact totals before saving. Issuing an invoice waits for your explicit yes.</p>
+        </div>
+      </div>
+
+      <h2>Product controls</h2>
+      <ul>
+        <li>6-digit email verification when creating an account</li>
+        <li>OAuth approval for MCP and CLI</li>
+        <li>Server-calculated invoice totals; the bot must not invent tax or billing details</li>
+        <li>HR modules switched off in this product</li>
+      </ul>
+
+      <h2>Transport and hosting</h2>
+      <p>The public site is served over HTTPS. The MCP endpoint is <code>https://mcp.talentohq.com/mcp</code>. See the TalentoHQ privacy policy for organisational and technical measures on the platform.</p>
+
+      <h2>Report a vulnerability</h2>
+      <p>Email <a href="mailto:info@talentohq.com">info@talentohq.com</a> with the subject “Security report”. Include the URL or endpoint, a description, and steps to reproduce. Please do not include customer data.</p>
+      <p>Machine-readable contact: <a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
+
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+        <p>CRM, invoicing and business admin, run by your own AI bot.</p>
+      </div>
+      <nav aria-label="Site">
+        <a href="/setup/">Setup</a>
+        <a href="/setup.md">/setup.md</a>
+        <a href="/llms.txt">/llms.txt</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a href="/security/">Security</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <ul class="footer-langs" aria-label="Languages">
+        <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
+        <li><a href="/es/" hreflang="es">ES</a></li>
+        <li><a href="/de/" hreflang="de">DE</a></li>
+        <li><a href="/fr/" hreflang="fr">FR</a></li>
+        <li><a href="/it/" hreflang="it">IT</a></li>
+      </ul>
+      <span class="powered">Powered by <b>TalentoHQ</b></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
