@@ -186,7 +186,7 @@ def render_module(lang: str, slug: str) -> str:
       <div class="control-callout">
         <div>
           <p class="label">{ui["control"]}</p>
-          <h2>{ui["control"]}</h2>
+          <h2>{ui["control_h2"]}</h2>
           <p>{escape(data["control"])}</p>
           <ul class="ticks">{points}</ul>
         </div>
@@ -205,7 +205,7 @@ def render_module(lang: str, slug: str) -> str:
     <div class="wrap">
       <div class="sec-head">
         <p class="label">{ui["related"]}</p>
-        <h2>{ui["related"]}</h2>
+        <h2>{ui["related_h2"]}</h2>
       </div>
       <div class="related-grid">
           {related}
@@ -217,7 +217,7 @@ def render_module(lang: str, slug: str) -> str:
   <section class="mod-cta">
     <div class="wrap">
       <div class="final-card">
-        <h2>{ui["trial_long"]}</h2>
+        <h2>{ui["cta_h2"]}</h2>
         <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">{ui["prompt_hint"]}</p>
         {prompt_block(lang, f"prompt-{slug}")}
         <p style="margin:1.2rem 0 0;color:#efeaff">{ui["pricing_note"]}</p>
@@ -332,7 +332,7 @@ def render_guide(lang: str) -> str:
   <section class="mod-cta">
     <div class="wrap">
       <div class="final-card">
-        <h2>{ui["trial_long"]}</h2>
+        <h2>{ui["cta_h2"]}</h2>
         <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">{ui["pricing_note"]}</p>
         <a class="btn btn-soft" href="{signup(lang)}">{ui["trial_long"]}</a>
       </div>
@@ -573,9 +573,6 @@ def main() -> None:
         patch_store(path)
     write_sitemap()
     write_llms()
-    update_nginx()
-    update_preview()
-    update_readme()
     print("Generated module pages, guides, chrome, sitemap, and llms.txt")
 
 
