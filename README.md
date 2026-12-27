@@ -4,8 +4,8 @@ Static marketing site for **agenticbotshq.com** (EN, ES, DE, FR, IT), plus bot o
 
 ## Structure
 
-- `public/` — Served static site root (`index.html`, `es/`, `de/`, `fr/`, `it/`, `setup.md`, `llms.txt`, `robots.txt`, `sitemap.xml`, `assets/`)
-- `nginx.conf` & `security-headers.conf` — Nginx config with `/up` healthcheck, `www.` → apex redirect, relative directory redirects, gzip, cache headers, security headers, and `text/markdown; charset=utf-8` for `/setup.md`
+- `public/` — Served static site root (`index.html`, `es/`, `de/`, `fr/`, `it/`, `setup/`, `privacy/`, `terms/`, `support/`, `security/`, `setup.md`, `llms.txt`, `robots.txt`, `sitemap.xml`, `.well-known/`, `assets/`)
+- `nginx.conf` & `security-headers.conf` — Nginx config with `/up` healthcheck, `www.` → apex redirect, clean URLs (`/privacy` → `/privacy/index.html`), `/.well-known/` serving, relative directory redirects, gzip, cache headers, security headers, and `text/markdown; charset=utf-8` for `/setup.md`
 - `Dockerfile` & `.dockerignore` — Minimal `nginx:1.27-alpine` image (allowlist `.dockerignore` keeps `config/`, `.kamal/`, and `.git/` out of the image)
 - `config/deploy.yml` & `.kamal/secrets` — Kamal 2 configuration for `agenticbotshq.com` with automatic SSL
 
@@ -13,6 +13,12 @@ Static marketing site for **agenticbotshq.com** (EN, ES, DE, FR, IT), plus bot o
 
 ```bash
 python3 -m http.server 8000 --directory public
+```
+
+Clean URLs such as `/privacy` are rewritten by `nginx.conf` in production. For a local preview that matches that behavior:
+
+```bash
+python3 scripts/preview.py
 ```
 
 Or test the exact production container:
