@@ -34,7 +34,6 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
@@ -45,11 +44,16 @@
       </button>
       <div id="site-menu" class="site-menu" popover="auto">
         <ul class="nav-links">
-          <li><a href="#how">How it works</a></li>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#connect">Connect</a></li>
+          <li class="nav-drop">
+            <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="modules-menu">Modules
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="modules-menu" class="nav-drop-panel">
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Draft, issue and chase payments</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Proposals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and booking links</span></a></li><li><a href="/documents/"><b>Documents</b><span>Find contracts and files in chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Hours that can become invoices</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/guide/">Guide</a></li>
           <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#faq">FAQ</a></li>
           <li><a href="/setup/">Setup</a></li>
         </ul>
         <div class="menu-meta">
@@ -80,18 +84,19 @@
     <div class="wrap">
       <span class="pill"><b>14 days free</b> For freelancers, sole traders & micro businesses</span>
       <h1>Run your business by <span class="hl">talking</span> to your bot.</h1>
-      <p class="lede">CRM, sales invoicing, expenses, quotes, projects, booking calendars, documents and time tracking — run by the AI bot you already use, in any language.</p>
+      <p class="lede">Stop spending evenings clicking through admin software. Let the AI bot you already use handle your clients, invoices, expenses, bookings, and hours—in any language, and always with your OK first.</p>
 
       <div class="prompt">
         <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
-        <code id="prompt-hero">Set up my AgenticBotsHQ account using https://agenticbotshq.com/setup.md</code>
+        <code id="prompt-hero">Set up my AgenticBotsHQ account and tailor it to my business using https://agenticbotshq.com/setup.md</code>
         <span class="copy">
           <button type="button" class="copy-button" command="--copy" commandfor="prompt-hero" data-copied-label="Copied" data-failed-label="Copy failed">Copy for my bot</button>
           <span class="tip" role="status"></span>
         </span>
       </div>
+      <p class="hero-sub" style="margin-top:0.9rem"><span>Your bot will create the account, then ask a few short questions and tailor the workspace to your business.</span></p>
       <div class="hero-sub">
-        <span>Paste it into Grok Bot, Codex, Claude Code, or your MCP assistant</span>
+        <span>Paste it into Grok Bot, Claude, ChatGPT, or whichever AI assistant you already use</span>
         <span class="or">or</span>
         <a class="btn btn-brand btn-sm" href="https://talentohq.com/signup-redirect?locale=en">Start 14-day free trial</a>
       </div>
@@ -139,7 +144,7 @@
         <li class="compat-item"><img src="/assets/logos/dots.svg" alt="" width="22" height="22">Dots</li>
         <li class="compat-item"><img src="/assets/logos/hermes.svg" alt="" width="22" height="22">Hermes</li>
         <li class="compat-item"><img src="/assets/logos/openclaw.svg" alt="" width="22" height="22">OpenClaw</li>
-        <li class="compat-item compat-any">+ any MCP assistant</li>
+        <li class="compat-item compat-any">+ any AI assistant that can connect to your tools</li>
       </ul>
     </div>
   </div>
@@ -149,11 +154,11 @@
       <div class="sec-head">
         <p class="label">How it works</p>
         <h2>Three steps. Your bot does the setup.</h2>
-        <p>Give it one URL. Confirm a 6-digit email code and OAuth. Then run the admin in any language.</p>
+        <p>Give your bot one link, confirm your email code, and approve access. Then run your admin in any language.</p>
       </div>
       <ol class="steps">
         <li><h3>Give your bot the URL</h3><p>Paste the one-line prompt. Your bot reads https://agenticbotshq.com/setup.md and starts setup.</p></li>
-        <li><h3>Confirm with a code and OAuth</h3><p>Enter the 6-digit email code, then approve access. Your bot handles the rest.</p></li>
+        <li><h3>Confirm it’s you</h3><p>Enter the 6-digit email code and approve access when your bot asks. It handles the rest.</p></li>
         <li><h3>Run the business in any language</h3><p>Clients, invoices, expenses, quotes, bookings and hours — ask in the language you already speak.</p></li>
       </ol>
     </div>
@@ -164,54 +169,43 @@
       <div class="sec-head">
         <p class="label">What your bot can run</p>
         <h2>Eight tools a small business actually uses.</h2>
-        <p>CRM through time tracking, ready on day one. HR is off, and accounting reports are out of v1.</p>
+        <p>Everything a solo or small team needs to stay on top of clients, cash flow, and daily work—ready on day one.</p>
       </div>
       <div class="grid">
-        <article class="feat"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20c-.5-2.6-2-4.4-4-5.1"/></svg></div><h3>CRM</h3><p>Clients, contacts and history in one place.</p><q>Add Lena Vogel as a client</q></article>
-        <article class="feat"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h9l4 4v15H6z"/><path d="M14.5 2.5v4.5h4.5M9 12h7M9 16h5"/></svg></div><h3>Sales invoicing</h3><p>Draft, preview and issue. Look up unpaid and overdue invoices fast.</p><q>What's overdue this month?</q></article>
-        <article class="feat"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5h14v19l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><h3>Expenses & purchases</h3><p>Receipts and supplier bills, logged as they happen.</p><q>Log a €38.60 train ticket</q></article>
-        <article class="feat"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Quotes</h3><p>Prepare quotes for clients and track their status.</p><q>Quote Acme for the redesign</q></article>
-        <article class="feat"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="3"/><path d="m7.5 12 3 3 6-6"/></svg></div><h3>Projects & tasks</h3><p>Projects, tasks and deadlines kept in order.</p><q>What's due on Friday?</q></article>
-        <article class="feat"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><h3>Booking calendars</h3><p>Appointments and the times clients can book.</p><q>Block Tuesday morning</q></article>
-        <article class="feat"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Documents</h3><p>Contracts, files and paperwork, easy to find.</p><q>Find the Nórdico contract</q></article>
-        <article class="feat"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg></div><h3>Time tracking</h3><p>Hours logged against clients and projects.</p><q>Log 3 hours on Acme today</q></article>
+        <a class="feat" href="/crm/"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20c-.5-2.6-2-4.4-4-5.1"/></svg></div><h3>CRM</h3><p>Clients, contacts and history in one place.</p><q>Add Lena Vogel as a client</q><span class="feat-more">Explore →</span></a>
+        <a class="feat" href="/invoicing/"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h9l4 4v15H6z"/><path d="M14.5 2.5v4.5h4.5M9 12h7M9 16h5"/></svg></div><h3>Sales invoicing</h3><p>Draft, preview and issue. Look up unpaid and overdue invoices fast.</p><q>What's overdue this month?</q><span class="feat-more">Explore →</span></a>
+        <a class="feat" href="/expenses/"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5h14v19l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><h3>Expenses & purchases</h3><p>Receipts and supplier bills, logged as they happen.</p><q>Log a €38.60 train ticket</q><span class="feat-more">Explore →</span></a>
+        <a class="feat" href="/quotes/"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Quotes</h3><p>Track client proposals and turn accepted jobs into draft invoices.</p><q>Log a €1,800 proposal for Acme</q><span class="feat-more">Explore →</span></a>
+        <a class="feat" href="/projects/"><div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="3"/><path d="m7.5 12 3 3 6-6"/></svg></div><h3>Projects & tasks</h3><p>Projects, tasks and deadlines kept in order.</p><q>What's due on Friday?</q><span class="feat-more">Explore →</span></a>
+        <a class="feat" href="/booking/"><div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><h3>Booking calendars</h3><p>Appointments and the times clients can book.</p><q>Block Tuesday morning</q><span class="feat-more">Explore →</span></a>
+        <a class="feat" href="/documents/"><div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Documents</h3><p>Contracts, files and paperwork, easy to find.</p><q>Find the Nórdico contract</q><span class="feat-more">Explore →</span></a>
+        <a class="feat" href="/time-tracking/"><div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg></div><h3>Time tracking</h3><p>Hours logged against clients and projects.</p><q>Log 3 hours on Acme today</q><span class="feat-more">Explore →</span></a>
       </div>
-      <p class="scope">Built for solo and micro business admin. HR modules are switched off, and accounting reports are not included in v1.</p>
+      <p class="scope">Built specifically for solo operators and teams under 10—no bloated enterprise menus you’ll never touch.</p>
+    </div>
+  </section>
+
+
+  <section class="guide-bridge">
+    <div class="wrap">
+      <div class="guide-bridge-card">
+        <div>
+          <p class="label">New to AI bots?</p>
+          <h2>Start with the plain-language guide.</h2>
+          <p>See what talking to a business bot looks like, and 15 things to ask in your first week.</p>
+        </div>
+        <a class="btn btn-brand" href="/guide/">Read the beginner's guide</a>
+      </div>
     </div>
   </section>
 
   <section class="routes" id="connect">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Both routes at launch</p>
-        <h2>Connectors or a terminal. Your bot picks the path.</h2>
-        <p>Assistants with MCP connectors use TalentoHQ MCP. Bots with a Linux or macOS terminal use the talento CLI. You still paste one prompt.</p>
+        <p class="label">Works with your bot</p>
+        <h2>Works with the bot you already use.</h2>
+        <p>You never pick connection settings or install anything yourself. Paste one sentence, and your bot connects automatically. Want the technical details? <a href="/setup/">See our setup page →</a></p>
       </div>
-      <div class="route-grid">
-        <article class="route-card">
-          <span class="kicker">MCP connector</span>
-          <h3>TalentoHQ MCP</h3>
-          <p>For Grok Bot, Claude, ChatGPT/Codex connectors, Cursor, and other assistants that can add a remote MCP server.</p>
-          <code class="route-url">https:/<wbr>/<wbr>mcp.talentohq.com/<wbr>mcp</code>
-          <ul>
-          <li>Remote MCP endpoint</li>
-          <li>OAuth approval in the browser</li>
-          <li>No local install required</li>
-          </ul>
-        </article>
-        <article class="route-card">
-          <span class="kicker">Terminal CLI</span>
-          <h3>talento CLI</h3>
-          <p>For bots with shell access on Linux or macOS, including Codex and Claude Code in a terminal.</p>
-          <code class="route-url">github.com/<wbr>talentohq/<wbr>talento-<wbr>cli/<wbr>releases/<wbr>latest</code>
-          <ul>
-          <li>Latest Linux and macOS builds</li>
-          <li>OAuth login from the terminal</li>
-          <li>Managed skills installed automatically</li>
-          </ul>
-        </article>
-      </div>
-      <p class="route-note">You do not choose a route. Your bot detects what it can use and connects itself.</p>
     </div>
   </section>
 
@@ -233,9 +227,9 @@
           <div class="phrase-stack">
             <div class="phrase"><span>“Who hasn't paid me yet?”</span><em>EN</em></div>
             <div class="phrase"><span>“Prepara la factura para Marta”</span><em>ES</em></div>
-            <div class="phrase"><span>“Erstellen Sie ein Angebot für Lena”</span><em>DE</em></div>
-            <div class="phrase"><span>“Ajoutez une dépense de 38,60 €”</span><em>FR</em></div>
-            <div class="phrase"><span>“Segni 3 ore sul progetto Acme”</span><em>IT</em></div>
+            <div class="phrase"><span>“Erstell ein Angebot für Lena”</span><em>DE</em></div>
+            <div class="phrase"><span>“Ajoute une dépense de 38,60 €”</span><em>FR</em></div>
+            <div class="phrase"><span>“Segna 3 ore sul progetto Acme”</span><em>IT</em></div>
           </div>
         </div>
         <div>
@@ -300,7 +294,7 @@
           <h4>Everything included</h4>
           <ul>
             <li>All 8 tools: CRM to time tracking</li>
-            <li>MCP and CLI routes at launch</li>
+            <li>Automatic setup with your existing bot</li>
             <li>EUR, USD and GBP</li>
             <li>Any language you speak</li>
           </ul>
@@ -321,7 +315,7 @@
       </div>
       <details>
         <summary>How long does setup take?</summary>
-        <p>A few minutes. Paste the setup prompt into your bot. It creates the account and connects itself. You enter the 6-digit email code and approve OAuth.</p>
+        <p>A few minutes. Paste the setup prompt into your bot. It creates the account and connects itself—you just enter the 6-digit email code and approve access.</p>
       </details>
       <details>
         <summary>Do I need technical knowledge?</summary>
@@ -337,7 +331,7 @@
       </details>
       <details>
         <summary>Does this include HR?</summary>
-        <p>No. HR modules are switched off. Accounting reports are not included in v1. The product covers CRM, invoicing, expenses, quotes, projects, bookings, documents and time tracking.</p>
+        <p>No. AgenticBotsHQ focuses on day-to-day admin for solo owners and small teams: CRM, invoicing, expenses, proposals, projects, bookings, documents, and time tracking. HR tools and formal accounting reports are not included.</p>
       </details>
       <details>
         <summary>Which languages and currencies are supported?</summary>
@@ -345,7 +339,7 @@
       </details>
       <details>
         <summary>How does my bot connect?</summary>
-        <p>If your assistant supports MCP connectors, it uses TalentoHQ MCP at https://mcp.talentohq.com/mcp with OAuth. If your bot has a Linux or macOS terminal, it uses the talento CLI from github.com/talentohq/talento-cli/releases/latest.</p>
+        <p>You do not need to configure anything. Paste the setup prompt, and your bot reads our setup guide and connects automatically. If you want the technical connection details, they are all on the <a href="/setup/">Setup page</a>.</p>
       </details>
     </div>
   </section>
@@ -356,7 +350,7 @@
         <h2>Your bot is ready for a real job.</h2>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
-          <code id="prompt-final">Set up my AgenticBotsHQ account using https://agenticbotshq.com/setup.md</code>
+          <code id="prompt-final">Set up my AgenticBotsHQ account and tailor it to my business using https://agenticbotshq.com/setup.md</code>
           <span class="copy">
             <button type="button" class="copy-button" command="--copy" commandfor="prompt-final" data-copied-label="Copied" data-failed-label="Copy failed">Copy for my bot</button>
             <span class="tip" role="status"></span>
@@ -371,19 +365,43 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
-      <div class="footer-brand">
-        <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
-        <p>CRM, invoicing and business admin, run by your own AI bot.</p>
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+          <p>CRM, invoicing and business admin, run by your own AI bot.</p>
+        </div>
+        <nav class="footer-col" aria-label="Modules">
+          <h2>Modules</h2>
+          <ul>
+          <li><a href="/crm/">CRM</a></li>
+          <li><a href="/invoicing/">Invoicing</a></li>
+          <li><a href="/expenses/">Expenses</a></li>
+          <li><a href="/quotes/">Quotes</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/documents/">Documents</a></li>
+          <li><a href="/time-tracking/">Time tracking</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Learn">
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="/guide/">Guide</a></li>
+            <li><a href="/setup/">Setup</a></li>
+            <li><a href="/setup.md">/setup.md</a></li>
+            <li><a href="/llms.txt">/llms.txt</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Trust">
+          <h2>Trust</h2>
+          <ul>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+            <li><a href="/support/">Support</a></li>
+            <li><a href="/security/">Security</a></li>
+          </ul>
+        </nav>
       </div>
-      <nav aria-label="Setup">
-        <a href="/setup/">Setup</a>
-        <a href="/setup.md">/setup.md</a>
-        <a href="/llms.txt">/llms.txt</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
-        <a href="/support/">Support</a>
-        <a href="/security/">Security</a>
-      </nav>
     </div>
     <div class="footer-bottom">
       <ul class="footer-langs" aria-label="Languages">

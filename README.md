@@ -4,7 +4,7 @@ Static marketing site for **agenticbotshq.com** (EN, ES, DE, FR, IT), plus bot o
 
 ## Structure
 
-- `public/` — Served static site root (`index.html`, `es/`, `de/`, `fr/`, `it/`, `setup/`, `privacy/`, `terms/`, `support/`, `security/`, `setup.md`, `llms.txt`, `robots.txt`, `sitemap.xml`, `.well-known/`, `assets/`)
+- `public/` — Served static site root (`index.html`, `es/`, `de/`, `fr/`, `it/`, module pages, `/guide`, `setup/`, `privacy/`, `terms/`, `support/`, `security/`, `setup.md`, `llms.txt`, `robots.txt`, `sitemap.xml`, `.well-known/`, `assets/`)
 - `nginx.conf` & `security-headers.conf` — Nginx config with `/up` healthcheck, `www.` → apex redirect, clean URLs (`/privacy` → `/privacy/index.html`), `/.well-known/` serving, relative directory redirects, gzip, cache headers, security headers, and `text/markdown; charset=utf-8` for `/setup.md`
 - `Dockerfile` & `.dockerignore` — Minimal `nginx:1.27-alpine` image (allowlist `.dockerignore` keeps `config/`, `.kamal/`, and `.git/` out of the image)
 - `config/deploy.yml` & `.kamal/secrets` — Kamal 2 configuration for `agenticbotshq.com` with automatic SSL

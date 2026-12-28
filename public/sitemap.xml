@@ -46,6 +46,411 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/"/>
   </url>
+  <url>
+    <loc>https://agenticbotshq.com/crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/crm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/crm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/crm/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/crm/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/crm/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/crm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/crm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/crm/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/crm/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/crm/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/crm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/crm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/crm/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/crm/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/crm/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/crm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/crm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/crm/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/crm/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/crm/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/crm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/crm/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/crm/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/crm/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/crm/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/invoicing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/invoicing/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/invoicing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/invoicing/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/invoicing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/invoicing/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/invoicing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/invoicing/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/invoicing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/invoicing/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/expenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/expenses/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/expenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/expenses/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/expenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/expenses/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/expenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/expenses/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/expenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/expenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/expenses/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/quotes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/quotes/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/quotes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/quotes/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/quotes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/quotes/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/quotes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/quotes/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/quotes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/quotes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/quotes/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/projects/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/booking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/booking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/booking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/booking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/booking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/booking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/booking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/documents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/documents/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/documents/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/documents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/documents/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/documents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/documents/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/documents/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/documents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/documents/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/documents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/documents/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/documents/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/documents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/documents/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/documents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/documents/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/documents/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/documents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/documents/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/documents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/documents/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/documents/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/documents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/documents/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/time-tracking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/time-tracking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/time-tracking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/time-tracking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/time-tracking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/time-tracking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/time-tracking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/time-tracking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/time-tracking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/time-tracking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/time-tracking/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/guide/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/es/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/guide/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/de/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/guide/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/fr/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/guide/"/>
+  </url>
+  <url>
+    <loc>https://agenticbotshq.com/it/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenticbotshq.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agenticbotshq.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agenticbotshq.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://agenticbotshq.com/it/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenticbotshq.com/guide/"/>
+  </url>
   <url><loc>https://agenticbotshq.com/setup/</loc></url>
   <url><loc>https://agenticbotshq.com/setup.md</loc></url>
   <url><loc>https://agenticbotshq.com/llms.txt</loc></url>

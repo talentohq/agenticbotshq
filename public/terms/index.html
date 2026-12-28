@@ -37,14 +37,20 @@
       </button>
       <div id="site-menu" class="site-menu" popover="auto">
         <ul class="nav-links">
-          <li><a href="/#how">How it works</a></li>
-          <li><a href="/#features">Features</a></li>
-          <li><a href="/#connect">Connect</a></li>
+          <li class="nav-drop">
+            <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="modules-menu">Modules
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul id="modules-menu" class="nav-drop-panel">
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Draft, issue and chase payments</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Proposals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and booking links</span></a></li><li><a href="/documents/"><b>Documents</b><span>Find contracts and files in chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Hours that can become invoices</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/guide/">Guide</a></li>
           <li><a href="/#pricing">Pricing</a></li>
           <li><a href="/setup/">Setup</a></li>
         </ul>
         <div class="menu-meta">
-          <ul class="langs" aria-label="Language">
+          <ul class="langs" aria-label="Languages">
             <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
             <li><a href="/es/" hreflang="es">ES</a></li>
             <li><a href="/de/" hreflang="de">DE</a></li>
@@ -54,15 +60,13 @@
           <a class="btn btn-brand btn-sm menu-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
         </div>
       </div>
-      <div class="header-langs">
-        <ul class="langs" aria-label="Language">
-          <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
-          <li><a href="/es/" hreflang="es">ES</a></li>
-          <li><a href="/de/" hreflang="de">DE</a></li>
-          <li><a href="/fr/" hreflang="fr">FR</a></li>
-          <li><a href="/it/" hreflang="it">IT</a></li>
-        </ul>
-      </div>
+      <div class="header-langs"><ul class="langs" aria-label="Languages">
+            <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/" hreflang="es">ES</a></li>
+            <li><a href="/de/" hreflang="de">DE</a></li>
+            <li><a href="/fr/" hreflang="fr">FR</a></li>
+            <li><a href="/it/" hreflang="it">IT</a></li>
+          </ul></div>
       <a class="btn btn-brand btn-sm header-cta" href="https://talentohq.com/signup-redirect?locale=en">Start free trial</a>
     </nav>
   </div>
@@ -104,28 +108,52 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
-      <div class="footer-brand">
-        <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
-        <p>CRM, invoicing and business admin, run by your own AI bot.</p>
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>AgenticBotsHQ</a>
+          <p>CRM, invoicing and business admin, run by your own AI bot.</p>
+        </div>
+        <nav class="footer-col" aria-label="Modules">
+          <h2>Modules</h2>
+          <ul>
+          <li><a href="/crm/">CRM</a></li>
+          <li><a href="/invoicing/">Invoicing</a></li>
+          <li><a href="/expenses/">Expenses</a></li>
+          <li><a href="/quotes/">Quotes</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/booking/">Booking</a></li>
+          <li><a href="/documents/">Documents</a></li>
+          <li><a href="/time-tracking/">Time tracking</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Learn">
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="/guide/">Guide</a></li>
+            <li><a href="/setup/">Setup</a></li>
+            <li><a href="/setup.md">/setup.md</a></li>
+            <li><a href="/llms.txt">/llms.txt</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Trust">
+          <h2>Trust</h2>
+          <ul>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+            <li><a href="/support/">Support</a></li>
+            <li><a href="/security/">Security</a></li>
+          </ul>
+        </nav>
       </div>
-      <nav aria-label="Site">
-        <a href="/setup/">Setup</a>
-        <a href="/setup.md">/setup.md</a>
-        <a href="/llms.txt">/llms.txt</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
-        <a href="/support/">Support</a>
-        <a href="/security/">Security</a>
-      </nav>
     </div>
     <div class="footer-bottom">
       <ul class="footer-langs" aria-label="Languages">
-        <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
-        <li><a href="/es/" hreflang="es">ES</a></li>
-        <li><a href="/de/" hreflang="de">DE</a></li>
-        <li><a href="/fr/" hreflang="fr">FR</a></li>
-        <li><a href="/it/" hreflang="it">IT</a></li>
-      </ul>
+            <li><a href="/" aria-current="page" hreflang="en">EN</a></li>
+            <li><a href="/es/" hreflang="es">ES</a></li>
+            <li><a href="/de/" hreflang="de">DE</a></li>
+            <li><a href="/fr/" hreflang="fr">FR</a></li>
+            <li><a href="/it/" hreflang="it">IT</a></li>
+          </ul>
       <span class="powered">Powered by <b>TalentoHQ</b></span>
     </div>
   </div>
