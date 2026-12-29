@@ -45,11 +45,11 @@ If you are already connected to TalentoHQ and authenticated, skip to **Step 4** 
 If the owner does not yet have an AgenticBotsHQ / TalentoHQ account:
 
 1. Open the signup URL matching the owner's language:
-   - English: `https://talentohq.com/signup-redirect?locale=en`
-   - Spanish: `https://talentohq.com/signup-redirect?locale=es`
-   - German: `https://talentohq.com/signup-redirect?locale=de`
-   - French: `https://talentohq.com/signup-redirect?locale=fr`
-   - Italian: `https://talentohq.com/signup-redirect?locale=it`
+   - English: `https://talentohq.com/signup-redirect?locale=en&bundle=agentic-bots`
+   - Spanish: `https://talentohq.com/signup-redirect?locale=es&bundle=agentic-bots`
+   - German: `https://talentohq.com/signup-redirect?locale=de&bundle=agentic-bots`
+   - French: `https://talentohq.com/signup-redirect?locale=fr&bundle=agentic-bots`
+   - Italian: `https://talentohq.com/signup-redirect?locale=it&bundle=agentic-bots`
    - Any other language: fall back to `locale=en`.
 2. Ask the owner (in their language) for:
    - **Email address**

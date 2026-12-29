@@ -29,7 +29,7 @@ from site_chrome import (
     page_url,
     prefix,
     prompt_block,
-    signup,
+    signup_href,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -138,7 +138,7 @@ def render_module(lang: str, slug: str) -> str:
       <h1>{escape(data["h1"])}</h1>
       <p class="lede">{escape(data["lede"])}</p>
       <div class="mod-hero-actions">
-        <a class="btn btn-brand" href="{signup(lang)}">{ui["trial_long"]}</a>
+        <a class="btn btn-brand" href="{signup_href(lang)}">{ui["trial_long"]}</a>
         <a class="btn btn-soft" href="{page_url(lang, "guide")}">{ui["guide"]}</a>
       </div>
     </div>
@@ -221,7 +221,7 @@ def render_module(lang: str, slug: str) -> str:
         <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">{ui["prompt_hint"]}</p>
         {prompt_block(lang, f"prompt-{slug}")}
         <p style="margin:1.2rem 0 0;color:#efeaff">{ui["pricing_note"]}</p>
-        <a class="btn btn-soft" href="{signup(lang)}">{ui["trial_long"]}</a>
+        <a class="btn btn-soft" href="{signup_href(lang)}">{ui["trial_long"]}</a>
       </div>
     </div>
   </section>
@@ -282,7 +282,7 @@ def render_guide(lang: str) -> str:
       <h1>{escape(data["h1"])}</h1>
       <p class="lede">{escape(data["lede"])}</p>
       <div class="mod-hero-actions">
-        <a class="btn btn-brand" href="{signup(lang)}">{ui["trial_long"]}</a>
+        <a class="btn btn-brand" href="{signup_href(lang)}">{ui["trial_long"]}</a>
       </div>
     </div>
   </div>
@@ -334,7 +334,7 @@ def render_guide(lang: str) -> str:
       <div class="final-card">
         <h2>{ui["cta_h2"]}</h2>
         <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">{ui["pricing_note"]}</p>
-        <a class="btn btn-soft" href="{signup(lang)}">{ui["trial_long"]}</a>
+        <a class="btn btn-soft" href="{signup_href(lang)}">{ui["trial_long"]}</a>
       </div>
     </div>
   </section>
@@ -343,6 +343,21 @@ def render_guide(lang: str) -> str:
 </body>
 </html>
 """
+
+
+SIGNUP_URL_RE = re.compile(
+    r"(https://talentohq\.com/signup-redirect\?locale=(?:en|es|de|fr|it))"
+    r"(?:&(?:amp;)?bundle=agentic-bots)?"
+)
+SIGNUP_TEXT_RE = re.compile(
+    r"(?<!https://)(talentohq\.com/signup-redirect\?locale=(?:en|es|de|fr|it))"
+    r"(?:&(?:amp;)?bundle=agentic-bots)?"
+)
+
+
+def rewrite_signup_urls(html: str) -> str:
+    html = SIGNUP_URL_RE.sub(r"\1&amp;bundle=agentic-bots", html)
+    return SIGNUP_TEXT_RE.sub(r"\1&amp;bundle=agentic-bots", html)
 
 
 def replace_chrome(html: str, lang: str, slug: str = "", store: bool = False, home: bool = False) -> str:
@@ -367,6 +382,7 @@ def patch_homepage(lang: str) -> None:
     path = HOME_FILES[lang]
     html = path.read_text(encoding="utf-8")
     html = replace_chrome(html, lang, home=True)
+    html = rewrite_signup_urls(html)
     html = html.replace(OLD_PROMPTS[lang], UI[lang]["prompt"])
     # feature cards -> links
     hrefs = [page_url(lang, slug) for slug in FEAT_HREFS]
@@ -405,6 +421,7 @@ def patch_store(path: Path) -> None:
     html = path.read_text(encoding="utf-8")
     slug = STORE_SLUGS[path]
     html = replace_chrome(html, "en", slug, store=True)
+    html = rewrite_signup_urls(html)
     html = html.replace(OLD_PROMPTS["en"], UI["en"]["prompt"])
     if path.name == "index.html" and path.parent.name == "setup":
         html = html.replace(
@@ -510,11 +527,11 @@ def write_llms() -> None:
 - Favicon: {ORIGIN}/favicon.ico
 
 ## Direct Signup
-- English: https://talentohq.com/signup-redirect?locale=en
-- Spanish: https://talentohq.com/signup-redirect?locale=es
-- German: https://talentohq.com/signup-redirect?locale=de
-- French: https://talentohq.com/signup-redirect?locale=fr
-- Italian: https://talentohq.com/signup-redirect?locale=it
+- English: https://talentohq.com/signup-redirect?locale=en&bundle=agentic-bots
+- Spanish: https://talentohq.com/signup-redirect?locale=es&bundle=agentic-bots
+- German: https://talentohq.com/signup-redirect?locale=de&bundle=agentic-bots
+- French: https://talentohq.com/signup-redirect?locale=fr&bundle=agentic-bots
+- Italian: https://talentohq.com/signup-redirect?locale=it&bundle=agentic-bots
 """
     (PUBLIC / "llms.txt").write_text(text, encoding="utf-8")
 
@@ -575,6 +592,11 @@ def main() -> None:
         patch_homepage(lang)
     for path in STORE_FILES:
         patch_store(path)
+    for path in sorted(PUBLIC.rglob("*.html")):
+        html = path.read_text(encoding="utf-8")
+        updated = rewrite_signup_urls(html)
+        if updated != html:
+            write(path, updated)
     write_sitemap()
     write_llms()
     print("Generated module pages, guides, chrome, sitemap, and llms.txt")

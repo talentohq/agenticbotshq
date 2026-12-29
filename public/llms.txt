@@ -95,8 +95,8 @@
 - Favicon: https://agenticbotshq.com/favicon.ico
 
 ## Direct Signup
-- English: https://talentohq.com/signup-redirect?locale=en
-- Spanish: https://talentohq.com/signup-redirect?locale=es
-- German: https://talentohq.com/signup-redirect?locale=de
-- French: https://talentohq.com/signup-redirect?locale=fr
-- Italian: https://talentohq.com/signup-redirect?locale=it
+- English: https://talentohq.com/signup-redirect?locale=en&bundle=agentic-bots
+- Spanish: https://talentohq.com/signup-redirect?locale=es&bundle=agentic-bots
+- German: https://talentohq.com/signup-redirect?locale=de&bundle=agentic-bots
+- French: https://talentohq.com/signup-redirect?locale=fr&bundle=agentic-bots
+- Italian: https://talentohq.com/signup-redirect?locale=it&bundle=agentic-bots

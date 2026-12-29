@@ -290,7 +290,11 @@ def abs_url(lang, slug=""):
 
 
 def signup(lang):
-    return f"https://talentohq.com/signup-redirect?locale={lang}"
+    return f"https://talentohq.com/signup-redirect?locale={lang}&bundle=agentic-bots"
+
+
+def signup_href(lang):
+    return escape(signup(lang), quote=True)
 
 
 def lang_switch_urls(lang, slug, store=False):
@@ -399,13 +403,13 @@ def header(lang, slug="", store=False, home=False):
           <ul class="langs" aria-label="{ui["langs"]}">
             {langs}
           </ul>
-          <a class="btn btn-brand btn-sm menu-cta" href="{signup(chrome_lang)}">{ui["trial"]}</a>
+          <a class="btn btn-brand btn-sm menu-cta" href="{signup_href(chrome_lang)}">{ui["trial"]}</a>
         </div>
       </div>
       <div class="header-langs"><ul class="langs" aria-label="{ui["langs"]}">
             {langs}
           </ul></div>
-      <a class="btn btn-brand btn-sm header-cta" href="{signup(chrome_lang)}">{ui["trial"]}</a>
+      <a class="btn btn-brand btn-sm header-cta" href="{signup_href(chrome_lang)}">{ui["trial"]}</a>
     </nav>
   </div>
 </header>"""
