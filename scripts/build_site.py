@@ -504,6 +504,10 @@ def write_llms() -> None:
 - [MCP discovery]({ORIGIN}/.well-known/mcp/server.json)
 - Square logo SVG: {ORIGIN}/assets/logos/brand.svg
 - Square logo PNG 512×512: {ORIGIN}/assets/logos/brand-512.png
+- Store icon SVG 512×512: {ORIGIN}/assets/icon.svg
+- Store icon PNG 512×512: {ORIGIN}/assets/icon-512.png
+- Store icon PNG 400×400 (opaque, full-bleed): {ORIGIN}/assets/icon-400.png
+- Favicon: {ORIGIN}/favicon.ico
 
 ## Direct Signup
 - English: https://talentohq.com/signup-redirect?locale=en

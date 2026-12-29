@@ -89,6 +89,10 @@
 - [MCP discovery](https://agenticbotshq.com/.well-known/mcp/server.json)
 - Square logo SVG: https://agenticbotshq.com/assets/logos/brand.svg
 - Square logo PNG 512×512: https://agenticbotshq.com/assets/logos/brand-512.png
+- Store icon SVG 512×512: https://agenticbotshq.com/assets/icon.svg
+- Store icon PNG 512×512: https://agenticbotshq.com/assets/icon-512.png
+- Store icon PNG 400×400 (opaque, full-bleed): https://agenticbotshq.com/assets/icon-400.png
+- Favicon: https://agenticbotshq.com/favicon.ico
 
 ## Direct Signup
 - English: https://talentohq.com/signup-redirect?locale=en
