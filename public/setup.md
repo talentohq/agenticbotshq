@@ -2,6 +2,8 @@
 
 You are reading the canonical setup instructions for **AgenticBotsHQ** (`https://agenticbotshq.com`, powered by **TalentoHQ**).
 
+AgenticBotsHQ is a product of TalentoHQ, and its connection and sign-in run on `mcp.talentohq.com`, operated by the same company.
+
 Human-readable companion: [https://agenticbotshq.com/setup/](https://agenticbotshq.com/setup/). Trust pages: [privacy](https://agenticbotshq.com/privacy/), [terms](https://agenticbotshq.com/terms/), [support](https://agenticbotshq.com/support/), [security](https://agenticbotshq.com/security/). Beginner's guide: [https://agenticbotshq.com/guide/](https://agenticbotshq.com/guide/).
 
 AgenticBotsHQ gives sole traders, freelancers, and micro businesses (<10 people) eight business-admin tools operated directly through you — their AI bot:

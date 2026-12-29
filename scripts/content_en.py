@@ -457,12 +457,12 @@ MODULES = {
         "pain": "Downloads, email attachments and a desktop called “final-final”. The one PDF you need is always the one you cannot find.",
         "talks": [
             {
-                "kicker": "Studio · find",
-                "you": "Find the Nórdico contract.",
-                "bot": "Found it. Signed contract, filed under Studio Nórdico, March 2025.",
+                "kicker": "Studio · file",
+                "you": "File the Nórdico contract under Studio Nórdico.",
+                "bot": "Filed. Signed contract, saved under Studio Nórdico in the Contracts category.",
                 "card_title": "Nórdico contract",
-                "card_rows": [("Client", "Studio Nórdico"), ("Type", "Contract"), ("Filed", "March 2025")],
-                "prompt": "Find the Nórdico contract.",
+                "card_rows": [("Client", "Studio Nórdico"), ("Category", "Contracts"), ("Filed", "March 2025")],
+                "prompt": "File the Nórdico contract under Studio Nórdico.",
             },
             {
                 "kicker": "Consultant · file",
@@ -663,7 +663,7 @@ GUIDE = {
             "items": [
                 (10, "Log a £38.60 Trainline ticket for the Acme workshop.", "expenses"),
                 (11, "Add Oak & Pine as a supplier.", "expenses"),
-                (12, "Find the Nórdico contract.", "documents"),
+                (12, "File the Nórdico contract under Studio Nórdico.", "documents"),
             ],
         },
         {

@@ -438,6 +438,16 @@ def patch_store(path: Path) -> None:
                 f'<p>{UI["en"]["prompt_hint"]}</p>\n      <p>Bots should follow the canonical English guide',
                 1,
             )
+        domain_sentence = (
+            "AgenticBotsHQ is a product of TalentoHQ, and its connection and sign-in "
+            "run on mcp.talentohq.com, operated by the same company."
+        )
+        if domain_sentence not in html:
+            html = html.replace(
+                '<p>Bots should follow the canonical English guide',
+                f'<p>{domain_sentence}</p>\n      <p>Bots should follow the canonical English guide',
+                1,
+            )
     path.write_text(html, encoding="utf-8")
 
 
