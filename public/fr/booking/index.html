@@ -84,7 +84,7 @@
       <p class="crumb"><a href="/fr/">Accueil</a> · <span>Modules</span> · <span>Réservations</span></p>
       <p class="label">Réservations</p>
       <h1>Le client choisit un créneau. Vous tenez l’agenda en une phrase.</h1>
-      <p class="lede">Demandez qui vient demain, bloquez une matinée ou partagez un lien de réservation. Votre bot consulte l’agenda à votre place.</p>
+      <p class="lede">Demandez qui vient demain, voyez les créneaux libres ou réservez une visite. Votre bot consulte l’agenda à votre place.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=fr&amp;bundle=agentic-bots">Commencer l'essai de 14 jours</a>
         <a class="btn btn-soft" href="/fr/guide/">Guide</a>
@@ -129,15 +129,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Studio · bloquer</p>
+          <p class="talk-kicker">Studio · demande</p>
           <div class="chat">
-            <p class="msg you">Bloquez mardi matin. Je suis en shooting.</p>
-            <div class="msg bot">Mardi matin est bloqué. Ces horaires n’apparaîtront pas sur le lien de réservation.
-              <div class="reply-card"><strong>Mardi</strong><ul><li><span>Matin</span><span>Bloqué · shooting</span></li><li><span>Après-midi</span><span>Toujours libre</span></li></ul></div>
+            <p class="msg you">Approuvez la demande de Lena pour jeudi à 11 h.</p>
+            <div class="msg bot">Lena a demandé jeudi à 11 h. Confirmez et je l’approuve, puis je la préviens.
+              <div class="reply-card"><strong>Demande de rendez-vous</strong><ul><li><span>Cliente</span><span>Lena Vogel</span></li><li><span>Quand</span><span>Jeudi 11 h</span></li><li><span>Statut</span><span>En attente de vous</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-2">Bloquez mardi matin.</code>
+            <code id="talk-booking-2">Approuvez la demande de Lena pour jeudi à 11 h.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-2" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -148,8 +148,8 @@
           <p class="talk-kicker">Artisan · nouvelle visite</p>
           <div class="chat">
             <p class="msg you">Réservez une visite de chantier avec García jeudi à 9 h.</p>
-            <div class="msg bot">Jeudi 9 h est libre. J’ai préparé la visite. Confirmez et je l’enregistre.
-              <div class="reply-card"><strong>Rendez-vous en brouillon</strong><ul><li><span>Client</span><span>García</span></li><li><span>Quand</span><span>Jeudi 9 h</span></li><li><span>Type</span><span>Visite de chantier</span></li></ul></div>
+            <div class="msg bot">Réservé. García est confirmé jeudi à 9 h.
+              <div class="reply-card"><strong>Rendez-vous confirmé</strong><ul><li><span>Client</span><span>García</span></li><li><span>Quand</span><span>Jeudi 9 h</span></li><li><span>Statut</span><span>Confirmé</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro-entreprise · déplacer</p>
+          <p class="talk-kicker">Micro-entreprise · annuler</p>
           <div class="chat">
-            <p class="msg you">Déplacez Marta à mercredi 11 h. Elle a demandé à changer.</p>
-            <div class="msg bot">Changement préparé : Marta de mardi 10 h à mercredi 11 h. Confirmez et je mets à jour.
-              <div class="reply-card"><strong>Changement de rendez-vous</strong><ul><li><span>Avant</span><span>Mardi 10 h</span></li><li><span>Maintenant</span><span>Mercredi 11 h</span></li><li><span>Statut</span><span>En attente de vous</span></li></ul></div>
+            <p class="msg you">Annulez la visite de Marta mardi à 10 h. Elle a demandé à l’annuler.</p>
+            <div class="msg bot">La visite de Marta mardi à 10 h est prête à être annulée. Confirmez et je libère le créneau.
+              <div class="reply-card"><strong>Annuler le rendez-vous</strong><ul><li><span>Cliente</span><span>Marta Ruiz</span></li><li><span>Quand</span><span>Mardi 10 h</span></li><li><span>Statut</span><span>En attente de vous</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-6">Déplacez Marta à mercredi 11 h.</code>
+            <code id="talk-booking-6">Annulez la visite de Marta mardi à 10 h.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-6" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Vous gardez la main</p>
           <h2>Rien d'officiel ne part sans votre accord.</h2>
-          <p>Votre bot peut consulter l’agenda et préparer un changement. Il ne déplace ni n’annule le rendez-vous d’un client avant votre confirmation.</p>
-          <ul class="ticks"><li>Les nouvelles visites sont montrées avant d’être enregistrées</li><li>Un créneau bloqué reste bloqué jusqu’à ce que vous le rouvriez</li><li>Les clients ne voient que les horaires que vous proposez</li></ul>
+          <p>Votre bot peut consulter l’agenda et réserver une visite quand vous le demandez. Il n’approuve, ne refuse ni n’annule le rendez-vous d’un client avant votre confirmation.</p>
+          <ul class="ticks"><li>Une nouvelle visite est enregistrée comme confirmée dès que vous demandez à la réserver</li><li>Approuver, refuser ou annuler attend votre accord</li><li>Les horaires réservables restent ceux que vous avez réglés dans l’appli web</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Vous gardez la main</span>

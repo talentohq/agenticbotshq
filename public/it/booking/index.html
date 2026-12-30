@@ -84,7 +84,7 @@
       <p class="crumb"><a href="/it/">Home</a> · <span>Moduli</span> · <span>Prenotazioni</span></p>
       <p class="label">Prenotazioni</p>
       <h1>Il cliente sceglie un orario. Tu tieni l’agenda in una frase.</h1>
-      <p class="lede">Chiedi chi arriva domani, blocca una mattina o condividi un link di prenotazione. Il bot controlla il calendario al posto tuo.</p>
+      <p class="lede">Chiedi chi arriva domani, controlla gli orari liberi o prenota una visita. Il bot controlla il calendario al posto tuo.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=it&amp;bundle=agentic-bots">Inizia la prova di 14 giorni</a>
         <a class="btn btn-soft" href="/it/guide/">Guida</a>
@@ -129,15 +129,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Studio · bloccare</p>
+          <p class="talk-kicker">Studio · richiesta</p>
           <div class="chat">
-            <p class="msg you">Blocca martedì mattina. Sono in shooting.</p>
-            <div class="msg bot">Martedì mattina è bloccato. Quegli orari non compariranno nel link di prenotazione.
-              <div class="reply-card"><strong>Martedì</strong><ul><li><span>Mattina</span><span>Bloccata · shooting</span></li><li><span>Pomeriggio</span><span>Ancora libero</span></li></ul></div>
+            <p class="msg you">Approva la richiesta di Lena per giovedì alle 11.</p>
+            <div class="msg bot">Lena ha chiesto giovedì alle 11:00. Conferma e la approvo, poi glielo dico.
+              <div class="reply-card"><strong>Richiesta di appuntamento</strong><ul><li><span>Cliente</span><span>Lena Vogel</span></li><li><span>Quando</span><span>Giovedì 11:00</span></li><li><span>Stato</span><span>In attesa di te</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-2">Blocca martedì mattina.</code>
+            <code id="talk-booking-2">Approva la richiesta di Lena per giovedì alle 11.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-2" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
               <span class="tip" role="status"></span>
@@ -148,8 +148,8 @@
           <p class="talk-kicker">Artigiano · nuova visita</p>
           <div class="chat">
             <p class="msg you">Prenota un sopralluogo con García giovedì alle 9.</p>
-            <div class="msg bot">Giovedì alle 9:00 è libero. Ho preparato la visita. Conferma e la salvo.
-              <div class="reply-card"><strong>Appuntamento in bozza</strong><ul><li><span>Cliente</span><span>García</span></li><li><span>Quando</span><span>Giovedì 9:00</span></li><li><span>Tipo</span><span>Sopralluogo</span></li></ul></div>
+            <div class="msg bot">Prenotato. García è confermato giovedì alle 9:00.
+              <div class="reply-card"><strong>Appuntamento confermato</strong><ul><li><span>Cliente</span><span>García</span></li><li><span>Quando</span><span>Giovedì 9:00</span></li><li><span>Stato</span><span>Confermato</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Microimpresa · spostare</p>
+          <p class="talk-kicker">Microimpresa · cancellare</p>
           <div class="chat">
-            <p class="msg you">Sposta Marta a mercoledì alle 11. Ha chiesto di cambiare.</p>
-            <div class="msg bot">Modifica preparata: Marta da martedì 10:00 a mercoledì 11:00. Conferma e aggiorno.
-              <div class="reply-card"><strong>Cambio appuntamento</strong><ul><li><span>Prima</span><span>Martedì 10:00</span></li><li><span>Ora</span><span>Mercoledì 11:00</span></li><li><span>Stato</span><span>In attesa di te</span></li></ul></div>
+            <p class="msg you">Cancella la visita di Marta martedì alle 10. Ha chiesto di disdirla.</p>
+            <div class="msg bot">La visita di Marta martedì alle 10:00 è pronta da cancellare. Conferma e libero l’orario.
+              <div class="reply-card"><strong>Cancella appuntamento</strong><ul><li><span>Cliente</span><span>Marta Ruiz</span></li><li><span>Quando</span><span>Martedì 10:00</span></li><li><span>Stato</span><span>In attesa di te</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-6">Sposta Marta a mercoledì alle 11.</code>
+            <code id="talk-booking-6">Cancella la visita di Marta martedì alle 10.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-6" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Il controllo resta tuo</p>
           <h2>Niente di ufficiale parte senza il tuo OK.</h2>
-          <p>Il bot può controllare l’agenda e preparare una modifica. Non sposta né cancella l’appuntamento di un cliente finché non confermi.</p>
-          <ul class="ticks"><li>Le nuove visite si mostrano prima di essere salvate</li><li>Il tempo bloccato resta bloccato finché non lo riapri</li><li>I clienti vedono solo gli orari che offri tu</li></ul>
+          <p>Il bot può controllare l’agenda e prenotare una visita quando glielo chiedi. Non approva, non rifiuta e non cancella l’appuntamento di un cliente finché non confermi.</p>
+          <ul class="ticks"><li>Una nuova visita si salva già confermata quando chiedi di prenotarla</li><li>Approvare, rifiutare o cancellare aspetta il tuo OK</li><li>Gli orari prenotabili restano quelli che hai impostato nell’app web</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Il controllo resta tuo</span>

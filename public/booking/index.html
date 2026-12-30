@@ -84,7 +84,7 @@
       <p class="crumb"><a href="/">Home</a> · <span>Modules</span> · <span>Booking</span></p>
       <p class="label">Booking calendars</p>
       <h1>Let clients pick a time. Keep the diary in a sentence.</h1>
-      <p class="lede">Ask who is booked tomorrow, block a morning, or share a booking link. Your bot checks the calendar so you do not have to.</p>
+      <p class="lede">Ask who is booked tomorrow, check free times, or book a visit. Your bot checks the calendar so you do not have to.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=en&amp;bundle=agentic-bots">Start 14-day free trial</a>
         <a class="btn btn-soft" href="/guide/">Guide</a>
@@ -129,15 +129,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Studio · block time</p>
+          <p class="talk-kicker">Studio · booking request</p>
           <div class="chat">
-            <p class="msg you">Block Tuesday morning. I’m on a shoot.</p>
-            <div class="msg bot">Tuesday morning is blocked. Clients will not see those times on the booking link.
-              <div class="reply-card"><strong>Tuesday</strong><ul><li><span>Morning</span><span>Blocked · shoot</span></li><li><span>Afternoon</span><span>Still open</span></li></ul></div>
+            <p class="msg you">Approve Lena&#x27;s request for Thursday at 11.</p>
+            <div class="msg bot">Lena asked for Thursday at 11:00. Confirm and I&#x27;ll approve it and let her know.
+              <div class="reply-card"><strong>Booking request</strong><ul><li><span>Guest</span><span>Lena Vogel</span></li><li><span>When</span><span>Thursday 11:00</span></li><li><span>Status</span><span>Waiting for you</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-2">Block Tuesday morning.</code>
+            <code id="talk-booking-2">Approve Lena&#x27;s request for Thursday at 11.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-2" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -148,8 +148,8 @@
           <p class="talk-kicker">Trades · new visit</p>
           <div class="chat">
             <p class="msg you">Book a site visit with García on Thursday at 9.</p>
-            <div class="msg bot">Thursday 9:00 is free. I drafted the visit. Confirm and I’ll save it.
-              <div class="reply-card"><strong>Draft appointment</strong><ul><li><span>Client</span><span>García</span></li><li><span>When</span><span>Thursday 9:00</span></li><li><span>Type</span><span>Site visit</span></li></ul></div>
+            <div class="msg bot">Booked. García is confirmed for Thursday at 9:00.
+              <div class="reply-card"><strong>Confirmed appointment</strong><ul><li><span>Client</span><span>García</span></li><li><span>When</span><span>Thursday 9:00</span></li><li><span>Status</span><span>Confirmed</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro business · move</p>
+          <p class="talk-kicker">Micro business · cancel</p>
           <div class="chat">
-            <p class="msg you">Move Marta to Wednesday at 11. She asked to change.</p>
-            <div class="msg bot">Draft change: Marta from Tuesday 10:00 to Wednesday 11:00. Confirm and I’ll update it.
-              <div class="reply-card"><strong>Appointment change</strong><ul><li><span>Was</span><span>Tuesday 10:00</span></li><li><span>Now</span><span>Wednesday 11:00</span></li><li><span>Status</span><span>Waiting for you</span></li></ul></div>
+            <p class="msg you">Cancel Marta&#x27;s visit on Tuesday at 10. She asked to call it off.</p>
+            <div class="msg bot">Marta&#x27;s Tuesday 10:00 visit is ready to cancel. Confirm and I&#x27;ll free the slot.
+              <div class="reply-card"><strong>Cancel appointment</strong><ul><li><span>Guest</span><span>Marta Ruiz</span></li><li><span>When</span><span>Tuesday 10:00</span></li><li><span>Status</span><span>Waiting for you</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-6">Move Marta to Wednesday at 11.</code>
+            <code id="talk-booking-6">Cancel Marta&#x27;s visit on Tuesday at 10.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-6" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">You stay in control</p>
           <h2>Nothing official goes out without your OK.</h2>
-          <p>Your bot can check the diary and draft a change. It does not move or cancel a client appointment until you confirm.</p>
-          <ul class="ticks"><li>New visits are previewed before they are saved</li><li>Blocked time stays blocked until you reopen it</li><li>Clients only see the hours you choose to offer</li></ul>
+          <p>Your bot can check the diary and book a visit when you ask. It does not approve, decline or cancel a client appointment until you confirm.</p>
+          <ul class="ticks"><li>A new visit is saved as confirmed once you ask to book it</li><li>Approving, declining or cancelling waits for your OK</li><li>Bookable hours stay as you set them in the web app</li></ul>
         </div>
         <div class="guard">
           <span class="lock">You stay in control</span>

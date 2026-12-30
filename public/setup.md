@@ -199,11 +199,14 @@ There is **no** `create_quote` tool in the TalentoHQ MCP/CLI surface. Do not inv
 ### Appointments vs public booking calendars
 
 - If a calendar already exists, you may list slots and create or manage appointments.
+- `create_appointment` saves a confirmed appointment immediately. There is no preview or extra confirmation step. Call it only once the owner has clearly asked to book, with the guest, date and time settled.
+- `manage_appointment` can only approve, decline, cancel or delete. Approve, decline and cancel show a preview first because they email the guest.
+- There is no tool to block time, move an appointment, or change availability. Availability and public booking calendars are changed only in the web app. To put someone on a different time, cancel the old appointment after confirmation and book a new one.
 - **Creating or configuring public booking calendars** (availability rules and public booking links) is **web-UI only**. Do not invent a calendar-creation tool.
 
 ## Write safety contract
 
-- Writes that change lasting records use a **server-authoritative preview** (`preview` state).
+- Writes that change lasting records use a **server-authoritative preview** (`preview` state), except `create_appointment`, which saves a confirmed appointment immediately.
 - Present the preview to the owner in their language. Never recompute totals, tax, or invoice numbers yourself.
 - Irreversible actions such as `send_invoice` require **explicit owner confirmation**.
 - CLI: `talento action confirm <preview-id>`
@@ -238,7 +241,7 @@ Finish in the owner's language with:
 
 ## Mandatory safety and scope rules
 
-- **Always preview before saving or issuing writes.** Present server-calculated totals (subtotal, tax, withholding, total, currency, client, due date) clearly to the owner.
+- **Always preview before saving or issuing writes**, except when the live tool saves immediately (for example `create_appointment`). Present server-calculated totals (subtotal, tax, withholding, total, currency, client, due date) clearly to the owner.
 - **Explicit confirmation is required before issuing an invoice or sending any external communication.** Wait for the owner's clear "yes", then confirm the exact preview ID.
 - **Never invent billing details.** Ask the owner when anything is missing.
 - **Respect server calculations.** Always report the numbers returned by TalentoHQ.
