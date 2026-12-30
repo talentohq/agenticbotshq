@@ -227,7 +227,7 @@ MODULE_NAV = {
         "quotes": ("Quotes", "Proposals you can turn into invoices"),
         "projects": ("Projects", "Tasks, deadlines and daily briefings"),
         "booking": ("Booking", "Appointments and booking links"),
-        "documents": ("Documents", "File and organise contracts"),
+        "documents": ("Documents", "File PDFs into a category"),
         "time-tracking": ("Time tracking", "Clock-ins and worked hours"),
     },
     "es": {
@@ -237,7 +237,7 @@ MODULE_NAV = {
         "quotes": ("Presupuestos", "Propuestas que pasan a factura"),
         "projects": ("Proyectos", "Tareas, plazos y resumen del día"),
         "booking": ("Reservas", "Citas y enlaces para reservar"),
-        "documents": ("Documentos", "Archivar y ordenar contratos"),
+        "documents": ("Documentos", "Archivar PDF en una categoría"),
         "time-tracking": ("Control horario", "Fichajes y horas trabajadas"),
     },
     "de": {
@@ -247,7 +247,7 @@ MODULE_NAV = {
         "quotes": ("Angebote", "Offerten, die zur Rechnung werden"),
         "projects": ("Projekte", "Aufgaben, Fristen und Tagesbriefing"),
         "booking": ("Buchungen", "Termine und Buchungslinks"),
-        "documents": ("Dokumente", "Verträge ablegen und ordnen"),
+        "documents": ("Dokumente", "PDFs in einer Kategorie ablegen"),
         "time-tracking": ("Zeiterfassung", "Einstempeln und Arbeitsstunden"),
     },
     "fr": {
@@ -257,7 +257,7 @@ MODULE_NAV = {
         "quotes": ("Devis", "Propositions convertibles en facture"),
         "projects": ("Projets", "Tâches, échéances et brief du jour"),
         "booking": ("Réservations", "Rendez-vous et liens de réservation"),
-        "documents": ("Documents", "Classer et ranger les contrats"),
+        "documents": ("Documents", "Classer des PDF dans une catégorie"),
         "time-tracking": ("Suivi du temps", "Pointages et heures travaillées"),
     },
     "it": {
@@ -267,7 +267,7 @@ MODULE_NAV = {
         "quotes": ("Preventivi", "Proposte da trasformare in fattura"),
         "projects": ("Progetti", "Attività, scadenze e briefing"),
         "booking": ("Prenotazioni", "Appuntamenti e link di prenotazione"),
-        "documents": ("Documenti", "Archiviare e organizzare i contratti"),
+        "documents": ("Documenti", "Archiviare PDF in una categoria"),
         "time-tracking": ("Registrazione ore", "Timbrature e ore lavorate"),
     },
 }

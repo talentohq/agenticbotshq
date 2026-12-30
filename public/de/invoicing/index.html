@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/" aria-current="page"><b>Rechnungen</b><span>Offene Rechnungen und Zahlungen</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Offerten, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und Tagesbriefing</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und Buchungslinks</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Verträge ablegen und ordnen</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/" aria-current="page"><b>Rechnungen</b><span>Offene Rechnungen und Zahlungen</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Offerten, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und Tagesbriefing</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und Buchungslinks</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>PDFs in einer Kategorie ablegen</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Kleinstunternehmen · aus Stunden</p>
+          <p class="talk-kicker">Kleinstunternehmen · Entwurf</p>
           <div class="chat">
-            <p class="msg you">Stellen Sie Acme die Stunden dieser Woche in Rechnung.</p>
-            <div class="msg bot">Entwurf aus 11,5 erfassten Stunden bereit. Prüfen Sie die Zeilen, bevor ich etwas speichere.
-              <div class="reply-card"><strong>Entwurf aus der Zeiterfassung</strong><ul><li><span>Acme · 11,5 Std.</span><span>690,00 €</span></li><li><span>MwSt. 21 %</span><span>144,90 €</span></li><li><span>Summe</span><span>834,90 €</span></li></ul></div>
+            <p class="msg you">Machen Sie einen Rechnungsentwurf für Acme: 11,5 Designstunden zu 60 €.</p>
+            <div class="msg bot">Hier ist der Entwurf. Es wurde noch nichts gespeichert. Bitte prüfen Sie die Summen.
+              <div class="reply-card"><strong>Entwurf · Acme</strong><ul><li><span>Acme · 11,5 Std.</span><span>690,00 €</span></li><li><span>MwSt. 21 %</span><span>144,90 €</span></li><li><span>Summe</span><span>834,90 €</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-6">Stellen Sie Acme die Stunden dieser Woche in Rechnung.</code>
+            <code id="talk-invoicing-6">Machen Sie einen Rechnungsentwurf für Acme: 11,5 Designstunden zu 60 €.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -219,7 +219,7 @@
         <h2>Wie Rechnungen mit dem Rest des Geschäfts zusammenhängen</h2>
       </div>
       <ol class="flow-strip">
-          <li><h3>Stunden werden zur Rechnung</h3><p>Erfasste Zeit wird zum Entwurf mit genauen Summen.</p><a href="/de/time-tracking/">Zeiterfassung öffnen</a></li>
+          <li><h3>Stunden werden zur Rechnung</h3><p>Sie können einen Entwurf mit den Stunden und dem Satz machen, die Sie nennen.</p><a href="/de/time-tracking/">Zeiterfassung öffnen</a></li>
           <li><h3>Ein Ja wird zur Rechnung</h3><p>Ein angenommenes Angebot kann zur Rechnung werden.</p><a href="/de/quotes/">Angebote öffnen</a></li>
           <li><h3>Dann nachfassen</h3><p>Offene und überfällige Beträge kommen aus den ausgestellten Rechnungen.</p><a href="/de/crm/">CRM öffnen</a></li>
       </ol>

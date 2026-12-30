@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/es/crm/"><b>CRM</b><span>Clientes, contactos y seguimientos</span></a></li><li><a href="/es/invoicing/" aria-current="page"><b>Facturación</b><span>Impagos, vencidas y cobros</span></a></li><li><a href="/es/expenses/"><b>Gastos</b><span>Tickets, facturas y proveedores</span></a></li><li><a href="/es/quotes/"><b>Presupuestos</b><span>Propuestas que pasan a factura</span></a></li><li><a href="/es/projects/"><b>Proyectos</b><span>Tareas, plazos y resumen del día</span></a></li><li><a href="/es/booking/"><b>Reservas</b><span>Citas y enlaces para reservar</span></a></li><li><a href="/es/documents/"><b>Documentos</b><span>Archivar y ordenar contratos</span></a></li><li><a href="/es/time-tracking/"><b>Control horario</b><span>Fichajes y horas trabajadas</span></a></li>
+              <li><a href="/es/crm/"><b>CRM</b><span>Clientes, contactos y seguimientos</span></a></li><li><a href="/es/invoicing/" aria-current="page"><b>Facturación</b><span>Impagos, vencidas y cobros</span></a></li><li><a href="/es/expenses/"><b>Gastos</b><span>Tickets, facturas y proveedores</span></a></li><li><a href="/es/quotes/"><b>Presupuestos</b><span>Propuestas que pasan a factura</span></a></li><li><a href="/es/projects/"><b>Proyectos</b><span>Tareas, plazos y resumen del día</span></a></li><li><a href="/es/booking/"><b>Reservas</b><span>Citas y enlaces para reservar</span></a></li><li><a href="/es/documents/"><b>Documentos</b><span>Archivar PDF en una categoría</span></a></li><li><a href="/es/time-tracking/"><b>Control horario</b><span>Fichajes y horas trabajadas</span></a></li>
             </ul>
           </li>
           <li><a href="/es/guide/">Guía</a></li>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Microempresa · desde horas</p>
+          <p class="talk-kicker">Microempresa · borrador</p>
           <div class="chat">
-            <p class="msg you">Factura a Acme las horas que apuntamos esta semana.</p>
-            <div class="msg bot">Borrador listo a partir de 11,5 horas. Revisa las líneas antes de que guarde nada.
-              <div class="reply-card"><strong>Borrador desde el control horario</strong><ul><li><span>Acme · 11,5 h</span><span>690,00 €</span></li><li><span>IVA 21 %</span><span>144,90 €</span></li><li><span>Total</span><span>834,90 €</span></li></ul></div>
+            <p class="msg you">Prepara un borrador de factura para Acme: 11,5 horas de diseño a 60 € la hora.</p>
+            <div class="msg bot">Aquí tienes el borrador. Aún no se ha guardado nada. Revisa los totales.
+              <div class="reply-card"><strong>Borrador · Acme</strong><ul><li><span>Acme · 11,5 h</span><span>690,00 €</span></li><li><span>IVA 21 %</span><span>144,90 €</span></li><li><span>Total</span><span>834,90 €</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-6">Factura a Acme las horas de esta semana.</code>
+            <code id="talk-invoicing-6">Prepara un borrador de factura para Acme: 11,5 horas de diseño a 60 € la hora.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
               <span class="tip" role="status"></span>
@@ -219,7 +219,7 @@
         <h2>Cómo encaja la facturación con el resto del negocio</h2>
       </div>
       <ol class="flow-strip">
-          <li><h3>Las horas se vuelven factura</h3><p>El tiempo apuntado pasa a un borrador con totales exactos.</p><a href="/es/time-tracking/">Ver control horario</a></li>
+          <li><h3>Las horas se vuelven factura</h3><p>Puedes preparar un borrador con las horas y el precio que tú digas.</p><a href="/es/time-tracking/">Ver control horario</a></li>
           <li><h3>Un sí se vuelve factura</h3><p>Un presupuesto aceptado puede convertirse en factura.</p><a href="/es/quotes/">Ver presupuestos</a></li>
           <li><h3>Luego reclamas</h3><p>Los impagos y vencidos salen de las facturas que emitiste.</p><a href="/es/crm/">Ver CRM</a></li>
       </ol>

@@ -178,7 +178,7 @@ Verified auto-configurable surface (use only if exposed):
 | Expenses and purchases | `list_expense_categories`, `create_expense`, `create_purchase_invoice`, `create_purchase_order` | `talento expenses`, `purchases` |
 | Appointments on **existing** calendars | `list_appointment_slots`, `create_appointment`, `list_appointments`, `manage_appointment` | `talento appointments` |
 | Documents | `list_document_categories`, `create_document` | `talento documents` |
-| Time tracking | `list_clock_ins`, `create_clock_in`, `update_clock_in`, `auto_clock_ins` | `talento time` |
+| Time tracking | `start_activity`, `stop_activity`, `get_employee_current_activity`, `list_clock_ins`, `create_clock_in`, `update_clock_in` | `talento time` |
 | Won commercial deal → draft invoice | `convert_opportunity_to_invoice` | `talento opportunities convert-to-invoice` |
 
 Suggested setup sequence:
@@ -204,9 +204,16 @@ There is **no** `create_quote` tool in the TalentoHQ MCP/CLI surface. Do not inv
 - There is no tool to block time, move an appointment, or change availability. Availability and public booking calendars are changed only in the web app. To put someone on a different time, cancel the old appointment after confirmation and book a new one.
 - **Creating or configuring public booking calendars** (availability rules and public booking links) is **web-UI only**. Do not invent a calendar-creation tool.
 
+### Documents and time tracking
+
+- Document tools can only file a PDF or image the owner attached in the chat, with an optional name and category, and list document categories. There is no tool to find, rename, list filed documents, or attach a file to a client, project or existing expense.
+- `create_document` files immediately. There is no preview step.
+- Time tools can start and stop the current activity, check whether someone is clocked in, list clock-ins, and create or correct a clock-in record. There is no tool to list unbilled hours by client or turn tracked hours into an invoice.
+- A draft invoice can still be created with the invoicing tools when the owner names the client, hours and rate.
+
 ## Write safety contract
 
-- Writes that change lasting records use a **server-authoritative preview** (`preview` state), except `create_appointment`, which saves a confirmed appointment immediately.
+- Writes that change lasting records use a **server-authoritative preview** (`preview` state), except tools that save immediately, such as `create_appointment`, `create_document`, `start_activity` and `stop_activity`.
 - Present the preview to the owner in their language. Never recompute totals, tax, or invoice numbers yourself.
 - Irreversible actions such as `send_invoice` require **explicit owner confirmation**.
 - CLI: `talento action confirm <preview-id>`
@@ -234,14 +241,14 @@ Finish in the owner's language with:
 2. The web-app checklist above, only the items still unfinished.
 3. **2–3 tailored example prompts** they can try immediately for their specific business. Examples:
    - Designer: “Add Lena as a client”, “Draft an invoice for 6 hours of design”, “Who hasn’t paid me?”
-   - Trades: “Book a site visit Thursday at 9”, “Log today’s hours on the García job”, “Find the timber invoice”
+   - Trades: “Book a site visit Thursday at 9”, “Start tracking the García job”, “Find the timber invoice”
    - Consultant: “What’s due this week?”, “Create an opportunity for the Acme workshop”, “Log a €38.60 train ticket”
 
 ---
 
 ## Mandatory safety and scope rules
 
-- **Always preview before saving or issuing writes**, except when the live tool saves immediately (for example `create_appointment`). Present server-calculated totals (subtotal, tax, withholding, total, currency, client, due date) clearly to the owner.
+- **Always preview before saving or issuing writes**, except when the live tool saves immediately (for example `create_appointment`, `create_document`, `start_activity` or `stop_activity`). Present server-calculated totals (subtotal, tax, withholding, total, currency, client, due date) clearly to the owner.
 - **Explicit confirmation is required before issuing an invoice or sending any external communication.** Wait for the owner's clear "yes", then confirm the exact preview ID.
 - **Never invent billing details.** Ask the owner when anything is missing.
 - **Respect server calculations.** Always report the numbers returned by TalentoHQ.

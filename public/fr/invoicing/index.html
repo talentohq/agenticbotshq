@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/" aria-current="page"><b>Facturation</b><span>Impayés, retards et paiements</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Propositions convertibles en facture</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et brief du jour</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Rendez-vous et liens de réservation</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Classer et ranger les contrats</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
+              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/" aria-current="page"><b>Facturation</b><span>Impayés, retards et paiements</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Propositions convertibles en facture</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et brief du jour</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Rendez-vous et liens de réservation</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Classer des PDF dans une catégorie</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
             </ul>
           </li>
           <li><a href="/fr/guide/">Guide</a></li>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro-entreprise · depuis les heures</p>
+          <p class="talk-kicker">Micro-entreprise · brouillon</p>
           <div class="chat">
-            <p class="msg you">Facturez à Acme les heures notées cette semaine.</p>
-            <div class="msg bot">Brouillon prêt à partir de 11,5 heures. Vérifiez les lignes avant que j’enregistre quoi que ce soit.
-              <div class="reply-card"><strong>Brouillon depuis le suivi du temps</strong><ul><li><span>Acme · 11,5 h</span><span>690,00 €</span></li><li><span>TVA 21 %</span><span>144,90 €</span></li><li><span>Total</span><span>834,90 €</span></li></ul></div>
+            <p class="msg you">Préparez un brouillon de facture pour Acme : 11,5 heures de design à 60 € de l’heure.</p>
+            <div class="msg bot">Voici le brouillon. Rien n’est encore enregistré. Vérifiez les totaux.
+              <div class="reply-card"><strong>Brouillon · Acme</strong><ul><li><span>Acme · 11,5 h</span><span>690,00 €</span></li><li><span>TVA 21 %</span><span>144,90 €</span></li><li><span>Total</span><span>834,90 €</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-6">Facturez à Acme les heures de cette semaine.</code>
+            <code id="talk-invoicing-6">Préparez un brouillon de facture pour Acme : 11,5 heures de design à 60 € de l’heure.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -219,7 +219,7 @@
         <h2>Comment la facturation rejoint le reste de l’activité</h2>
       </div>
       <ol class="flow-strip">
-          <li><h3>Les heures deviennent une facture</h3><p>Le temps noté devient un brouillon avec totaux exacts.</p><a href="/fr/time-tracking/">Voir le suivi du temps</a></li>
+          <li><h3>Les heures deviennent une facture</h3><p>Vous pouvez préparer un brouillon avec les heures et le tarif que vous indiquez.</p><a href="/fr/time-tracking/">Voir le suivi du temps</a></li>
           <li><h3>Un oui devient une facture</h3><p>Un devis accepté peut devenir la facture.</p><a href="/fr/quotes/">Voir les devis</a></li>
           <li><h3>Puis vous relancez</h3><p>Impayés et retards partent des factures émises.</p><a href="/fr/crm/">Voir le CRM</a></li>
       </ol>

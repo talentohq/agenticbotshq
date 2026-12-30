@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time tracking — AgenticBotsHQ</title>
-<meta name="description" content="Clock in, log hours against clients and projects, and turn worked time into invoices by talking to your bot.">
+<meta name="description" content="Clock in, stop the timer, check this week&#x27;s hours, and correct a clock-in by talking to your bot.">
 <link rel="canonical" href="https://agenticbotshq.com/time-tracking/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/time-tracking/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/time-tracking/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Time tracking — AgenticBotsHQ">
-<meta property="og:description" content="Clock in, log hours against clients and projects, and turn worked time into invoices by talking to your bot.">
+<meta property="og:description" content="Clock in, stop the timer, check this week&#x27;s hours, and correct a clock-in by talking to your bot.">
 <meta property="og:url" content="https://agenticbotshq.com/time-tracking/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Time tracking — AgenticBotsHQ">
-<meta name="twitter:description" content="Clock in, log hours against clients and projects, and turn worked time into invoices by talking to your bot.">
+<meta name="twitter:description" content="Clock in, stop the timer, check this week&#x27;s hours, and correct a clock-in by talking to your bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Unpaid invoices and recorded payments</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Proposals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and booking links</span></a></li><li><a href="/documents/"><b>Documents</b><span>File and organise contracts</span></a></li><li><a href="/time-tracking/" aria-current="page"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Unpaid invoices and recorded payments</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Proposals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and daily briefings</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and booking links</span></a></li><li><a href="/documents/"><b>Documents</b><span>File PDFs into a category</span></a></li><li><a href="/time-tracking/" aria-current="page"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
             </ul>
           </li>
           <li><a href="/guide/">Guide</a></li>
@@ -83,8 +83,8 @@
     <div class="wrap">
       <p class="crumb"><a href="/">Home</a> · <span>Modules</span> · <span>Time tracking</span></p>
       <p class="label">Time tracking</p>
-      <h1>Log the hours while you still remember them.</h1>
-      <p class="lede">Say “3 hours on Acme today.” Your bot records it. At the end of the week those hours can become a draft invoice.</p>
+      <h1>Start the timer when the work starts.</h1>
+      <p class="lede">Say you are starting, stop when you finish, and ask how many hours you worked this week.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=en&amp;bundle=agentic-bots">Start 14-day free trial</a>
         <a class="btn btn-soft" href="/guide/">Guide</a>
@@ -96,11 +96,11 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>What this takes off your plate</h2>
-        <p>You clock in, add a block of time, or ask how many hours a client used this month. When you are ready, the same hours can feed a draft invoice.</p>
+        <p>You clock in, clock out, add a missed clock-in, or correct yesterday&#x27;s start time. Your bot can also tell you how many hours you worked this week.</p>
       </article>
       <article class="mod-panel soft">
         <h2>The daily headache</h2>
-        <p>Friday arrives and the week is a blur. Hours get guessed. Unbilled time is money you already earned.</p>
+        <p>Friday arrives and the week is a blur. Hours get guessed. A missed clock-in is easy to forget.</p>
       </article>
     </div>
   </section>
@@ -113,15 +113,15 @@
       </div>
       <div class="talk-grid">
         <article class="talk-card">
-          <p class="talk-kicker">Freelancer · end of day</p>
+          <p class="talk-kicker">Freelancer · start</p>
           <div class="chat">
-            <p class="msg you">Log 3 hours on Acme today for homepage design.</p>
-            <div class="msg bot">Logged 3 hours on Acme, homepage design, today.
-              <div class="reply-card"><strong>Time entry</strong><ul><li><span>Client</span><span>Acme</span></li><li><span>Hours</span><span>3.0</span></li><li><span>Note</span><span>Homepage design</span></li></ul></div>
+            <p class="msg you">Start tracking the Nórdico job.</p>
+            <div class="msg bot">Started. Tell me when to stop.
+              <div class="reply-card"><strong>Clocked in</strong><ul><li><span>Job</span><span>Nórdico</span></li><li><span>Started</span><span>Now</span></li><li><span>Status</span><span>Running</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-time-tracking-1">Log 3 hours on Acme today for homepage design.</code>
+            <code id="talk-time-tracking-1">Start tracking the Nórdico job.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-1" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -129,15 +129,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Consultant · clock in</p>
+          <p class="talk-kicker">Consultant · stop</p>
           <div class="chat">
-            <p class="msg you">Clock me in on the Nórdico workshop.</p>
-            <div class="msg bot">Clocked in on Nórdico workshop. Tell me when to clock out.
-              <div class="reply-card"><strong>Clocked in</strong><ul><li><span>Project</span><span>Nórdico workshop</span></li><li><span>Started</span><span>Now</span></li><li><span>Status</span><span>Running</span></li></ul></div>
+            <p class="msg you">Stop the timer.</p>
+            <div class="msg bot">Stopped. Today&#x27;s clock-in is closed.
+              <div class="reply-card"><strong>Clocked out</strong><ul><li><span>Started</span><span>9:10</span></li><li><span>Stopped</span><span>Now</span></li><li><span>Status</span><span>Closed</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-time-tracking-2">Clock me in on the Nórdico workshop.</code>
+            <code id="talk-time-tracking-2">Stop the timer.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-2" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -147,13 +147,13 @@
         <article class="talk-card">
           <p class="talk-kicker">Studio · week total</p>
           <div class="chat">
-            <p class="msg you">How many hours did we log for Acme this week?</p>
-            <div class="msg bot">11.5 hours on Acme this week, across design and review.
-              <div class="reply-card"><strong>Acme · this week</strong><ul><li><span>Design</span><span>8.0 h</span></li><li><span>Review</span><span>3.5 h</span></li><li><span>Total</span><span>11.5 h</span></li></ul></div>
+            <p class="msg you">How many hours did I work this week?</p>
+            <div class="msg bot">32 hours this week, across Monday to Friday.
+              <div class="reply-card"><strong>This week</strong><ul><li><span>Monday to Thursday</span><span>26.0 h</span></li><li><span>Friday</span><span>6.0 h</span></li><li><span>Total</span><span>32.0 h</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-time-tracking-3">How many hours did we log for Acme this week?</code>
+            <code id="talk-time-tracking-3">How many hours did I work this week?</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-3" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -161,15 +161,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Trades · site day</p>
+          <p class="talk-kicker">Trades · missed clock-in</p>
           <div class="chat">
-            <p class="msg you">I was on the García site from 8 to 2, with a 30-minute break.</p>
-            <div class="msg bot">Logged 5.5 hours on García kitchen for today.
-              <div class="reply-card"><strong>García kitchen</strong><ul><li><span>On site</span><span>8:00–14:00</span></li><li><span>Break</span><span>30 min</span></li><li><span>Logged</span><span>5.5 h</span></li></ul></div>
+            <p class="msg you">I started at 8 and finished at 2 today. Please add that clock-in.</p>
+            <div class="msg bot">Clock-in saved for today, 8:00 to 14:00.
+              <div class="reply-card"><strong>Clock-in added</strong><ul><li><span>Day</span><span>Today</span></li><li><span>Time</span><span>8:00–14:00</span></li><li><span>Hours</span><span>6.0</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-time-tracking-4">Log García site time from 8 to 2 with a 30-minute break.</code>
+            <code id="talk-time-tracking-4">I started at 8 and finished at 2 today. Please add that clock-in.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-4" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -177,15 +177,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Sole trader · unbilled</p>
+          <p class="talk-kicker">Sole trader · now</p>
           <div class="chat">
-            <p class="msg you">Which hours have not been invoiced yet?</p>
-            <div class="msg bot">18 unbilled hours. Most of them are Acme and Lena Vogel.
-              <div class="reply-card"><strong>Unbilled hours</strong><ul><li><span>Acme</span><span>11.5 h</span></li><li><span>Lena Vogel</span><span>4.0 h</span></li><li><span>Marta Ruiz</span><span>2.5 h</span></li></ul></div>
+            <p class="msg you">Am I clocked in right now?</p>
+            <div class="msg bot">Yes. You clocked in at 9:10.
+              <div class="reply-card"><strong>Current clock-in</strong><ul><li><span>Started</span><span>9:10</span></li><li><span>Status</span><span>Running</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-time-tracking-5">Which hours have not been invoiced yet?</code>
+            <code id="talk-time-tracking-5">Am I clocked in right now?</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-5" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro business · to invoice</p>
+          <p class="talk-kicker">Micro business · correct</p>
           <div class="chat">
-            <p class="msg you">Turn this week’s Acme hours into a draft invoice.</p>
-            <div class="msg bot">Draft ready from 11.5 hours. Check the totals before anything is issued.
-              <div class="reply-card"><strong>Draft invoice from hours</strong><ul><li><span>Acme · 11.5 h</span><span>€690.00</span></li><li><span>VAT 21%</span><span>€144.90</span></li><li><span>Total</span><span>€834.90</span></li></ul></div>
+            <p class="msg you">Fix yesterday&#x27;s clock-in, I started at 9.</p>
+            <div class="msg bot">Yesterday&#x27;s clock-in now starts at 9:00.
+              <div class="reply-card"><strong>Clock-in corrected</strong><ul><li><span>Day</span><span>Yesterday</span></li><li><span>Start</span><span>9:00</span></li><li><span>Status</span><span>Updated</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-time-tracking-6">Turn this week&#x27;s Acme hours into a draft invoice.</code>
+            <code id="talk-time-tracking-6">Fix yesterday&#x27;s clock-in, I started at 9.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-time-tracking-6" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -219,8 +219,8 @@
         <h2>How time tracking connects with the rest of the business</h2>
       </div>
       <ol class="flow-strip">
-          <li><h3>Hours sit on the job</h3><p>Time is logged against the project and client.</p><a href="/projects/">Open Projects</a></li>
-          <li><h3>Hours become a bill</h3><p>Unbilled time turns into a draft invoice.</p><a href="/invoicing/">Open Invoicing</a></li>
+          <li><h3>Hours sit on the job</h3><p>Clock in when the job starts, and stop when you finish.</p><a href="/projects/">Open Projects</a></li>
+          <li><h3>Then draft the bill</h3><p>You can draft an invoice with the hours and rate you name.</p><a href="/invoicing/">Open Invoicing</a></li>
           <li><h3>Then you follow up</h3><p>Unpaid checks start from the invoice you issued.</p><a href="/crm/">Open CRM</a></li>
       </ol>
     </div>
@@ -232,14 +232,14 @@
         <div>
           <p class="label">You stay in control</p>
           <h2>Nothing official goes out without your OK.</h2>
-          <p>Logged hours stay a record until you ask for an invoice. The draft still shows exact totals, and issuing waits for your confirmation.</p>
-          <ul class="ticks"><li>You can correct a time entry before it is billed</li><li>Invoice drafts from hours still need your check</li><li>Nothing is issued without your say-so</li></ul>
+          <p>You can correct a clock-in after you check the times. A draft invoice still waits for your check, and issuing waits for your confirmation.</p>
+          <ul class="ticks"><li>You can correct a clock-in when the times are wrong</li><li>This week&#x27;s hours are a list, not an invoice</li><li>Nothing is issued without your say-so</li></ul>
         </div>
         <div class="guard">
           <span class="lock">You stay in control</span>
-          <p class="msg bot">Logged 3 hours on Acme, homepage design, today.</p>
-          <div class="reply-card"><strong>Time entry</strong>
-            <ul><li><span>Client</span><span>Acme</span></li><li><span>Hours</span><span>3.0</span></li><li><span>Note</span><span>Homepage design</span></li></ul>
+          <p class="msg bot">Started. Tell me when to stop.</p>
+          <div class="reply-card"><strong>Clocked in</strong>
+            <ul><li><span>Job</span><span>Nórdico</span></li><li><span>Started</span><span>Now</span></li><li><span>Status</span><span>Running</span></li></ul>
           </div>
         </div>
       </div>
