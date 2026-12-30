@@ -47,7 +47,7 @@ MODULES = {
             {
                 "kicker": "Sole trader · opportunity",
                 "you": "Mark the Acme redesign as won. They said yes this morning.",
-                "bot": "Acme redesign is marked as won. I can draft a quote or a project next, when you say so.",
+                "bot": "Acme redesign is marked as won. I can prepare a draft invoice or open a project next, when you say so.",
                 "card_title": "Acme redesign",
                 "card_rows": [("Status", "Won"), ("Contact", "Helen Cho"), ("Suggested next", "Open a project")],
                 "prompt": "Mark the Acme redesign as won.",
