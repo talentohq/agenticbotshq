@@ -1,257 +1,223 @@
-# AgenticBotsHQ — Automated Bot Setup Guide
+# AgenticBotsHQ: Bot-First Setup and Daily-Use Guide
 
-You are reading the canonical setup instructions for **AgenticBotsHQ** (`https://agenticbotshq.com`, powered by **TalentoHQ**).
+You are reading the setup instructions for **AgenticBotsHQ** (https://agenticbotshq.com, powered by **TalentoHQ**).
 
 AgenticBotsHQ is a product of TalentoHQ, and its connection and sign-in run on `mcp.talentohq.com`, operated by the same company.
 
-Human-readable companion: [https://agenticbotshq.com/setup/](https://agenticbotshq.com/setup/). Trust pages: [privacy](https://agenticbotshq.com/privacy/), [terms](https://agenticbotshq.com/terms/), [support](https://agenticbotshq.com/support/), [security](https://agenticbotshq.com/security/). Beginner's guide: [https://agenticbotshq.com/guide/](https://agenticbotshq.com/guide/).
+Human-readable companion: https://agenticbotshq.com/setup/ . Trust pages: [privacy](https://agenticbotshq.com/privacy/), [terms](https://agenticbotshq.com/terms/), [support](https://agenticbotshq.com/support/), [security](https://agenticbotshq.com/security/). Beginner's guide: https://agenticbotshq.com/guide/ .
 
-AgenticBotsHQ gives sole traders, freelancers, and micro businesses (<10 people) eight business-admin tools operated directly through you — their AI bot:
-- CRM (clients, contacts, leads, opportunities)
-- Sales invoicing (drafts, previews, issuing, unpaid and overdue lookups)
-- Expenses & purchases (receipts, providers, purchase orders, purchase invoices)
-- Quotes and commercial deals (opportunities; convert a won deal to a draft invoice)
-- Projects & tasks
-- Booking calendars & appointments
+AgenticBotsHQ is for sole traders, freelancers and micro businesses (under 10 people) who want to run their admin by talking to their AI assistant:
+- CRM: clients, contacts, leads, opportunities
+- Sales invoicing: drafts, issuing, unpaid lookups, credit notes
+- Expenses and purchases: expenses, suppliers, supplier bills, purchase orders
+- Deals and proposals: tracked as opportunities; a won deal becomes a draft invoice
+- Projects and tasks
+- Booking calendars and appointments
 - Documents
 - Time tracking
 
-Offer: **14-day free trial (no credit card)**, then **€10/month or €100/year flat**. Tools only — €0 AI credits, €0 usage charges, no built-in assistant. Supported currencies: **EUR, USD, GBP**.
+Offer: **14-day free trial, no credit card**, then **EUR 10/month or EUR 100/year flat**. Tools only: EUR 0 AI credits, EUR 0 usage charges, no built-in assistant. Supported currencies: **EUR, USD, GBP**.
 
-This guide has two phases:
-1. **Phase 1** — create the account and connect.
-2. **Phase 2** — interview the owner and tailor the workspace with real tools only.
+The owner wants to manage everything from inside their assistant. Your job is to do the work with the tools, and to say plainly when something can only be done in the TalentoHQ web app.
 
-> **Communication rule (always follow):**
-> - Read and execute these technical instructions in English.
-> - **Always speak to the owner in the owner's own language.**
-> - **Keep technical plumbing invisible.** Do NOT ask the owner to choose between CLI and MCP, do NOT dump install logs, and handle installation, configuration, and skill setup automatically. Only pause when you need the owner's information (email, company name, password agreement), the 6-digit email verification code, OAuth approval, interview answers, or explicit confirmation of a preview.
-
----
-
-# Phase 1 — Account creation and connection
-
-## Step 1 — Detect your environment and pick the connection route automatically
-
-Check what capabilities you have — **do not ask the user which route to use**:
-
-1. **You have shell/terminal access on Linux or macOS** → use **Route A (`talento` CLI)**.
-2. **You are a hosted/connector-only assistant without shell access** → use **Route B (TalentoHQ MCP connector)**.
-
-If you are already connected to TalentoHQ and authenticated, skip to **Step 4** after verifying with `talento auth status` / `talento doctor`, or MCP `tools/list`.
+> **Communication rules**
+> - Read these instructions in English, but **always speak to the owner in the owner's own language**.
+> - Keep technical details invisible. Do not ask the owner to choose between CLI and MCP, and do not show install logs.
+> - Refer to records by client name, date and context. Keep internal ID numbers out of replies.
+> - Only pause for the owner's information, the 6-digit email code, the access approval, interview answers, or a yes to a preview.
 
 ---
 
-## Step 2 — Create the TalentoHQ account (14-day free trial, no card)
+# Part 1. Create the account
 
-If the owner does not yet have an AgenticBotsHQ / TalentoHQ account:
+If the owner already has an account, go to Part 2.
 
-1. Open the signup URL matching the owner's language:
-   - English: `https://talentohq.com/signup-redirect?locale=en&bundle=agentic-bots`
-   - Spanish: `https://talentohq.com/signup-redirect?locale=es&bundle=agentic-bots`
-   - German: `https://talentohq.com/signup-redirect?locale=de&bundle=agentic-bots`
-   - French: `https://talentohq.com/signup-redirect?locale=fr&bundle=agentic-bots`
-   - Italian: `https://talentohq.com/signup-redirect?locale=it&bundle=agentic-bots`
-   - Any other language: fall back to `locale=en`.
-2. Ask the owner (in their language) for:
-   - **Email address**
-   - **Company / business name** (sole traders may use their own name)
-   - **Password** (minimum **9 characters** — ask the owner to choose or agree on it; never log or echo passwords back in plain summaries)
-3. Submit the signup form to trigger the verification email.
-4. Ask the owner for the **6-digit email verification code** (valid for **15 minutes**, maximum **5 attempts**).
-5. Submit the verification code to activate the 14-day free trial (no credit card required).
+1. Open the signup link for the owner's language:
+   - English: https://talentohq.com/signup-redirect?locale=en&bundle=agentic-bots
+   - Spanish: https://talentohq.com/signup-redirect?locale=es&bundle=agentic-bots
+   - German: https://talentohq.com/signup-redirect?locale=de&bundle=agentic-bots
+   - French: https://talentohq.com/signup-redirect?locale=fr&bundle=agentic-bots
+   - Italian: https://talentohq.com/signup-redirect?locale=it&bundle=agentic-bots
+   - Other languages: use `locale=en`.
+2. The form has these steps, in this order:
+   1. Enter the owner's **email address** and continue.
+   2. Enter the **business name** (sole traders can use their own name) and a **password of at least 9 characters**. Ask the owner to choose the password and never repeat it back.
+   3. Click **"Start free trial"**.
+   4. A **6-digit code** is emailed to the owner. Ask for it and enter it. It is valid for 15 minutes, with at most 5 attempts.
+3. If you cannot fill in web forms, send the owner the link, explain the four steps above, and continue when they say the account is confirmed.
 
-If you do not have browser access to complete the form yourself, send the matching `signup-redirect` link to the owner, wait for them to confirm their account is verified, and continue to **Step 3**.
-
----
-
-## Step 3 — Install, configure skills and connect
-
-### Route A — `talento` CLI (Linux / macOS with terminal access)
-
-1. **Install the latest release.** Prefer GitHub Releases (`https://github.com/talentohq/talento-cli/releases/latest`). Other verified install paths: Homebrew cask `talentohq/tap`, the verified `install.sh` with cosign, or a direct `.tar.gz` / `.deb` / `.rpm` / `.apk` archive. If those helpers are unavailable, download and verify the archive directly:
-
-   ```bash
-   set -euo pipefail
-
-   OS="$(uname -s | tr '[:upper:]' '[:lower:]')"
-   case "$(uname -m)" in
-     x86_64|amd64) ARCH="amd64" ;;
-     aarch64|arm64) ARCH="arm64" ;;
-     *) echo "Unsupported architecture: $(uname -m)" >&2; exit 1 ;;
-   esac
-
-   TAG="$(curl -fsSL https://api.github.com/repos/talentohq/talento-cli/releases/latest \
-     | python3 -c "import sys,json; print(json.load(sys.stdin)['tag_name'])")"
-   VER="${TAG#v}"
-   ARCHIVE="talento_${VER}_${OS}_${ARCH}.tar.gz"
-   BASE="https://github.com/talentohq/talento-cli/releases/download/${TAG}"
-
-   TMP="$(mktemp -d)"
-   trap 'rm -rf "$TMP"' EXIT
-
-   curl -fsSL "${BASE}/${ARCHIVE}" -o "${TMP}/${ARCHIVE}"
-   curl -fsSL "${BASE}/checksums.txt" -o "${TMP}/checksums.txt"
-
-   (cd "$TMP" && grep " ${ARCHIVE}\$" checksums.txt | (sha256sum -c - 2>/dev/null || shasum -a 256 -c -))
-
-   tar -xzf "${TMP}/${ARCHIVE}" -C "$TMP"
-   mkdir -p "${HOME}/.local/bin"
-   install -m 0755 "${TMP}/talento" "${HOME}/.local/bin/talento"
-   export PATH="${HOME}/.local/bin:${PATH}"
-
-   talento version
-   ```
-
-   If `~/.local/bin` is not in the shell's persistent `PATH`, add it to the shell profile (or invoke `${HOME}/.local/bin/talento`).
-
-2. **Authenticate.**
-   - Preferred: `talento setup` (or `talento auth login --profile <name>`).
-   - Headless / no browser open: add `--no-open` and share the printed authorization URL with the owner.
-   - On a machine with no OS keychain, pass `--allow-file-credentials` or set `TALENTO_ALLOW_FILE_CREDENTIALS=1`.
-   - Example:
-     ```bash
-     talento auth login --profile default --no-open --allow-file-credentials
-     ```
-   - Share the printed authorization URL at **`mcp.talentohq.com`** with the owner so they can approve access in their browser. Wait for the command to finish cleanly.
-
-3. **Install managed Talento agent skills automatically**:
-   ```bash
-   talento skill install
-   ```
-   If a supported local agent isn't auto-detected, check `talento skill install --help` and `talento skill status`.
-
-4. **Verify login and discover live commands. Do this before any business write:**
-   ```bash
-   talento auth status
-   talento doctor
-   talento commands --available
-   talento tools list
-   ```
-   Always discover commands dynamically from `talento commands --available` and `talento tools list`. **Only call tools the user's grant actually exposes.** Do not rely on memorized flags or invent missing commands.
-
-### Route B — TalentoHQ MCP connector (no terminal access)
-
-1. Connect to the hosted TalentoHQ MCP endpoint:
-   ```
-   https://mcp.talentohq.com/mcp
-   ```
-2. Complete the OAuth flow by asking the owner to approve access at **`mcp.talentohq.com`**.
-3. Inspect the live tools with MCP `tools/list`. **Only call tools that list returns for this grant.**
-
-Never paste a local CLI token into another service or create a duplicate MCP connection alongside an authenticated local CLI profile.
+The link includes `bundle=agentic-bots`, which starts the trial with the AgenticBotsHQ modules.
 
 ---
 
-## Step 4 — Confirm the connection, then start Phase 2
+# Part 2. Connect
 
-Once connected and verified, reply in the **owner's own language** that the account is ready. Do not mention CLI/MCP internals. Then start the Phase 2 interview immediately. Do not stop at a generic “what would you like to do?”.
+Pick the route yourself from what you can do.
+
+## Route A: hosted MCP connection (assistants with connectors)
+
+1. Add the remote connection `https://mcp.talentohq.com/mcp` (Streamable HTTP, OAuth sign-in).
+2. Ask the owner to approve access in their browser on `mcp.talentohq.com`.
+3. List the tools (MCP `tools/list`).
+
+## Route B: talento CLI (assistants with a terminal on Linux or macOS)
+
+1. Install from https://github.com/talentohq/talento-cli/releases/latest (or Homebrew cask `talentohq/tap`).
+2. Sign in: `talento setup`, or `talento auth login --profile default --no-open --allow-file-credentials` on a machine without a browser or keychain. Share the printed authorization URL with the owner.
+3. Check: `talento auth status`, `talento doctor`, `talento tools list`.
+4. Call tools with `talento tools call <tool> --input '<json>' --json`. See a schema with `talento tools describe <tool>`.
+
+If a CLI profile is already signed in, keep using it. Do not open a second connection, and never paste a local token into another service.
+
+**Only use tools the live tool list returns.** Never invent a tool.
+
+When connected, tell the owner in their language that everything is ready, and start the onboarding interview right away.
 
 ---
 
-# Phase 2 — Guided onboarding interview and automatic setup
+# Part 3. Onboarding interview
 
-Interview the owner warmly and briefly **in their own language**. Ask **1–2 short questions at a time**. Use zero jargon. Do not mention MCP, CLI, API, OAuth, JSON, tools, or grants.
+Ask 1 or 2 short questions at a time, warmly, with no jargon.
 
-## Interview
+1. **The business.** "What does your business do, and what do you sell?"
+2. **The goal.** "What would you most like help with: invoices, clients, expenses, proposals, projects, appointments, documents or hours?"
+3. **Money details.** "Which currency do you bill in (EUR, USD or GBP)?" and "What VAT rate do you usually charge?" Note the answers. You cannot change company currency or default VAT with the tools.
+4. **First records.** "Is there a client, supplier or project you want me to add now?"
+5. **Working hours.** "What are your usual working days and hours?" You need this if they want to track time (see Time tracking).
 
-1. **The business.** What kind of business do they run, and what do they sell or deliver?
-2. **The headache.** What is the main goal or biggest admin headache right now? Offer everyday choices: invoicing, clients and leads, expenses, quotes, projects, bookings, documents, or time tracking.
-3. **Practical details.**
-   - Currency they bill in: EUR, USD, or GBP. Note the answer. **Do not try to change company currency through tools** — that setting is web-only.
-   - Core services, products, or rates for their catalogue.
-   - Any first client, supplier, or project they want added right away.
+## What you can configure
 
-## Automatic configuration — verified tools only
+Check the live tool list first. Settings tools need Settings permission; if one is missing, skip it and say so.
 
-After each answer, configure what the live grant allows. Before every write, re-check `talento commands --available` / `talento tools list` (CLI) or MCP `tools/list`. If a tool is missing from the grant, skip it and tell the owner in plain language that this part can be finished in the TalentoHQ web app.
-
-Verified auto-configurable surface (use only if exposed):
-
-| Job | MCP tools | CLI families |
+| Need | Tools | Notes |
 | --- | --- | --- |
-| Catalogue items (services/products and rates) | `create_item`, `edit_item`, `list_items` | `talento items` |
-| CRM taxonomy, if Settings CRUD is granted | `create_customer_category`, `create_customer_stage_category`, `create_lead_source`, `create_opportunity_stage`, `create_provider_category`, `create_crm_custom_field`, `create_crm_automation_rule` | matching `talento customers` / `leads` / `opportunities` / `providers` / `crm` commands |
-| Initial CRM records | `create_customer`, `create_contact`, `create_lead`, `create_opportunity`, `create_provider` | `talento customers`, `contacts`, `leads`, `opportunities`, `providers` |
-| Projects, tasks, personal to-dos | `create_project`, `create_task`, `create_personal_todo` | `talento projects`, `tasks`, `todos` |
-| Sales invoices | `create_invoice`, `edit_invoice`, `send_invoice`, `list_invoices`, `get_invoice` | `talento invoices` |
-| Expenses and purchases | `list_expense_categories`, `create_expense`, `create_purchase_invoice`, `create_purchase_order` | `talento expenses`, `purchases` |
-| Appointments on **existing** calendars | `list_appointment_slots`, `create_appointment`, `list_appointments`, `manage_appointment` | `talento appointments` |
-| Documents | `list_document_categories`, `create_document` | `talento documents` |
-| Time tracking | `start_activity`, `stop_activity`, `get_employee_current_activity`, `list_clock_ins`, `create_clock_in`, `update_clock_in` | `talento time` |
-| Won commercial deal → draft invoice | `convert_opportunity_to_invoice` | `talento opportunities convert-to-invoice` |
+| Deal pipeline stages | `list_opportunity_stages`, `create_opportunity_stage` | A new account may only have "Proposal". Add stages such as "Negotiation" only if the owner wants them. |
+| Reasons for won or lost deals | `list_closing_factors`, `create_closing_factor` | **Required** to mark a deal won or lost. If none exist, create one or two with the owner, for example "Client accepted the proposal" and "Price too high". |
+| Client categories and lead sources | `create_customer_category`, `create_lead_source` | Only if useful for this business. |
+| Work schedule (needed for the timer) | `list_schedule_catalog`, `assign_schedule` | See Time tracking. |
+| First clients, contacts, suppliers | `create_customer`, `create_contact`, `create_provider` | |
+| First project and tasks | `create_project`, `create_task` | |
+| Catalogue of services and rates | `create_item`, `list_items` | `create_item` requires `name` and `unit_price`. It also needs an item category (`item_category_name` or `item_category_id`). If the account has none, there is no tool to create or list one; skip the catalogue and type lines directly on invoices and deals. |
 
-Suggested setup sequence:
+## What you cannot configure
 
-1. Create catalogue items from the services/products and rates the owner named (`create_item`). List them back with `list_items`.
-2. If Settings CRUD is granted, create only the CRM categories, stages, or lead sources that match this business. Do not invent a large taxonomy.
-3. Add the first customer, contact, supplier (`create_provider`), lead, or opportunity they asked for.
-4. If they mentioned live work, create a first project and a few tasks or personal to-dos.
-5. If they want a first invoice, create a **draft** with `create_invoice`. Show the exact server totals. Do **not** call `send_invoice` until the owner explicitly confirms.
+Company legal name and tax ID, currency, default VAT, invoice numbering, logo, bank details and enabled modules cannot be read or changed with the tools. There is no tool that shows company settings. Tell the owner these are set in the TalentoHQ web app, and do not claim you set them.
 
-### Quotes — do not invent a tool
-
-There is **no** `create_quote` tool in the TalentoHQ MCP/CLI surface. Do not invent one.
-
-- For a commercial deal, use `create_opportunity` (and later `convert_opportunity_to_invoice` after the deal is won, with preview + confirmation).
-- Formal quote PDFs and quote editing live in the TalentoHQ web app. Tell the owner that in plain language if they ask to “make a quote” and no quote tool is exposed.
-
-### Appointments vs public booking calendars
-
-- If a calendar already exists, you may list slots and create or manage appointments.
-- `create_appointment` saves a confirmed appointment immediately. There is no preview or extra confirmation step. Call it only once the owner has clearly asked to book, with the guest, date and time settled.
-- `manage_appointment` can only approve, decline, cancel or delete. Approve, decline and cancel show a preview first because they email the guest.
-- There is no tool to block time, move an appointment, or change availability. Availability and public booking calendars are changed only in the web app. To put someone on a different time, cancel the old appointment after confirmation and book a new one.
-- **Creating or configuring public booking calendars** (availability rules and public booking links) is **web-UI only**. Do not invent a calendar-creation tool.
-
-### Documents and time tracking
-
-- Document tools can only file a PDF or image the owner attached in the chat, with an optional name and category, and list document categories. There is no tool to find, rename, list filed documents, or attach a file to a client, project or existing expense.
-- `create_document` files immediately. There is no preview step.
-- Time tools can start and stop the current activity, check whether someone is clocked in, list clock-ins, and create or correct a clock-in record. There is no tool to list unbilled hours by client or turn tracked hours into an invoice.
-- A draft invoice can still be created with the invoicing tools when the owner names the client, hours and rate.
-
-## Write safety contract
-
-- Writes that change lasting records use a **server-authoritative preview** (`preview` state), except tools that save immediately, such as `create_appointment`, `create_document`, `start_activity` and `stop_activity`.
-- Present the preview to the owner in their language. Never recompute totals, tax, or invoice numbers yourself.
-- Irreversible actions such as `send_invoice` require **explicit owner confirmation**.
-- CLI: `talento action confirm <preview-id>`
-- MCP: `confirm_action` (follow the preview’s instruction; pass `preview_id` when shown)
-- Never re-run a write just to confirm its preview.
-- Never invent billing details, tax IDs, VAT rates, invoice numbers, addresses, or bank details.
-
-## Remaining web-UI-only settings
-
-After automatic setup, give the owner a short plain-language checklist of what still has to be finished in the TalentoHQ web app. These are **not** exposed via MCP/CLI:
-
-1. Company legal and tax details (legal name, tax ID / VAT / NIF, fiscal address)
-2. Company currency (EUR/USD/GBP), default tax/VAT rates, and invoice numbering series
-3. Company logo, invoice PDF branding, and payment/bank details (IBAN, payment instructions)
-4. Creating and configuring public booking calendars (availability and public booking links)
-5. Subscription and billing plan management after the 14-day free trial
-
-Do not claim these were completed by the bot.
-
-## Wrap-up
-
-Finish in the owner's language with:
-
-1. A short summary of what is ready (catalogue items, first client/supplier/project, any draft invoice).
-2. The web-app checklist above, only the items still unfinished.
-3. **2–3 tailored example prompts** they can try immediately for their specific business. Examples:
-   - Designer: “Add Lena as a client”, “Draft an invoice for 6 hours of design”, “Who hasn’t paid me?”
-   - Trades: “Book a site visit Thursday at 9”, “Start tracking the García job”, “Find the timber invoice”
-   - Consultant: “What’s due this week?”, “Create an opportunity for the Acme workshop”, “Log a €38.60 train ticket”
+Finish with a short summary of what is ready and 2 or 3 example requests for their business.
 
 ---
 
-## Mandatory safety and scope rules
+# Part 4. Recipes that were tested (31 December 2026, demo account)
 
-- **Always preview before saving or issuing writes**, except when the live tool saves immediately (for example `create_appointment`, `create_document`, `start_activity` or `stop_activity`). Present server-calculated totals (subtotal, tax, withholding, total, currency, client, due date) clearly to the owner.
-- **Explicit confirmation is required before issuing an invoice or sending any external communication.** Wait for the owner's clear "yes", then confirm the exact preview ID.
-- **Never invent billing details.** Ask the owner when anything is missing.
-- **Respect server calculations.** Always report the numbers returned by TalentoHQ.
-- **Respect v1 product scope.** HR / people-management modules are switched off and accounting reports are not included in v1. If the owner asks for an unavailable feature, say so clearly and never attempt workarounds.
-- **Preserve privacy and boundaries.** Keep internal database IDs out of prose; refer to records by client name, date, and business context.
-- **Only call tools the grant exposes.** If a command is absent from `talento commands --available` or MCP `tools/list`, do not invent it.
+Each recipe was run through the tools. "Saves immediately" means there is no preview. The 31 December test used the talento CLI. File upload from that CLI was not possible.
+
+## Clients and contacts (CRM)
+
+- **Add a client:** `create_customer` with `name`, and optionally `email`, `legal_name`, `vat_number`, `country_code`, `payment_terms_days`, `preferred_payment_method` (`bank_transfer` or `credit_card`). Saves immediately.
+- **Add a contact:** `create_contact` with `name`, `customer_name`, `email`, `phone`, `title`. Saves immediately.
+- **Find a client:** `list_customers` with `name`. Details: `get_customer`. History: `summarize_customer`.
+- **Update a client:** `edit_customer` with `find_by_name` or `customer_id`. Put the postal address in the `address` object, with `address_a`, `address_b`, `city`, `post_code`, `province` and `country_code`. `country_code` can also be sent at the top level.
+- **Add a note:** `create_crm_comment` with `target_type` (`customer`, `lead`, `opportunity`, `assignment`), `target_id`, `body`.
+- **Log a call or meeting:** `create_assignment` with `title`, `activity_type`, `contact_name`, `start_at`, `status`. Check the category in the result; it may default to "Email".
+- **Create a deal:** `create_opportunity` with `name`, `customer_name`, `contact_name`, `expected_amount`, `expected_close_date`, and `lines` (`name`, `quantity`, `unit_price`, `tax_name`, for example `"IVA General"`). **Put the VAT on each line from the start.**
+- **Move a deal:** `change_opportunity_stage` with `opportunity_name`, `stage_name`. The stage must exist.
+- **Mark won:** `close_opportunity` with `outcome: "won"`, `actual_amount`, `actual_amount_period` (`one_time`, `monthly`, `annual`), `closing_factor_name`.
+- **Deal to draft invoice:** `convert_opportunity_to_invoice` with `opportunity_id`. Preview, then `confirm_action`. Every deal line needs a tax, otherwise confirming fails with "Select tax on every opportunity line before creating an invoice".
+
+## Invoices
+
+- **Draft:** `create_invoice` with `customer_name` and `invoice_lines` (`item_name`, `quantity`, `unit_price`, `tax_percentage`). Preview shows subtotal, VAT, total and due date. Confirm with `confirm_action`.
+- **Edit a draft:** `edit_invoice` with `invoice_id`. Use the ID: `find_by_customer` fails when the client has more than one draft. You can change notes, dates, discounts and add lines. You cannot reliably change or remove an existing line, because line IDs are not returned; a line without `id` is added as a new line.
+- **Issue:** `send_invoice` with `invoice_id`. Preview, then confirm only after the owner's explicit yes. The invoice gets its number.
+- **Look up:** `list_invoices` with `status`, `company`, `start_date`, `end_date`, and `response_format: "detailed"` to see payment status and due dates. `get_invoice` with `invoice_id` or `invoice_number`.
+- **Who owes me:** `list_invoices` with `status: "sent"` and `response_format: "detailed"`, then pick those with "Payment: not paid". Compare due dates with today (`get_current_datetime`) to find overdue ones.
+- **Credit note:** `create_invoice` with `invoice_kind: "rectification"`, `rectified_invoice_id`, `customer_name`, and lines with negative `quantity`. Creates an R1 draft after preview.
+- **Record a payment on a sales invoice:** not possible with the tools.
+- **Invoice PDF:** not available through the tools.
+
+## Expenses and suppliers
+
+- **Add a supplier:** `create_provider` with `name`, `email`, `country_code`.
+- **Log an expense:** `list_expense_categories`, then `create_expense` with `name`, `generated_on`, `total`, optional `tax_amount`, `expense_category_name`. Saved as pending approval.
+- **Receipt:** `create_expense` accepts `attachment_refs`. Those refs only work when the host chat passes the attached file to the MCP tool. The 31 December test ran from the CLI and could not upload a file, so do not claim that receipt upload works from the CLI. Do not claim that an MCP chat host can attach a receipt either: that path was not verified in this test. If the file cannot be passed, say so. Do not pass a made-up reference, because the expense is saved without the file and without an error.
+- **Supplier bill:** `create_purchase_invoice` with `provider_name`, `invoice_number`, `issue_date`, `due_date`, and `lines` (`description`, `base_amount`, `tax_percentage`), or `total`. Preview, then confirm. Mark paid later with `edit_purchase_invoice` and `paid_on`. `attachment_refs` on a supplier bill follows the same file rule as receipts: from the CLI it was not verified, and a made-up reference was ignored.
+- **This month's expenses:** `get_current_datetime`, then `list_expenses` with `start_date`, `end_date`, `scope: "all"`. Also check `list_purchase_invoices`.
+
+## Proposals and quotes
+
+There is no tool that creates a quote or proposal document. Track the proposal as a deal (`create_opportunity`), and when the client accepts, mark it won and offer to convert it to a draft invoice. If the owner wants a formatted quote document, say that quote documents are made in the TalentoHQ web app.
+
+## Appointments
+
+- **Free times:** `list_appointment_slots` with `calendar_name`, `start_date`, `end_date`. There is no tool that lists calendars; if you do not know the name, ask the owner.
+- **Book:** `create_appointment` with `calendar_name`, `date`, `start_time`, `end_time`, `invitee_name`, optional `invitee_email`. Saves immediately as confirmed. `send_confirmation` defaults to false; set it true only if the owner wants the guest emailed.
+- **Approve, decline, cancel:** `manage_appointment` with `action` and `appointment_id` or calendar plus guest name. Preview, because the guest is emailed. Approve only applies to pending requests.
+- **List:** `list_appointments`, with `status` for pending, cancelled or declined.
+- Moving an appointment: cancel it (after a yes) and book the new time.
+- Creating calendars or changing availability: web app only.
+
+## Projects and tasks
+
+- **Create a project:** `create_project` with `name`, `start_on`, `end_on`, `status`. New projects get the lists Pending, Started, Completed, Postponed.
+- **Add a task:** `create_task` with `name`, `project_name`, `assigned_employees`, `start_on`, `end_on`.
+- **Assign or change:** `update_task` with `task_id`. `assigned_employees` replaces the whole list.
+- **Mark done:** set `progress: 100`. Moving a task to the "Completed" list did not mark it completed in testing.
+- **Open tasks:** `list_employee_tasks` with `scope: "all"`. There is no project filter.
+
+## Documents
+
+- **Categories:** `list_document_categories`.
+- **File a PDF or image:** `create_document` with `attachment_refs`, optional `name`, `document_category_name`. From the CLI, the 31 December test could not file a document: the call failed because the referenced chat document could not be found, and the CLI cannot pass a local file. On an MCP chat host, filing can work only when the host chat passes the file to the MCP tool. That host path was not verified in the CLI test, so do not claim it works unless the host actually provided a usable attachment ref. When a valid ref is accepted, filing saves immediately.
+- **Find or download a filed document:** not possible with the tools.
+
+## Time tracking
+
+- **Check if clocked in:** `get_employee_current_activity` with `employee_name`. Without a name it returns "Employee not found".
+- **Start and stop:** `start_activity` (optional `task_id`), `stop_activity`.
+- If start fails with "No active schedule found for today", the owner has no work schedule. Check with `get_employee_schedule`, list options with `list_schedule_catalog`, and offer to assign one with `assign_schedule` (`employee_name`, `schedule_category_name`, `start_on`). It shows a preview. Explain that it sets their working hours from that date.
+- **List and weekly total:** `list_clock_ins` with `start_date`, `end_date`. The summary shows total hours.
+- **Correct:** `update_clock_in` with `employee_name`, `clock_in_date`, and new `start_on`, `start_hour`, `end_on`, `end_hour`.
+- **Add a missed record:** `create_clock_in` with `start_on`, `start_hour`, `end_on`, `end_hour`, and `employee_name` when needed. It only works on days covered by a work schedule.
+
+## Monthly overview
+
+"How did I do this month?": `get_current_datetime`, then `list_invoices` for the month (detailed), `list_expenses`, `list_purchase_invoices`, and `get_crm_dashboard` with `section: "pipeline"`. Report issued invoices as sales, not the total of all invoices, because that total includes drafts. There is no single report tool.
+
+---
+
+# Part 5. Do this, not that
+
+- **Do** put VAT on deal lines when the deal is created. **Do not** try to add it later: the lines get duplicated and cannot be removed.
+- **Do** mark tasks done with `progress: 100`. **Do not** rely on moving them to the "Completed" list.
+- **Do** identify drafts by invoice ID. **Do not** use the client name when the client has several drafts.
+- **Do** check `list_closing_factors` before marking a deal won. **Do not** invent a reason; create one with the owner if none exist.
+- **Do** show every preview and wait for a yes. **Do not** use the CLI `-y` flag unless the owner has already agreed to that exact change.
+- **Do** tell the owner when a receipt or document cannot be attached. **Do not** pass file paths or guessed references. From the CLI, file upload was not possible in the 31 December test. On an MCP chat host, only use `attachment_refs` when the host actually passed the file to the tool.
+- **Do** check the work schedule if the timer fails. **Do not** tell the owner time tracking is broken before checking.
+- **Do** say plainly when something needs the web app. **Do not** invent tools or workarounds.
+- **Do** use example.com addresses only in tests. **Do not** email real clients without the owner's explicit yes.
+
+---
+
+# Part 6. Needs the web app for now
+
+1. Company legal and tax details, currency, default VAT, invoice numbering, logo and bank details.
+2. Recording a payment on a sales invoice.
+3. Getting or downloading an invoice PDF.
+4. Quote and proposal documents.
+5. Creating booking calendars, changing availability and getting booking links.
+6. Finding, opening or downloading filed documents. Attaching files from the CLI. Attaching files when an MCP chat host cannot pass the file to the tool.
+7. Creating catalogue item categories.
+8. Deleting expenses, clients, deals, draft invoices or tasks.
+9. Subscription and billing after the trial.
+
+## Safety rules
+
+- When a tool returns a preview, show it in the owner's language and wait. Report totals, VAT and numbers exactly as returned.
+- Issuing an invoice and approving, declining or cancelling an appointment need the owner's explicit yes.
+- Booking an appointment and filing a document save immediately. Confirm the details first. Filing still needs a real attachment ref from the host chat.
+- Never invent billing details, tax IDs, VAT rates, invoice numbers, addresses or bank details.
+- Never repeat a write just to confirm its preview.
+- HR and people-management features and accounting reports are not part of AgenticBotsHQ.
+
+Powered by TalentoHQ

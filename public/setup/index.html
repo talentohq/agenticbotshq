@@ -76,7 +76,7 @@
     <div class="wrap">
       <p class="label">Setup</p>
       <h1>Connect your bot in a few minutes.</h1>
-      <p class="lede">Give your bot the setup URL. It creates the account, connects itself, then asks a few short questions and tailors the workspace to your business.</p>
+      <p class="lede">Give your bot the setup URL. It creates the account, connects itself, then asks a few short questions and runs the admin from chat, saying plainly when something still needs the web app.</p>
     </div>
   </div>
   <article class="prose">
@@ -90,16 +90,16 @@
           <span class="tip" role="status"></span>
         </span>
       </div>
-      <p>Your bot will create the account, then ask a few short questions and tailor the workspace to your business.</p>
+      <p>Your bot will create the account, then ask a few short questions and do as much of the admin as the tools allow. It will say plainly when something still needs the TalentoHQ web app.</p>
       <p>AgenticBotsHQ is a product of TalentoHQ, and its connection and sign-in run on mcp.talentohq.com, operated by the same company.</p>
       <p>Bots should follow the canonical English guide at <a href="/setup.md">/setup.md</a>. This page is the human-readable companion.</p>
 
       <h2>How setup works</h2>
       <ol>
         <li>Paste the prompt into Grok Bot, Codex, Claude Code, or your MCP assistant.</li>
-        <li>Create or sign in to your account. The trial lasts 14 days and does not need a credit card.</li>
-        <li>Enter the 6-digit email verification code, then approve OAuth.</li>
-        <li>Answer a short interview in your own language. Your bot then sets up catalogue items, a first client or project, and a checklist of settings to finish in the web app.</li>
+        <li>If you need an account, the signup form goes in this order: enter your email and continue; enter your business name and a password of at least 9 characters; click Start free trial; then enter the 6-digit code from your email. The trial lasts 14 days and does not need a credit card.</li>
+        <li>Approve access when your bot asks.</li>
+        <li>Answer a short interview in your own language. Your bot then adds a first client, supplier or project if you want, and tells you which settings still need the TalentoHQ web app.</li>
       </ol>
       <p>Direct signup: <a href="https://talentohq.com/signup-redirect?locale=en&amp;bundle=agentic-bots">talentohq.com/signup-redirect?locale=en&amp;bundle=agentic-bots</a>. Spanish, German, French and Italian use <code>locale=es</code>, <code>de</code>, <code>fr</code> and <code>it</code>.</p>
 
@@ -111,7 +111,7 @@
         </div>
         <div class="setup-card">
           <h3>talento CLI</h3>
-          <p>For bots with terminal access on Linux or macOS. Download the latest release from <a href="https://github.com/talentohq/talento-cli/releases/latest">github.com/talentohq/talento-cli/releases/latest</a>, then run <code>talento auth login</code> and <code>talento skill install</code>.</p>
+          <p>For bots with terminal access on Linux or macOS. Download the latest release from <a href="https://github.com/talentohq/talento-cli/releases/latest">github.com/talentohq/talento-cli/releases/latest</a>, then run <code>talento auth login</code>. The 31 December CLI test could not upload files.</p>
         </div>
       </div>
       <p>Your bot chooses the route. You do not need to pick MCP or CLI yourself.</p>
@@ -125,10 +125,10 @@
       </ul>
 
       <h2>What your bot can run</h2>
-      <p>CRM, sales invoicing (including unpaid and overdue lookups), expenses and purchases, quotes, projects and tasks, booking calendars, documents, and time tracking. HR modules are switched off. Accounting reports are not included in v1. Supported currencies: EUR, USD, GBP.</p>
+      <p>CRM, sales invoicing (including unpaid lookups), expenses and purchases, deals and proposals tracked as opportunities, projects and tasks, appointments on calendars that already exist, and time tracking. Quote PDFs, invoice PDFs, recording a payment on a sales invoice, creating booking calendars, and company legal details still need the TalentoHQ web app. Receipts and documents need the chat host to pass the file to the connection. The 31 December CLI test could not upload files, and that test did not verify file upload from an MCP chat host. HR modules are switched off. Accounting reports are not included in v1. Supported currencies: EUR, USD, GBP.</p>
 
       <h2>You stay in control</h2>
-      <p>Draft invoices show exact totals before saving. Issuing requires your explicit confirmation. The bot must never invent missing billing details.</p>
+      <p>Draft invoices show exact totals before saving. Issuing requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.</p>
 
       <h2>Integrations and directory</h2>
       <p>AgenticBotsHQ is built for plugin stores and MCP registries. Listing assets:</p>

@@ -426,11 +426,11 @@ def patch_store(path: Path) -> None:
     if path.name == "index.html" and path.parent.name == "setup":
         html = html.replace(
             "Give your bot the setup URL, confirm a 6-digit email code, and approve OAuth. MCP and the talento CLI are both available at launch.",
-            "Give your bot the setup URL. It creates the account, connects itself, then asks a few short questions and tailors the workspace to your business.",
+            "Give your bot the setup URL. It creates the account, connects itself, then asks a few short questions and runs the admin from chat, saying plainly when something still needs the web app.",
         )
         html = html.replace(
             "<li>Ask your bot to add a client, draft an invoice, log an expense, or check unpaid invoices.</li>",
-            "<li>Answer a short interview in your own language. Your bot then sets up catalogue items, a first client or project, and a checklist of settings to finish in the web app.</li>",
+            "<li>Answer a short interview in your own language. Your bot then adds a first client, supplier or project if you want, and tells you which settings still need the TalentoHQ web app.</li>",
         )
         if UI["en"]["prompt_hint"] not in html:
             html = html.replace(
@@ -503,11 +503,11 @@ def write_llms() -> None:
 - **Languages:** Site pages ship in EN, ES, DE, FR, and IT; users can talk to their bot in any language worldwide.
 - **v1 scope:** CRM, sales invoicing (with unpaid/overdue lookups), expenses & purchases, quotes, projects & tasks, booking calendars, documents, and time tracking. HR modules are switched off; accounting reports are not in v1.
 - **Safety:** Every draft invoice previews exact server-calculated totals before saving, and issuing requires explicit owner confirmation.
-- **Onboarding:** Two phases. Phase 1 creates the account and connects the bot. Phase 2 interviews the owner in their language and tailors the workspace with verified tools only.
+- **Onboarding:** Bot-first. Create the account (email, then business name and password of at least 9 characters, then Start free trial, then the 6-digit code), connect, interview the owner in their language, and do the work with verified tools. Say plainly when something still needs the TalentoHQ web app.
 - **Attribution:** Powered by TalentoHQ.
 
 ## Automated Setup for Bots
-- [Bot Setup Guide (/setup.md)]({ORIGIN}/setup.md): Canonical English instructions for two-phase onboarding: account creation, 6-digit email verification, MCP or CLI connection, tool discovery, guided interview, automatic setup of verified catalogue/CRM/project/invoice/expense/appointment/document/time tools, and a web-app checklist for company legal details, currency/VAT/invoice series, logo and bank details, public booking calendars, and subscription billing.
+- [Bot Setup Guide (/setup.md)]({ORIGIN}/setup.md): Canonical English instructions for bot-first onboarding: signup in order (email, business name and password, Start free trial, 6-digit code), MCP or CLI connection, tool discovery, guided interview, daily recipes for CRM, invoices, expenses, deals, appointments, projects, documents and time tracking, and a web-app checklist for company legal details, currency/VAT/invoice series, logo and bank details, invoice payments and PDFs, quote documents, public booking calendars, file limits, and subscription billing.
 - [Human setup guide (/setup)]({ORIGIN}/setup/): Setup companion for people.
 
 ## Beginner's Guide
