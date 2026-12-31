@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Insoluti, scadute e incassi</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Proposte da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e briefing</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e link di prenotazione</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Archiviare PDF in una categoria</span></a></li><li><a href="/it/time-tracking/" aria-current="page"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
+              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Bozze, emissione e insoluti</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Lavori da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e orari liberi</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Categorie e archivio dalla chat</span></a></li><li><a href="/it/time-tracking/" aria-current="page"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
             </ul>
           </li>
           <li><a href="/it/guide/">Guida</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Cosa ti toglie di dosso</h2>
-        <p>Timbri, chiudi, aggiungi una timbratura dimenticata o correggi l’orario di ieri. Il bot può anche dirti quante ore hai lavorato questa settimana.</p>
+        <p>Timbri, chiudi, aggiungi una timbratura dimenticata o correggi l’orario di ieri. Il bot può anche dirti quante ore hai lavorato questa settimana. Il timer ha bisogno di un orario di lavoro. Se manca, il bot può assegnarlo con te.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Il mal di testa quotidiano</h2>
@@ -232,7 +232,7 @@
         <div>
           <p class="label">Il controllo resta tuo</p>
           <h2>Niente di ufficiale parte senza il tuo OK.</h2>
-          <p>Puoi correggere una timbratura dopo aver controllato gli orari. Una bozza di fattura aspetta ancora il tuo controllo, e l’emissione aspetta la tua conferma.</p>
+          <p>Puoi correggere una timbratura dopo aver controllato gli orari. Se il timer non parte, il bot può controllare se c’è un orario assegnato e proportene uno. Una bozza di fattura aspetta ancora il tuo controllo, e l’emissione aspetta la tua conferma.</p>
           <ul class="ticks"><li>Puoi correggere una timbratura quando gli orari sono sbagliati</li><li>Le ore di questa settimana sono un elenco, non una fattura</li><li>Non si emette nulla senza il tuo sì</li></ul>
         </div>
         <div class="guard">
@@ -253,8 +253,8 @@
         <h2>Tieni collegato il resto della gestione.</h2>
       </div>
       <div class="related-grid">
-          <a class="related-card" href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e briefing</span></a>
-          <a class="related-card" href="/it/invoicing/"><b>Fatturazione</b><span>Insoluti, scadute e incassi</span></a>
+          <a class="related-card" href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a>
+          <a class="related-card" href="/it/invoicing/"><b>Fatturazione</b><span>Bozze, emissione e insoluti</span></a>
           <a class="related-card" href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a>
           <a class="related-card" href="/it/guide/"><b>Guida</b><span>Nuovo con i bot di IA? Leggi la guida per principianti</span></a>
       </div>
@@ -265,7 +265,7 @@
     <div class="wrap">
       <div class="final-card">
         <h2>Provalo per 14 giorni sulla tua attività.</h2>
-        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Il tuo bot crea l'account, ti fa poche domande brevi e lo adatta alla tua attività.</p>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Il tuo bot crea l'account, ti fa poche domande brevi e gestisce l’amministrazione dalla chat.</p>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
           <code id="prompt-time-tracking">Configura il mio account AgenticBotsHQ e adattalo alla mia attività usando https://agenticbotshq.com/setup.md</code>

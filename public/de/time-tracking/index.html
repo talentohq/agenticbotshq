@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Offene Rechnungen und Zahlungen</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Offerten, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und Tagesbriefing</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und Buchungslinks</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>PDFs in einer Kategorie ablegen</span></a></li><li><a href="/de/time-tracking/" aria-current="page"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und freie Zeiten</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Kategorien und Ablage aus dem Chat</span></a></li><li><a href="/de/time-tracking/" aria-current="page"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Was Ihnen das abnimmt</h2>
-        <p>Sie stempeln ein, stempeln aus, tragen einen vergessenen Stempel nach oder korrigieren die Startzeit von gestern. Ihr Bot kann Ihnen auch sagen, wie viele Stunden Sie diese Woche gearbeitet haben.</p>
+        <p>Sie stempeln ein, stempeln aus, tragen einen vergessenen Stempel nach oder korrigieren die Startzeit von gestern. Ihr Bot kann Ihnen auch sagen, wie viele Stunden Sie diese Woche gearbeitet haben. Der Timer braucht einen Arbeitsplan. Fehlt er, kann Ihr Bot ihn mit Ihnen zuweisen.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Der tägliche Ärger</h2>
@@ -232,7 +232,7 @@
         <div>
           <p class="label">Sie behalten die Kontrolle</p>
           <h2>Nichts Offizielles geht ohne Ihr OK raus.</h2>
-          <p>Sie können einen Stempel korrigieren, nachdem Sie die Zeiten geprüft haben. Ein Rechnungsentwurf wartet weiter auf Ihre Prüfung, und das Ausstellen wartet auf Ihre Bestätigung.</p>
+          <p>Sie können einen Stempel korrigieren, nachdem Sie die Zeiten geprüft haben. Startet der Timer nicht, kann Ihr Bot prüfen, ob ein Arbeitsplan zugewiesen ist, und einen anbieten. Ein Rechnungsentwurf wartet weiter auf Ihre Prüfung, und das Ausstellen wartet auf Ihre Bestätigung.</p>
           <ul class="ticks"><li>Sie können einen Stempel korrigieren, wenn die Zeiten falsch sind</li><li>Die Stunden dieser Woche sind eine Liste, keine Rechnung</li><li>Nichts wird ohne Ihr Ja ausgestellt</li></ul>
         </div>
         <div class="guard">
@@ -253,8 +253,8 @@
         <h2>Halten Sie den Rest Ihrer Verwaltung verbunden.</h2>
       </div>
       <div class="related-grid">
-          <a class="related-card" href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und Tagesbriefing</span></a>
-          <a class="related-card" href="/de/invoicing/"><b>Rechnungen</b><span>Offene Rechnungen und Zahlungen</span></a>
+          <a class="related-card" href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a>
+          <a class="related-card" href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a>
           <a class="related-card" href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a>
           <a class="related-card" href="/de/guide/"><b>Leitfaden</b><span>Neu bei KI-Bots? Lesen Sie den Einsteigerleitfaden</span></a>
       </div>
@@ -265,7 +265,7 @@
     <div class="wrap">
       <div class="final-card">
         <h2>Testen Sie es 14 Tage in Ihrem eigenen Geschäft.</h2>
-        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Ihr Bot legt das Konto an, stellt ein paar kurze Fragen und richtet es auf Ihr Geschäft aus.</p>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Ihr Bot legt das Konto an, stellt ein paar kurze Fragen und führt die Verwaltung im Chat.</p>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
           <code id="prompt-time-tracking">Richte mein AgenticBotsHQ-Konto ein und passe es an mein Geschäft an – mit https://agenticbotshq.com/setup.md</code>

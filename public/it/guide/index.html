@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Insoluti, scadute e incassi</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Proposte da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e briefing</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e link di prenotazione</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Archiviare PDF in una categoria</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
+              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Bozze, emissione e insoluti</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Lavori da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e orari liberi</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Categorie e archivio dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
             </ul>
           </li>
           <li><a href="/it/guide/">Guida</a></li>
@@ -84,7 +84,7 @@
       <p class="crumb"><a href="/it/">Home</a> · <span>Guida</span></p>
       <p class="label">Guida per principianti</p>
       <h1>Nuovo con i bot di IA? Inizia qui.</h1>
-      <p class="lede">Non serve imparare i menu. Scrivi una frase normale. Il bot fa la gestione e aspetta che tu confermi ciò che conta.</p>
+      <p class="lede">Non serve imparare i menu. Scrivi una frase normale nel bot che usi già. Il bot fa la gestione, mostra i totali della fattura prima di emetterla e ti dice quando un passaggio resta nell’app web.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=it&amp;bundle=agentic-bots">Inizia la prova di 14 giorni</a>
       </div>
@@ -113,9 +113,9 @@
   <section class="mod-section">
     <div class="wrap">
       <div class="sec-head"><h2>Come iniziare, passo dopo passo</h2></div>
-      <ol class="steps"><li><h3>Apri il bot che usi già</h3><p>L’assistente con cui parli già ogni giorno.</p></li><li><h3>Incolla una frase di configurazione</h3><p>Copia il testo di questa pagina e incollalo nel bot. Lascia l’indirizzo di configurazione esattamente com’è.</p></li><li><h3>Conferma che sei tu</h3><p>Inserisci il codice a 6 cifre arrivato via email e approva l’accesso quando il bot te lo chiede.</p></li><li><h3>Fai una prima domanda semplice</h3><p>Inizia con «Aggiungi il mio primo cliente» o «In cosa puoi aiutarmi oggi?»</p></li></ol>
+      <ol class="steps"><li><h3>Apri il bot che usi già</h3><p>L’assistente con cui parli già ogni giorno.</p></li><li><h3>Incolla una frase di configurazione</h3><p>Copia il testo di questa pagina e incollalo nel bot. Lascia l’indirizzo di configurazione esattamente com’è.</p></li><li><h3>Conferma che sei tu</h3><p>Se ti serve un account: l’email, poi il nome dell’attività e una password di almeno 9 caratteri, poi Start free trial, poi il codice a 6 cifre. Poi approva l’accesso quando il bot te lo chiede.</p></li><li><h3>Fai una prima domanda semplice</h3><p>Inizia con «Aggiungi il mio primo cliente» o «Chi non mi ha ancora pagato?»</p></li></ol>
       <div style="margin-top:1.5rem">
-        <p class="lede" style="text-align:left;margin:0 0 1rem">Il tuo bot crea l'account, ti fa poche domande brevi e lo adatta alla tua attività.</p>
+        <p class="lede" style="text-align:left;margin:0 0 1rem">Il tuo bot crea l'account, ti fa poche domande brevi e gestisce l’amministrazione dalla chat.</p>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
           <code id="prompt-guide">Configura il mio account AgenticBotsHQ e adattalo alla mia attività usando https://agenticbotshq.com/setup.md</code>
@@ -141,7 +141,7 @@
           <div class="ask-list"><div class="ask-item">
               <span class="ask-num">1</span>
               <div>
-                <p><code id="guide-ask-1">Dammi il briefing del mattino.</code></p>
+                <p><code id="guide-ask-1">Cosa resta aperto nella mia lista?</code></p>
                 <a href="/it/projects/">Progetti</a>
               </div>
               <span class="copy">
@@ -185,7 +185,7 @@
             </div><div class="ask-item">
               <span class="ask-num">5</span>
               <div>
-                <p><code id="guide-ask-5">Segna una proposta da 650 € per il design del menu di Lena Vogel.</code></p>
+                <p><code id="guide-ask-5">Segna una proposta da 650 € per il design del menu di Lena Vogel, più IVA.</code></p>
                 <a href="/it/quotes/">Preventivi</a>
               </div>
               <span class="copy">
@@ -195,7 +195,7 @@
             </div><div class="ask-item">
               <span class="ask-num">6</span>
               <div>
-                <p><code id="guide-ask-6">Dammi il link di prenotazione per le chiamate da 30 minuti.</code></p>
+                <p><code id="guide-ask-6">Quando sono libero la settimana prossima per una chiamata da 30 minuti?</code></p>
                 <a href="/it/booking/">Prenotazioni</a>
               </div>
               <span class="copy">
@@ -263,7 +263,7 @@
             </div><div class="ask-item">
               <span class="ask-num">12</span>
               <div>
-                <p><code id="guide-ask-12">Archivia questo PDF in Contratti.</code></p>
+                <p><code id="guide-ask-12">Quali categorie di documenti ho?</code></p>
                 <a href="/it/documents/">Documenti</a>
               </div>
               <span class="copy">

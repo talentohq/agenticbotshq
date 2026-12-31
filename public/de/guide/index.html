@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Offene Rechnungen und Zahlungen</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Offerten, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und Tagesbriefing</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und Buchungslinks</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>PDFs in einer Kategorie ablegen</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und freie Zeiten</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Kategorien und Ablage aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -84,7 +84,7 @@
       <p class="crumb"><a href="/de/">Start</a> · <span>Leitfaden</span></p>
       <p class="label">Einsteigerleitfaden</p>
       <h1>Neu bei KI-Bots? Hier anfangen.</h1>
-      <p class="lede">Sie müssen keine Softwaremenüs lernen. Sie schreiben einen normalen Satz. Ihr Bot erledigt die Büroarbeit und wartet, bis Sie Wichtiges bestätigen.</p>
+      <p class="lede">Sie müssen keine Softwaremenüs lernen. Sie schreiben einen normalen Satz in dem Bot, den Sie schon nutzen. Ihr Bot erledigt die Büroarbeit, zeigt Rechnungssummen vor dem Ausstellen und sagt Ihnen, wenn ein Schritt noch in der Web-App liegt.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=de&amp;bundle=agentic-bots">14 Tage kostenlos testen</a>
       </div>
@@ -113,9 +113,9 @@
   <section class="mod-section">
     <div class="wrap">
       <div class="sec-head"><h2>Erste Schritte, der Reihe nach</h2></div>
-      <ol class="steps"><li><h3>Öffnen Sie den Bot, den Sie schon nutzen</h3><p>Den Assistenten, mit dem Sie ohnehin schreiben.</p></li><li><h3>Einen Einrichtungssatz einfügen</h3><p>Kopieren Sie den Text auf dieser Seite und fügen Sie ihn in Ihren Bot ein. Lassen Sie die Einrichtungsadresse genau so stehen.</p></li><li><h3>Bestätigen, dass Sie es sind</h3><p>Geben Sie den 6-stelligen Code aus der E-Mail ein und genehmigen Sie den Zugriff, wenn Ihr Bot danach fragt.</p></li><li><h3>Eine kleine erste Frage stellen</h3><p>Beginnen Sie mit „Legen Sie meinen ersten Kunden an“ oder „Wobei können Sie mir heute helfen?“</p></li></ol>
+      <ol class="steps"><li><h3>Öffnen Sie den Bot, den Sie schon nutzen</h3><p>Den Assistenten, mit dem Sie ohnehin schreiben.</p></li><li><h3>Einen Einrichtungssatz einfügen</h3><p>Kopieren Sie den Text auf dieser Seite und fügen Sie ihn in Ihren Bot ein. Lassen Sie die Einrichtungsadresse genau so stehen.</p></li><li><h3>Bestätigen, dass Sie es sind</h3><p>Wenn Sie ein Konto brauchen: E-Mail, dann Firmenname und ein Passwort mit mindestens 9 Zeichen, dann Start free trial, dann der 6-stellige Code. Danach genehmigen Sie den Zugriff, wenn Ihr Bot danach fragt.</p></li><li><h3>Eine kleine erste Frage stellen</h3><p>Beginnen Sie mit „Legen Sie meinen ersten Kunden an“ oder „Wer hat mich noch nicht bezahlt?“</p></li></ol>
       <div style="margin-top:1.5rem">
-        <p class="lede" style="text-align:left;margin:0 0 1rem">Ihr Bot legt das Konto an, stellt ein paar kurze Fragen und richtet es auf Ihr Geschäft aus.</p>
+        <p class="lede" style="text-align:left;margin:0 0 1rem">Ihr Bot legt das Konto an, stellt ein paar kurze Fragen und führt die Verwaltung im Chat.</p>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
           <code id="prompt-guide">Richte mein AgenticBotsHQ-Konto ein und passe es an mein Geschäft an – mit https://agenticbotshq.com/setup.md</code>
@@ -141,7 +141,7 @@
           <div class="ask-list"><div class="ask-item">
               <span class="ask-num">1</span>
               <div>
-                <p><code id="guide-ask-1">Geben Sie mir mein Morgenbriefing.</code></p>
+                <p><code id="guide-ask-1">Was ist auf meiner Liste noch offen?</code></p>
                 <a href="/de/projects/">Projekte</a>
               </div>
               <span class="copy">
@@ -185,7 +185,7 @@
             </div><div class="ask-item">
               <span class="ask-num">5</span>
               <div>
-                <p><code id="guide-ask-5">Notieren Sie ein Angebot über 650 € für das Kartendesign von Lena Vogel.</code></p>
+                <p><code id="guide-ask-5">Notieren Sie ein Angebot über 650 € für das Kartendesign von Lena Vogel, plus MwSt.</code></p>
                 <a href="/de/quotes/">Angebote</a>
               </div>
               <span class="copy">
@@ -195,7 +195,7 @@
             </div><div class="ask-item">
               <span class="ask-num">6</span>
               <div>
-                <p><code id="guide-ask-6">Geben Sie mir den Buchungslink für 30-minütige Erstgespräche.</code></p>
+                <p><code id="guide-ask-6">Wann bin ich nächste Woche für ein 30-minütiges Erstgespräch frei?</code></p>
                 <a href="/de/booking/">Buchungen</a>
               </div>
               <span class="copy">
@@ -263,7 +263,7 @@
             </div><div class="ask-item">
               <span class="ask-num">12</span>
               <div>
-                <p><code id="guide-ask-12">Legen Sie dieses PDF unter Verträge ab.</code></p>
+                <p><code id="guide-ask-12">Welche Dokumentkategorien habe ich?</code></p>
                 <a href="/de/documents/">Dokumente</a>
               </div>
               <span class="copy">

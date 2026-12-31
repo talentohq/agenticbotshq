@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/"><b>Facturation</b><span>Impayés, retards et paiements</span></a></li><li><a href="/fr/expenses/" aria-current="page"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Propositions convertibles en facture</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et brief du jour</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Rendez-vous et liens de réservation</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Classer des PDF dans une catégorie</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
+              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/"><b>Facturation</b><span>Brouillons, émission et impayés</span></a></li><li><a href="/fr/expenses/" aria-current="page"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Affaires convertibles en facture</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Rendez-vous et créneaux libres</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Catégories et classement depuis le chat</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
             </ul>
           </li>
           <li><a href="/fr/guide/">Guide</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Ce que cela vous enlève</h2>
-        <p>Vous dites ce que vous avez payé, à qui et pourquoi. Votre bot enregistre la dépense, garde le fournisseur et retrouve la facture plus tard.</p>
+        <p>Vous dites ce que vous avez payé, la date et pourquoi. Votre bot enregistre la dépense, garde le fournisseur et peut lister les factures de ce mois quand vous le demandez.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Le casse-tête quotidien</h2>
@@ -116,8 +116,8 @@
           <p class="talk-kicker">Consultante · déplacement</p>
           <div class="chat">
             <p class="msg you">Enregistrez un billet Trainline à 38,60 £ pour Manchester, pour l’atelier Acme.</p>
-            <div class="msg bot">Dépense enregistrée. 38,60 £, Trainline, liée à l’atelier Acme.
-              <div class="reply-card"><strong>Dépense · train</strong><ul><li><span>Montant</span><span>38,60 £</span></li><li><span>Fournisseur</span><span>Trainline</span></li><li><span>Projet</span><span>Atelier Acme</span></li></ul></div>
+            <div class="msg bot">Dépense enregistrée. 38,60 £, billet Trainline pour Manchester, à la date d’aujourd’hui.
+              <div class="reply-card"><strong>Dépense · train</strong><ul><li><span>Montant</span><span>38,60 £</span></li><li><span>Objet</span><span>Billet Trainline</span></li><li><span>Statut</span><span>En attente d’approbation</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
@@ -131,9 +131,9 @@
         <article class="talk-card">
           <p class="talk-kicker">Studio · logiciel</p>
           <div class="chat">
-            <p class="msg you">L’outil de design a été renouvelé aujourd’hui, 14,99 € sur la carte pro.</p>
-            <div class="msg bot">Renouvellement enregistré. J’ai utilisé le fournisseur déjà en fiche.
-              <div class="reply-card"><strong>Dépense · logiciel</strong><ul><li><span>Montant</span><span>14,99 €</span></li><li><span>Fournisseur</span><span>Outil de design</span></li><li><span>Payé avec</span><span>Carte pro</span></li></ul></div>
+            <p class="msg you">L’outil de design a été renouvelé aujourd’hui, 14,99 €.</p>
+            <div class="msg bot">Renouvellement enregistré. 14,99 €, outil de design, aujourd’hui.
+              <div class="reply-card"><strong>Dépense · logiciel</strong><ul><li><span>Montant</span><span>14,99 €</span></li><li><span>Objet</span><span>Renouvellement de l’outil</span></li><li><span>Date</span><span>Aujourd’hui</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
@@ -148,7 +148,7 @@
           <p class="talk-kicker">Artisan · facture fournisseur</p>
           <div class="chat">
             <p class="msg you">Ajoutez la facture bois d’Oak &amp; Pine, 246,80 €, échéance vendredi.</p>
-            <div class="msg bot">Facture d’achat enregistrée. Oak &amp; Pine, 246,80 €, échéance vendredi. Je ne l’ai pas marquée payée.
+            <div class="msg bot">Voici l’aperçu de la facture fournisseur. Vérifiez le fournisseur, le montant et l’échéance avant que j’enregistre.
               <div class="reply-card"><strong>Facture d’achat</strong><ul><li><span>Fournisseur</span><span>Oak &amp; Pine</span></li><li><span>Montant</span><span>246,80 €</span></li><li><span>Échéance</span><span>Vendredi</span></li></ul></div>
             </div>
           </div>
@@ -164,8 +164,8 @@
           <p class="talk-kicker">Indépendante · nouveau fournisseur</p>
           <div class="chat">
             <p class="msg you">Ajoutez BrightPrint comme fournisseur. Ils impriment nos flyers.</p>
-            <div class="msg bot">BrightPrint est enregistré comme fournisseur. Je pourrai lier leur prochaine facture à cette fiche.
-              <div class="reply-card"><strong>Fournisseur</strong><ul><li><span>Nom</span><span>BrightPrint</span></li><li><span>Activité</span><span>Impression de flyers</span></li><li><span>Statut</span><span>Actif</span></li></ul></div>
+            <div class="msg bot">BrightPrint est enregistré comme fournisseur.
+              <div class="reply-card"><strong>Fournisseur</strong><ul><li><span>Nom</span><span>BrightPrint</span></li><li><span>Activité</span><span>Impression de flyers</span></li><li><span>Statut</span><span>Enregistré</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Freelance · retrouver une facture</p>
+          <p class="talk-kicker">Freelance · ce mois</p>
           <div class="chat">
-            <p class="msg you">Retrouvez la facture de téléphone du mois dernier.</p>
-            <div class="msg bot">Trouvée. 42,10 € chez City Mobile, enregistrée le 3 mars.
-              <div class="reply-card"><strong>Facture téléphone</strong><ul><li><span>Fournisseur</span><span>City Mobile</span></li><li><span>Montant</span><span>42,10 €</span></li><li><span>Date</span><span>3 mars</span></li></ul></div>
+            <p class="msg you">Qu’ai-je dépensé ce mois-ci ?</p>
+            <div class="msg bot">Voici les dépenses et les factures fournisseurs de ce mois. Je peux aussi regarder un fournisseur.
+              <div class="reply-card"><strong>Ce mois</strong><ul><li><span>Dépenses</span><span>Listées</span></li><li><span>Factures fournisseurs</span><span>Listées</span></li><li><span>Ensuite</span><span>Un fournisseur</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-expenses-6">Retrouvez la facture de téléphone du mois dernier.</code>
+            <code id="talk-expenses-6">Qu’ai-je dépensé ce mois-ci ?</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-expenses-6" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -232,14 +232,14 @@
         <div>
           <p class="label">Vous gardez la main</p>
           <h2>Rien d'officiel ne part sans votre accord.</h2>
-          <p>Votre bot enregistre ce que vous dites. Il ne marque pas une facture fournisseur comme payée sauf si vous dites que l’argent est parti.</p>
+          <p>Votre bot enregistre ce que vous dites. Une dépense est enregistrée dès que vous le demandez : vérifiez d’abord le montant. Une facture fournisseur attend votre relecture. Vous pouvez la marquer payée quand l’argent est parti. Les erreurs ne se suppriment pas depuis le chat : donnez les montants clairement.</p>
           <ul class="ticks"><li>Les commandes en brouillon attendent votre vérification</li><li>Les noms de fournisseurs viennent des fiches déjà enregistrées</li><li>Vous décidez quand une facture est payée</li></ul>
         </div>
         <div class="guard">
           <span class="lock">train</span>
-          <p class="msg bot">Dépense enregistrée. 38,60 £, Trainline, liée à l’atelier Acme.</p>
+          <p class="msg bot">Dépense enregistrée. 38,60 £, billet Trainline pour Manchester, à la date d’aujourd’hui.</p>
           <div class="reply-card"><strong>Dépense · train</strong>
-            <ul><li><span>Montant</span><span>38,60 £</span></li><li><span>Fournisseur</span><span>Trainline</span></li><li><span>Projet</span><span>Atelier Acme</span></li></ul>
+            <ul><li><span>Montant</span><span>38,60 £</span></li><li><span>Objet</span><span>Billet Trainline</span></li><li><span>Statut</span><span>En attente d’approbation</span></li></ul>
           </div>
         </div>
       </div>
@@ -253,8 +253,8 @@
         <h2>Gardez le reste de votre gestion relié.</h2>
       </div>
       <div class="related-grid">
-          <a class="related-card" href="/fr/documents/"><b>Documents</b><span>Classer des PDF dans une catégorie</span></a>
-          <a class="related-card" href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et brief du jour</span></a>
+          <a class="related-card" href="/fr/documents/"><b>Documents</b><span>Catégories et classement depuis le chat</span></a>
+          <a class="related-card" href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a>
           <a class="related-card" href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a>
           <a class="related-card" href="/fr/guide/"><b>Guide</b><span>Nouveau avec les bots d'IA ? Lisez le guide débutant</span></a>
       </div>
@@ -265,7 +265,7 @@
     <div class="wrap">
       <div class="final-card">
         <h2>Essayez-le 14 jours sur votre propre activité.</h2>
-        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Votre bot crée le compte, pose quelques questions courtes et l'adapte à votre activité.</p>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Votre bot crée le compte, pose quelques questions courtes et gère l’admin depuis le chat.</p>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
           <code id="prompt-expenses">Configure mon compte AgenticBotsHQ et adapte-le à mon activité avec https://agenticbotshq.com/setup.md</code>

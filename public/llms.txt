@@ -8,8 +8,8 @@
 - **Model:** Tools only — bring your own AI bot. €0 AI credits, €0 usage charges, no built-in assistant.
 - **Supported currencies:** EUR, USD, GBP.
 - **Languages:** Site pages ship in EN, ES, DE, FR, and IT; users can talk to their bot in any language worldwide.
-- **v1 scope:** CRM, sales invoicing (with unpaid/overdue lookups), expenses & purchases, quotes, projects & tasks, booking calendars, documents, and time tracking. HR modules are switched off; accounting reports are not in v1.
-- **Safety:** Every draft invoice previews exact server-calculated totals before saving, and issuing requires explicit owner confirmation.
+- **v1 scope:** CRM, sales invoicing (draft, issue, unpaid lookups), expenses and purchases, proposals tracked as deals, projects and tasks, appointments on existing calendars, document categories and filing when the chat can attach a file, and time tracking. HR modules are switched off; accounting reports are not in v1.
+- **Safety:** Draft invoices preview exact server-calculated totals before saving, and issuing requires explicit owner confirmation. Many CRM, project, task and expense records save as soon as the owner asks. Sales invoice payments, invoice PDFs, quote PDFs, booking calendars, company settings and opening filed documents stay in the TalentoHQ web app.
 - **Onboarding:** Bot-first. Create the account (email, then business name and password of at least 9 characters, then Start free trial, then the 6-digit code), connect, interview the owner in their language, and do the work with verified tools. Say plainly when something still needs the TalentoHQ web app.
 - **Attribution:** Powered by TalentoHQ.
 

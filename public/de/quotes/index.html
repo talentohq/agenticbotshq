@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Offene Rechnungen und Zahlungen</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/" aria-current="page"><b>Angebote</b><span>Offerten, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und Tagesbriefing</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und Buchungslinks</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>PDFs in einer Kategorie ablegen</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/" aria-current="page"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und freie Zeiten</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Kategorien und Ablage aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -84,7 +84,7 @@
       <p class="crumb"><a href="/de/">Start</a> · <span>Module</span> · <span>Angebote</span></p>
       <p class="label">Angebote</p>
       <h1>Jedes Angebot im Blick behalten und aus einem Ja eine Rechnung machen.</h1>
-      <p class="lede">Sagen Sie Ihrem Bot, was Sie angeboten haben und zu welchem Preis. Er behält offene Aufträge im Blick, passt den Preis an, wenn sich der Plan ändert, und macht aus einem angenommenen Auftrag einen Rechnungsentwurf. Ein gestaltetes Angebots-PDF erstellen Sie in der Web-App, wann immer Sie es brauchen.</p>
+      <p class="lede">Sagen Sie Ihrem Bot, was Sie angeboten haben und zu welchem Preis. Er behält den offenen Auftrag und macht aus einem angenommenen Auftrag einen Rechnungsentwurf. Ein gestaltetes Angebots-PDF erstellen Sie in der Web-App.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=de&amp;bundle=agentic-bots">14 Tage kostenlos testen</a>
         <a class="btn btn-soft" href="/de/guide/">Leitfaden</a>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Was Ihnen das abnimmt</h2>
-        <p>Sie notieren Angebot, Preis und Kunden. Ihr Bot hält den offenen Auftrag, aktualisiert ihn bei Änderungen und macht aus einem Ja einen Rechnungsentwurf. Formelle Angebots-PDFs und die Angebotsbearbeitung bleiben in der Web-App.</p>
+        <p>Sie notieren Angebot, Preis, Mehrwertsteuer und Kunden. Ihr Bot hält den offenen Auftrag und macht aus einem Ja einen Rechnungsentwurf. Formelle Angebots-PDFs bleiben in der Web-App.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Der tägliche Ärger</h2>
@@ -115,13 +115,13 @@
         <article class="talk-card">
           <p class="talk-kicker">Designerin · Angebot notieren</p>
           <div class="chat">
-            <p class="msg you">Notieren Sie ein Angebot für Acme: Homepage-Redesign, 1.800 €.</p>
-            <div class="msg bot">Als offener Auftrag für Acme über 1.800 € gespeichert. Wenn sie Ja sagen, sagen Sie Bescheid und ich entwerfe die Rechnung — oder öffnen Sie die Web-App, wenn Sie ein gestaltetes Angebots-PDF möchten.
-              <div class="reply-card"><strong>Acme · offener Auftrag</strong><ul><li><span>Homepage-Redesign</span><span>1.800,00 €</span></li><li><span>Status</span><span>Offen</span></li><li><span>Angebots-PDF</span><span>Web-App</span></li></ul></div>
+            <p class="msg you">Notieren Sie ein Angebot für Acme: Homepage-Redesign, 1.800 € plus MwSt.</p>
+            <div class="msg bot">Als offener Auftrag für Acme über 1.800 € plus MwSt. gespeichert. Wenn sie Ja sagen, sagen Sie Bescheid und ich entwerfe die Rechnung. Ein gestaltetes Angebots-PDF entsteht in der Web-App.
+              <div class="reply-card"><strong>Acme · offener Auftrag</strong><ul><li><span>Homepage-Redesign</span><span>1.800,00 € + MwSt.</span></li><li><span>Status</span><span>Offen</span></li><li><span>Angebots-PDF</span><span>Web-App</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-quotes-1">Notieren Sie ein Angebot für Acme: Homepage-Redesign, 1.800 €.</code>
+            <code id="talk-quotes-1">Notieren Sie ein Angebot für Acme: Homepage-Redesign, 1.800 € plus MwSt.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-quotes-1" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -129,15 +129,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Beraterin · Auftrag ändern</p>
+          <p class="talk-kicker">Beraterin · Auftrag verschieben</p>
           <div class="chat">
-            <p class="msg you">Aktualisieren Sie den Acme-Auftrag: zweiten Workshoptag ergänzen und 2.400 € daraus machen.</p>
-            <div class="msg bot">Acme-Auftrag auf 2.400 € für zwei Workshoptage aktualisiert.
-              <div class="reply-card"><strong>Acme · aktualisierter Auftrag</strong><ul><li><span>Workshops · 2 Tage</span><span>2.400,00 €</span></li><li><span>Änderung</span><span>Zweiter Tag ergänzt</span></li><li><span>Status</span><span>Offen</span></li></ul></div>
+            <p class="msg you">Verschieben Sie den Acme-Auftrag nach Verhandlung.</p>
+            <div class="msg bot">Acme steht jetzt in Verhandlung. Die Zeilen bleiben so, wie Sie sie zuerst notiert haben.
+              <div class="reply-card"><strong>Acme · Verhandlung</strong><ul><li><span>Auftrag</span><span>Acme-Homepage</span></li><li><span>Stufe</span><span>Verhandlung</span></li><li><span>Status</span><span>Offen</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-quotes-2">Aktualisieren Sie den Acme-Auftrag auf zwei Workshoptage für 2.400 €.</code>
+            <code id="talk-quotes-2">Verschieben Sie den Acme-Auftrag nach Verhandlung.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-quotes-2" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -163,13 +163,13 @@
         <article class="talk-card">
           <p class="talk-kicker">Handwerk · angenommen</p>
           <div class="chat">
-            <p class="msg you">Der Auftrag für die Küche García wurde angenommen. Machen Sie daraus ein Projekt.</p>
-            <div class="msg bot">Die Küche García ist als gewonnen markiert. Ich kann das Projekt mit demselben Kunden und denselben Notizen öffnen.
-              <div class="reply-card"><strong>Küche García</strong><ul><li><span>Auftrag</span><span>Gewonnen</span></li><li><span>Kunde</span><span>García</span></li><li><span>Als Nächstes</span><span>Projekt öffnen</span></li></ul></div>
+            <p class="msg you">Der Auftrag für die Küche García wurde angenommen. Markieren Sie ihn als gewonnen.</p>
+            <div class="msg bot">Die Küche García ist als gewonnen markiert. Ich kann ein Projekt öffnen oder den Rechnungsentwurf vorbereiten.
+              <div class="reply-card"><strong>Küche García</strong><ul><li><span>Auftrag</span><span>Gewonnen</span></li><li><span>Kunde</span><span>García</span></li><li><span>Als Nächstes</span><span>Rechnungsentwurf</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-quotes-4">Der Auftrag für die Küche García wurde angenommen. Öffnen Sie ein Projekt.</code>
+            <code id="talk-quotes-4">Der Auftrag für die Küche García wurde angenommen. Markieren Sie ihn als gewonnen.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-quotes-4" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -180,8 +180,8 @@
           <p class="talk-kicker">Einzelunternehmen · überführen</p>
           <div class="chat">
             <p class="msg you">Machen Sie aus dem gewonnenen Acme-Auftrag einen Rechnungsentwurf.</p>
-            <div class="msg bot">Rechnungsentwurf aus dem gewonnenen Auftrag bereit. Prüfen Sie die Summen, bevor etwas ausgestellt wird.
-              <div class="reply-card"><strong>Rechnungsentwurf aus gewonnenem Auftrag</strong><ul><li><span>Aus Auftrag</span><span>Acme-Homepage</span></li><li><span>Summe</span><span>1.800,00 €</span></li><li><span>Status</span><span>Entwurf</span></li></ul></div>
+            <div class="msg bot">Rechnungsentwurf aus dem gewonnenen Auftrag bereit. Prüfen Sie die Zeilen, bevor ich speichere. Ausstellen wartet weiter auf Sie.
+              <div class="reply-card"><strong>Rechnungsentwurf aus gewonnenem Auftrag</strong><ul><li><span>Aus Auftrag</span><span>Acme-Homepage</span></li><li><span>Summe</span><span>2.178,00 €</span></li><li><span>Status</span><span>Entwurf</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
@@ -232,14 +232,14 @@
         <div>
           <p class="label">Sie behalten die Kontrolle</p>
           <h2>Nichts Offizielles geht ohne Ihr OK raus.</h2>
-          <p>Ihr Bot verfolgt den Auftrag und kann nach einem Ja den Rechnungsentwurf vorbereiten. Er sendet kein formelles Angebots-PDF. Das bleibt in der Web-App, und das Ausstellen der Rechnung wartet weiter auf Ihre Bestätigung.</p>
-          <ul class="ticks"><li>Offene Aufträge bleiben sichtbar, bis Sie sie als gewonnen oder verloren markieren</li><li>Preisänderungen bleiben am bereits notierten Auftrag</li><li>Rechnungsentwürfe aus gewonnenen Aufträgen brauchen ebenfalls Ihr Ja</li></ul>
+          <p>Ihr Bot verfolgt den Auftrag und kann nach einem Ja den Rechnungsentwurf vorbereiten. Setzen Sie die Mehrwertsteuer auf jede Zeile, wenn Sie den Auftrag notieren. Gespeicherte Zeilen lassen sich im Chat nicht ändern. Prüfen Sie das Angebot deshalb vor dem Speichern. Das formelle Angebots-PDF bleibt in der Web-App, und das Ausstellen der Rechnung wartet weiter auf Ihre Bestätigung.</p>
+          <ul class="ticks"><li>Offene Aufträge bleiben sichtbar, bis Sie sie als gewonnen oder verloren markieren</li><li>Notieren Sie Preis und Mehrwertsteuer von Anfang an</li><li>Rechnungsentwürfe aus gewonnenen Aufträgen brauchen ebenfalls Ihr Ja</li></ul>
         </div>
         <div class="guard">
           <span class="lock">offener Auftrag</span>
-          <p class="msg bot">Als offener Auftrag für Acme über 1.800 € gespeichert. Wenn sie Ja sagen, sagen Sie Bescheid und ich entwerfe die Rechnung — oder öffnen Sie die Web-App, wenn Sie ein gestaltetes Angebots-PDF möchten.</p>
+          <p class="msg bot">Als offener Auftrag für Acme über 1.800 € plus MwSt. gespeichert. Wenn sie Ja sagen, sagen Sie Bescheid und ich entwerfe die Rechnung. Ein gestaltetes Angebots-PDF entsteht in der Web-App.</p>
           <div class="reply-card"><strong>Acme · offener Auftrag</strong>
-            <ul><li><span>Homepage-Redesign</span><span>1.800,00 €</span></li><li><span>Status</span><span>Offen</span></li><li><span>Angebots-PDF</span><span>Web-App</span></li></ul>
+            <ul><li><span>Homepage-Redesign</span><span>1.800,00 € + MwSt.</span></li><li><span>Status</span><span>Offen</span></li><li><span>Angebots-PDF</span><span>Web-App</span></li></ul>
           </div>
         </div>
       </div>
@@ -254,8 +254,8 @@
       </div>
       <div class="related-grid">
           <a class="related-card" href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a>
-          <a class="related-card" href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und Tagesbriefing</span></a>
-          <a class="related-card" href="/de/invoicing/"><b>Rechnungen</b><span>Offene Rechnungen und Zahlungen</span></a>
+          <a class="related-card" href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a>
+          <a class="related-card" href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a>
           <a class="related-card" href="/de/guide/"><b>Leitfaden</b><span>Neu bei KI-Bots? Lesen Sie den Einsteigerleitfaden</span></a>
       </div>
     </div>
@@ -265,7 +265,7 @@
     <div class="wrap">
       <div class="final-card">
         <h2>Testen Sie es 14 Tage in Ihrem eigenen Geschäft.</h2>
-        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Ihr Bot legt das Konto an, stellt ein paar kurze Fragen und richtet es auf Ihr Geschäft aus.</p>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Ihr Bot legt das Konto an, stellt ein paar kurze Fragen und führt die Verwaltung im Chat.</p>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
           <code id="prompt-quotes">Richte mein AgenticBotsHQ-Konto ein und passe es an mein Geschäft an – mit https://agenticbotshq.com/setup.md</code>

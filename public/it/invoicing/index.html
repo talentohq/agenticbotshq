@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fatturazione e incassi — AgenticBotsHQ</title>
-<meta name="description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere, vedi gli insoluti e registra i pagamenti con il tuo bot.">
+<title>Fatturazione: AgenticBotsHQ</title>
+<meta name="description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere e vedi chi ti deve ancora.">
 <link rel="canonical" href="https://agenticbotshq.com/it/invoicing/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/">
@@ -18,16 +18,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="it_IT">
-<meta property="og:title" content="Fatturazione e incassi — AgenticBotsHQ">
-<meta property="og:description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere, vedi gli insoluti e registra i pagamenti con il tuo bot.">
+<meta property="og:title" content="Fatturazione: AgenticBotsHQ">
+<meta property="og:description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere e vedi chi ti deve ancora.">
 <meta property="og:url" content="https://agenticbotshq.com/it/invoicing/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
-<meta name="twitter:title" content="Fatturazione e incassi — AgenticBotsHQ">
-<meta name="twitter:description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere, vedi gli insoluti e registra i pagamenti con il tuo bot.">
+<meta name="twitter:title" content="Fatturazione: AgenticBotsHQ">
+<meta name="twitter:description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere e vedi chi ti deve ancora.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/" aria-current="page"><b>Fatturazione</b><span>Insoluti, scadute e incassi</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Proposte da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e briefing</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e link di prenotazione</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Archiviare PDF in una categoria</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
+              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/" aria-current="page"><b>Fatturazione</b><span>Bozze, emissione e insoluti</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Lavori da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e orari liberi</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Categorie e archivio dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
             </ul>
           </li>
           <li><a href="/it/guide/">Guida</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Cosa ti toglie di dosso</h2>
-        <p>Descrivi il lavoro con parole semplici. Il bot prepara una bozza, mostra ogni riga e il totale, e aspetta. Poi puoi chiedere chi non ha pagato o registrare un pagamento appena arrivato.</p>
+        <p>Descrivi il lavoro con parole semplici. Il bot prepara una bozza, mostra ogni riga e il totale, e aspetta. Poi puoi chiedere chi non ha pagato o quali fatture sono scadute.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Il mal di testa quotidiano</h2>
@@ -132,7 +132,7 @@
           <p class="talk-kicker">Consulente · conferma</p>
           <div class="chat">
             <p class="msg you">Va bene. Emettila.</p>
-            <div class="msg bot">Emessa. Marta ora deve 980,10 € su 2 fatture. Non l’ho inviata via email finché non me l’hai chiesto.
+            <div class="msg bot">Emessa. Marta ora deve 980,10 € su 2 fatture.
               <div class="reply-card"><strong>INV-0046 · Emessa</strong><ul><li><span>Cliente</span><span>Marta Ruiz</span></li><li><span>Totale</span><span>326,70 €</span></li><li><span>Stato</span><span>Non pagata · scade tra 14 giorni</span></li></ul></div>
             </div>
           </div>
@@ -164,7 +164,7 @@
           <p class="talk-kicker">Artigiano · scadute</p>
           <div class="chat">
             <p class="msg you">Cosa è scaduto questo mese?</p>
-            <div class="msg bot">Due fatture sono scadute. Posso preparare un sollecito gentile e non lo invio finché non me lo dici.
+            <div class="msg bot">Due fatture sono scadute. Posso scriverti un breve sollecito da inviare tu.
               <div class="reply-card"><strong>Scadute questo mese</strong><ul><li><span>INV-0039 · Nórdico</span><span>12 giorni di ritardo</span></li><li><span>INV-0041 · Blake &amp; Co</span><span>4 giorni di ritardo</span></li></ul></div>
             </div>
           </div>
@@ -177,15 +177,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Ditta individuale · pagamento</p>
+          <p class="talk-kicker">Ditta individuale · stato del pagamento</p>
           <div class="chat">
-            <p class="msg you">Marta ha appena pagato INV-0046 con bonifico.</p>
-            <div class="msg bot">Pagamento registrato. INV-0046 è segnata come pagata. Il saldo aperto di Marta ora è 653,40 €.
-              <div class="reply-card"><strong>Pagamento registrato</strong><ul><li><span>Fattura</span><span>INV-0046</span></li><li><span>Importo</span><span>326,70 €</span></li><li><span>Stato</span><span>Pagata</span></li></ul></div>
+            <p class="msg you">Marta ha pagato INV-0046?</p>
+            <div class="msg bot">Non ancora. INV-0046 è ancora insoluta, con 326,70 € aperti. Registrare il pagamento si fa nell’app web.
+              <div class="reply-card"><strong>INV-0046 · stato del pagamento</strong><ul><li><span>Fattura</span><span>INV-0046</span></li><li><span>Importo</span><span>326,70 €</span></li><li><span>Stato</span><span>Non pagata</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-5">Registra il pagamento di Marta per INV-0046.</code>
+            <code id="talk-invoicing-5">Marta ha pagato INV-0046?</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-5" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Il controllo resta tuo</p>
           <h2>Niente di ufficiale parte senza il tuo OK.</h2>
-          <p>Le bozze mostrano i totali esatti prima di salvare qualsiasi cosa. L’emissione aspetta sempre la tua conferma esplicita. Il bot non inventa dati di fatturazione né numeri fiscali.</p>
-          <ul class="ticks"><li>Totali esatti visibili prima del salvataggio</li><li>Confermi tu prima che una fattura venga emessa</li><li>I solleciti si preparano e non si inviano finché non lo dici</li></ul>
+          <p>Le bozze mostrano i totali esatti prima di salvare qualsiasi cosa. L’emissione aspetta sempre la tua conferma esplicita. Il bot non inventa dati di fatturazione né numeri fiscali. Può dirti chi non ha pagato. Segnare una fattura di vendita come pagata e scaricare il PDF restano nell’app web.</p>
+          <ul class="ticks"><li>Totali esatti visibili prima del salvataggio</li><li>Confermi tu prima che una fattura venga emessa</li><li>Il bot può leggere chi ti deve ancora</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Bozza</span>
@@ -254,7 +254,7 @@
       </div>
       <div class="related-grid">
           <a class="related-card" href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a>
-          <a class="related-card" href="/it/quotes/"><b>Preventivi</b><span>Proposte da trasformare in fattura</span></a>
+          <a class="related-card" href="/it/quotes/"><b>Preventivi</b><span>Lavori da trasformare in fattura</span></a>
           <a class="related-card" href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a>
           <a class="related-card" href="/it/guide/"><b>Guida</b><span>Nuovo con i bot di IA? Leggi la guida per principianti</span></a>
       </div>
@@ -265,7 +265,7 @@
     <div class="wrap">
       <div class="final-card">
         <h2>Provalo per 14 giorni sulla tua attività.</h2>
-        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Il tuo bot crea l'account, ti fa poche domande brevi e lo adatta alla tua attività.</p>
+        <p style="margin:-1rem auto 1.5rem;max-width:36rem;color:#efeaff">Il tuo bot crea l'account, ti fa poche domande brevi e gestisce l’amministrazione dalla chat.</p>
         <div class="prompt">
           <span class="icon-spark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.1 6.4L20.5 10.5l-6.4 2.1L12 19l-2.1-6.4L3.5 10.5l6.4-2.1L12 2z"/></svg></span>
           <code id="prompt-invoicing">Configura il mio account AgenticBotsHQ e adattalo alla mia attività usando https://agenticbotshq.com/setup.md</code>
