@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sales invoicing: AgenticBotsHQ</title>
-<meta name="description" content="Draft invoices from plain speech, preview exact totals, confirm before issuing, and check who still owes you, all by talking to your bot.">
+<meta name="description" content="Draft invoices, issue them after you confirm, record a payment, get the PDF, and see who still owes you, all by talking to your bot.">
 <link rel="canonical" href="https://agenticbotshq.com/invoicing/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Sales invoicing: AgenticBotsHQ">
-<meta property="og:description" content="Draft invoices from plain speech, preview exact totals, confirm before issuing, and check who still owes you, all by talking to your bot.">
+<meta property="og:description" content="Draft invoices, issue them after you confirm, record a payment, get the PDF, and see who still owes you, all by talking to your bot.">
 <meta property="og:url" content="https://agenticbotshq.com/invoicing/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Sales invoicing: AgenticBotsHQ">
-<meta name="twitter:description" content="Draft invoices from plain speech, preview exact totals, confirm before issuing, and check who still owes you, all by talking to your bot.">
+<meta name="twitter:description" content="Draft invoices, issue them after you confirm, record a payment, get the PDF, and see who still owes you, all by talking to your bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/" aria-current="page"><b>Invoicing</b><span>Drafts, issuing and unpaid invoices</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Deals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and free times</span></a></li><li><a href="/documents/"><b>Documents</b><span>Categories and filing from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/" aria-current="page"><b>Invoicing</b><span>Drafts, payments and invoice PDFs</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Quotes the client can accept</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Calendars, links and appointments</span></a></li><li><a href="/documents/"><b>Documents</b><span>Find and file documents from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
             </ul>
           </li>
           <li><a href="/guide/">Guide</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>What this takes off your plate</h2>
-        <p>You describe the work in everyday language. Your bot prepares a draft invoice, shows every line and the total, then waits. Later you can ask who has not paid, or which bills are overdue.</p>
+        <p>You describe the work in everyday language. Your bot prepares a draft invoice, shows every line and the total, then waits. Later you can record a payment, ask for the PDF, or see who has not paid.</p>
       </article>
       <article class="mod-panel soft">
         <h2>The daily headache</h2>
@@ -177,15 +177,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Sole trader · payment status</p>
+          <p class="talk-kicker">Sole trader · partial payment</p>
           <div class="chat">
-            <p class="msg you">Has Marta paid INV-0046?</p>
-            <div class="msg bot">Not yet. INV-0046 is still unpaid, €326.70 open. Recording the payment is done in the web app.
-              <div class="reply-card"><strong>INV-0046 · payment status</strong><ul><li><span>Invoice</span><span>INV-0046</span></li><li><span>Amount</span><span>€326.70</span></li><li><span>Status</span><span>Unpaid</span></li></ul></div>
+            <p class="msg you">Marta paid 200 of INV-0046.</p>
+            <div class="msg bot">Here’s the payment preview. €200.00 against INV-0046. Confirm and I’ll mark it partially paid.
+              <div class="reply-card"><strong>INV-0046 · payment preview</strong><ul><li><span>Invoice</span><span>INV-0046</span></li><li><span>Paid now</span><span>€200.00</span></li><li><span>Still open</span><span>€126.70</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-5">Has Marta paid INV-0046?</code>
+            <code id="talk-invoicing-5">Marta paid 200 of INV-0046.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-5" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro business · draft</p>
+          <p class="talk-kicker">Micro business · PDF</p>
           <div class="chat">
-            <p class="msg you">Draft an invoice for Acme: 11.5 hours of design at €60 an hour.</p>
-            <div class="msg bot">Here’s the draft. Nothing is saved yet. Please check the totals.
-              <div class="reply-card"><strong>INV draft · Acme</strong><ul><li><span>Acme · 11.5 h</span><span>€690.00</span></li><li><span>VAT 21%</span><span>€144.90</span></li><li><span>Total</span><span>€834.90</span></li></ul></div>
+            <p class="msg you">Send me the PDF of INV-0046.</p>
+            <div class="msg bot">Here’s the download link for INV-0046. It expires in 15 minutes, so save it now.
+              <div class="reply-card"><strong>INV-0046 · PDF</strong><ul><li><span>Invoice</span><span>INV-0046</span></li><li><span>Client</span><span>Marta Ruiz</span></li><li><span>Link</span><span>Valid 15 minutes</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-6">Draft an invoice for Acme: 11.5 hours of design at €60 an hour.</code>
+            <code id="talk-invoicing-6">Send me the PDF of INV-0046.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">You stay in control</p>
           <h2>Nothing official goes out without your OK.</h2>
-          <p>Draft invoices show the exact totals before anything is saved. Issuing always waits for your explicit confirmation. Your bot never invents billing details or tax numbers. It can tell you who has not paid. Marking a sales invoice as paid, and downloading the invoice PDF, stay in the web app.</p>
-          <ul class="ticks"><li>Exact totals previewed before saving</li><li>You confirm before an invoice is issued</li><li>Your bot can read who still owes you</li></ul>
+          <p>Draft invoices show the exact totals before anything is saved. Issuing always waits for your explicit confirmation. A payment also shows a preview before it is recorded. Your bot never invents billing details or tax numbers.</p>
+          <ul class="ticks"><li>Exact totals previewed before saving</li><li>You confirm before an invoice is issued</li><li>You confirm before a payment is recorded</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Draft</span>
@@ -254,7 +254,7 @@
       </div>
       <div class="related-grid">
           <a class="related-card" href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a>
-          <a class="related-card" href="/quotes/"><b>Quotes</b><span>Deals you can turn into invoices</span></a>
+          <a class="related-card" href="/quotes/"><b>Quotes</b><span>Quotes the client can accept</span></a>
           <a class="related-card" href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a>
           <a class="related-card" href="/guide/"><b>Guide</b><span>New to AI bots? Read the beginner's guide</span></a>
       </div>

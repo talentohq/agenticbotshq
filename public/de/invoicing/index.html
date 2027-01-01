@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ausgangsrechnungen: AgenticBotsHQ</title>
-<meta name="description" content="Rechnungen in Alltagssprache entwerfen, genaue Summen prüfen, erst nach Bestätigung ausstellen und sehen, wer Ihnen noch Geld schuldet.">
+<meta name="description" content="Rechnungen entwerfen, nach Ihrer Bestätigung ausstellen, eine Zahlung erfassen, das PDF holen und sehen, wer noch schuldet, im Gespräch mit Ihrem Bot.">
 <link rel="canonical" href="https://agenticbotshq.com/de/invoicing/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Ausgangsrechnungen: AgenticBotsHQ">
-<meta property="og:description" content="Rechnungen in Alltagssprache entwerfen, genaue Summen prüfen, erst nach Bestätigung ausstellen und sehen, wer Ihnen noch Geld schuldet.">
+<meta property="og:description" content="Rechnungen entwerfen, nach Ihrer Bestätigung ausstellen, eine Zahlung erfassen, das PDF holen und sehen, wer noch schuldet, im Gespräch mit Ihrem Bot.">
 <meta property="og:url" content="https://agenticbotshq.com/de/invoicing/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Ausgangsrechnungen: AgenticBotsHQ">
-<meta name="twitter:description" content="Rechnungen in Alltagssprache entwerfen, genaue Summen prüfen, erst nach Bestätigung ausstellen und sehen, wer Ihnen noch Geld schuldet.">
+<meta name="twitter:description" content="Rechnungen entwerfen, nach Ihrer Bestätigung ausstellen, eine Zahlung erfassen, das PDF holen und sehen, wer noch schuldet, im Gespräch mit Ihrem Bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/" aria-current="page"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und freie Zeiten</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Kategorien und Ablage aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/" aria-current="page"><b>Rechnungen</b><span>Entwürfe, Zahlungen und Rechnungs-PDFs</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Angebote, die der Kunde annehmen kann</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Kalender, Links und Termine</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Finden und ablegen aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Was Ihnen das abnimmt</h2>
-        <p>Sie beschreiben die Arbeit in normalen Worten. Ihr Bot bereitet einen Entwurf vor, zeigt jede Zeile und die Summe und wartet. Später fragen Sie, wer noch nicht gezahlt hat oder welche Rechnungen überfällig sind.</p>
+        <p>Sie beschreiben die Arbeit in normalen Worten. Ihr Bot bereitet einen Entwurf vor, zeigt jede Zeile und die Summe und wartet. Später können Sie eine Zahlung erfassen, das PDF holen oder sehen, wer noch nicht gezahlt hat.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Der tägliche Ärger</h2>
@@ -177,15 +177,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Einzelunternehmen · Zahlungsstand</p>
+          <p class="talk-kicker">Einzelunternehmen · Teilzahlung</p>
           <div class="chat">
-            <p class="msg you">Hat Marta INV-0046 bezahlt?</p>
-            <div class="msg bot">Noch nicht. INV-0046 ist weiter offen, 326,70 €. Die Zahlung erfassen Sie in der Web-App.
-              <div class="reply-card"><strong>INV-0046 · Zahlungsstand</strong><ul><li><span>Rechnung</span><span>INV-0046</span></li><li><span>Betrag</span><span>326,70 €</span></li><li><span>Status</span><span>Offen</span></li></ul></div>
+            <p class="msg you">Marta hat 200 von INV-0046 bezahlt.</p>
+            <div class="msg bot">Hier ist die Vorschau der Zahlung. 200,00 € auf INV-0046. Bestätigen Sie, dann markiere ich sie als teilweise bezahlt.
+              <div class="reply-card"><strong>INV-0046 · Zahlungsvorschau</strong><ul><li><span>Rechnung</span><span>INV-0046</span></li><li><span>Jetzt bezahlt</span><span>200,00 €</span></li><li><span>Noch offen</span><span>126,70 €</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-5">Hat Marta INV-0046 bezahlt?</code>
+            <code id="talk-invoicing-5">Marta hat 200 von INV-0046 bezahlt.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-5" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Kleinstunternehmen · Entwurf</p>
+          <p class="talk-kicker">Kleinstunternehmen · PDF</p>
           <div class="chat">
-            <p class="msg you">Machen Sie einen Rechnungsentwurf für Acme: 11,5 Designstunden zu 60 €.</p>
-            <div class="msg bot">Hier ist der Entwurf. Es wurde noch nichts gespeichert. Bitte prüfen Sie die Summen.
-              <div class="reply-card"><strong>Entwurf · Acme</strong><ul><li><span>Acme · 11,5 Std.</span><span>690,00 €</span></li><li><span>MwSt. 21 %</span><span>144,90 €</span></li><li><span>Summe</span><span>834,90 €</span></li></ul></div>
+            <p class="msg you">Schicken Sie mir das PDF von INV-0046.</p>
+            <div class="msg bot">Hier ist der Download-Link für INV-0046. Er läuft in 15 Minuten ab, speichern Sie ihn jetzt.
+              <div class="reply-card"><strong>INV-0046 · PDF</strong><ul><li><span>Rechnung</span><span>INV-0046</span></li><li><span>Kundin</span><span>Marta Ruiz</span></li><li><span>Link</span><span>15 Minuten gültig</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-6">Machen Sie einen Rechnungsentwurf für Acme: 11,5 Designstunden zu 60 €.</code>
+            <code id="talk-invoicing-6">Schicken Sie mir das PDF von INV-0046.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Sie behalten die Kontrolle</p>
           <h2>Nichts Offizielles geht ohne Ihr OK raus.</h2>
-          <p>Entwürfe zeigen die genauen Summen, bevor etwas gespeichert wird. Ausstellen wartet immer auf Ihre ausdrückliche Bestätigung. Ihr Bot erfindet keine Rechnungsdaten oder Steuernummern. Er kann sagen, wer noch nicht gezahlt hat. Eine Ausgangsrechnung als bezahlt markieren und das Rechnungs-PDF laden bleiben in der Web-App.</p>
-          <ul class="ticks"><li>Genaue Summen vor dem Speichern sichtbar</li><li>Sie bestätigen, bevor eine Rechnung ausgestellt wird</li><li>Ihr Bot kann lesen, wer Ihnen noch Geld schuldet</li></ul>
+          <p>Entwürfe zeigen die genauen Summen, bevor etwas gespeichert wird. Ausstellen wartet immer auf Ihre ausdrückliche Bestätigung. Eine Zahlung zeigt ebenfalls eine Vorschau, bevor sie erfasst wird. Ihr Bot erfindet keine Rechnungsdaten oder Steuernummern.</p>
+          <ul class="ticks"><li>Genaue Summen vor dem Speichern sichtbar</li><li>Sie bestätigen, bevor eine Rechnung ausgestellt wird</li><li>Sie bestätigen, bevor eine Zahlung erfasst wird</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Entwurf</span>
@@ -254,7 +254,7 @@
       </div>
       <div class="related-grid">
           <a class="related-card" href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a>
-          <a class="related-card" href="/de/quotes/"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a>
+          <a class="related-card" href="/de/quotes/"><b>Angebote</b><span>Angebote, die der Kunde annehmen kann</span></a>
           <a class="related-card" href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a>
           <a class="related-card" href="/de/guide/"><b>Leitfaden</b><span>Neu bei KI-Bots? Lesen Sie den Einsteigerleitfaden</span></a>
       </div>

@@ -430,7 +430,7 @@ def patch_store(path: Path) -> None:
         )
         html = html.replace(
             "<li>Ask your bot to add a client, draft an invoice, log an expense, or check unpaid invoices.</li>",
-            "<li>Answer a short interview in your own language. Your bot then adds a first client, supplier or project if you want, and tells you which settings still need the TalentoHQ web app.</li>",
+            "<li>Answer a short interview in your own language. Your bot can read and fill in company details, add a first client or quote, and say plainly when a step still needs the TalentoHQ web app.</li>",
         )
         if UI["en"]["prompt_hint"] not in html:
             html = html.replace(
@@ -501,13 +501,13 @@ def write_llms() -> None:
 - **Model:** Tools only — bring your own AI bot. €0 AI credits, €0 usage charges, no built-in assistant.
 - **Supported currencies:** EUR, USD, GBP.
 - **Languages:** Site pages ship in EN, ES, DE, FR, and IT; users can talk to their bot in any language worldwide.
-- **v1 scope:** CRM, sales invoicing (draft, issue, unpaid lookups), expenses and purchases, proposals tracked as deals, projects and tasks, appointments on existing calendars, document categories and filing when the chat can attach a file, and time tracking. HR modules are switched off; accounting reports are not in v1.
-- **Safety:** Draft invoices preview exact server-calculated totals before saving, and issuing requires explicit owner confirmation. Many CRM, project, task and expense records save as soon as the owner asks. Sales invoice payments, invoice PDFs, quote PDFs, booking calendars, company settings and opening filed documents stay in the TalentoHQ web app.
+- **v1 scope:** CRM, sales invoicing (draft, issue, payments, PDF links, unpaid lookups), quotes, expenses and purchases, projects and tasks, booking calendars and appointments, documents, time tracking, company settings and a monthly business summary. HR modules are switched off; accounting reports are not in v1.
+- **Safety:** Draft invoices and quotes preview exact totals before saving. Issuing an invoice or emailing a quote acceptance link requires explicit owner confirmation. Many CRM, project, task and expense records save as soon as the owner asks. Creating booking calendars, the company street address, logo, default VAT and modules stay in the TalentoHQ web app.
 - **Onboarding:** Bot-first. Create the account (email, then business name and password of at least 9 characters, then Start free trial, then the 6-digit code), connect, interview the owner in their language, and do the work with verified tools. Say plainly when something still needs the TalentoHQ web app.
 - **Attribution:** Powered by TalentoHQ.
 
 ## Automated Setup for Bots
-- [Bot Setup Guide (/setup.md)]({ORIGIN}/setup.md): Canonical English instructions for bot-first onboarding: signup in order (email, business name and password, Start free trial, 6-digit code), MCP or CLI connection, tool discovery, guided interview, daily recipes for CRM, invoices, expenses, deals, appointments, projects, documents and time tracking, and a web-app checklist for company legal details, currency/VAT/invoice series, logo and bank details, invoice payments and PDFs, quote documents, public booking calendars, file limits, and subscription billing.
+- [Bot Setup Guide (/setup.md)]({ORIGIN}/setup.md): Canonical English instructions for bot-first onboarding: signup in order (email, business name and password, Start free trial, 6-digit code), MCP or CLI connection, tool discovery, guided interview, company settings, catalogue, quotes, invoices, payments, PDFs, expenses, appointments, documents, time tracking and a monthly summary, plus a web-app checklist for the street address, logo, default VAT, modules, booking calendar setup, file limits, and subscription billing.
 - [Human setup guide (/setup)]({ORIGIN}/setup/): Setup companion for people.
 
 ## Beginner's Guide

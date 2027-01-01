@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quotes and proposals: AgenticBotsHQ</title>
-<meta name="description" content="Track client proposals as deals by talking to your bot, turn a won job into a draft invoice, and make formal quote PDFs in the web app.">
+<meta name="description" content="Create a quote, send the client a link to accept it, get the PDF, and turn an accepted quote into a draft invoice by talking to your bot.">
 <link rel="canonical" href="https://agenticbotshq.com/quotes/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/quotes/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/quotes/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Quotes and proposals: AgenticBotsHQ">
-<meta property="og:description" content="Track client proposals as deals by talking to your bot, turn a won job into a draft invoice, and make formal quote PDFs in the web app.">
+<meta property="og:description" content="Create a quote, send the client a link to accept it, get the PDF, and turn an accepted quote into a draft invoice by talking to your bot.">
 <meta property="og:url" content="https://agenticbotshq.com/quotes/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Quotes and proposals: AgenticBotsHQ">
-<meta name="twitter:description" content="Track client proposals as deals by talking to your bot, turn a won job into a draft invoice, and make formal quote PDFs in the web app.">
+<meta name="twitter:description" content="Create a quote, send the client a link to accept it, get the PDF, and turn an accepted quote into a draft invoice by talking to your bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Drafts, issuing and unpaid invoices</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/" aria-current="page"><b>Quotes</b><span>Deals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and free times</span></a></li><li><a href="/documents/"><b>Documents</b><span>Categories and filing from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Drafts, payments and invoice PDFs</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/" aria-current="page"><b>Quotes</b><span>Quotes the client can accept</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Calendars, links and appointments</span></a></li><li><a href="/documents/"><b>Documents</b><span>Find and file documents from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
             </ul>
           </li>
           <li><a href="/guide/">Guide</a></li>
@@ -83,8 +83,8 @@
     <div class="wrap">
       <p class="crumb"><a href="/">Home</a> · <span>Modules</span> · <span>Quotes</span></p>
       <p class="label">Quotes &amp; proposals</p>
-      <h1>Track every proposal and turn a yes into an invoice.</h1>
-      <p class="lede">Tell your bot what you offered and for how much. It keeps the open deal, and turns an accepted job into a draft invoice. Need a branded quote PDF? That is made in the web app.</p>
+      <h1>Send the quote, then turn a yes into an invoice.</h1>
+      <p class="lede">Tell your bot what you offered and for how much. It drafts the quote, shows the totals, and can email the client a page where they accept.</p>
       <div class="mod-hero-actions">
         <a class="btn btn-brand" href="https://talentohq.com/signup-redirect?locale=en&amp;bundle=agentic-bots">Start 14-day free trial</a>
         <a class="btn btn-soft" href="/guide/">Guide</a>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>What this takes off your plate</h2>
-        <p>You log the offer, the price, the VAT and the client. Your bot keeps the open deal and turns a yes into a draft invoice. Formal quote PDFs stay in the web app.</p>
+        <p>You name the client, the work, the price and the VAT. Your bot drafts the quote, can change a line, and can send the client a link to accept. An accepted quote can become a draft invoice.</p>
       </article>
       <article class="mod-panel soft">
         <h2>The daily headache</h2>
@@ -113,15 +113,15 @@
       </div>
       <div class="talk-grid">
         <article class="talk-card">
-          <p class="talk-kicker">Freelance designer · log the offer</p>
+          <p class="talk-kicker">Freelance designer · draft the quote</p>
           <div class="chat">
-            <p class="msg you">Log a proposal for Acme: homepage redesign, €1,800 plus VAT.</p>
-            <div class="msg bot">Saved as an open deal for Acme at €1,800 plus VAT. When they say yes, tell me and I’ll draft the invoice. A formatted quote PDF is made in the web app.
-              <div class="reply-card"><strong>Acme · open deal</strong><ul><li><span>Homepage redesign</span><span>€1,800.00 + VAT</span></li><li><span>Status</span><span>Open</span></li><li><span>Quote PDF</span><span>Web app</span></li></ul></div>
+            <p class="msg you">Make a quote for Acme: homepage redesign, €1,800 plus VAT.</p>
+            <div class="msg bot">Here’s the quote draft. Nothing is saved yet. Please check the totals.
+              <div class="reply-card"><strong>Acme · quote draft</strong><ul><li><span>Homepage redesign</span><span>€1,800.00</span></li><li><span>VAT 21%</span><span>€378.00</span></li><li><span>Total</span><span>€2,178.00</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-quotes-1">Log a proposal for Acme: homepage redesign, €1,800 plus VAT.</code>
+            <code id="talk-quotes-1">Make a quote for Acme: homepage redesign, €1,800 plus VAT.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-quotes-1" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -129,15 +129,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Consultant · move the deal</p>
+          <p class="talk-kicker">Consultant · change a price</p>
           <div class="chat">
-            <p class="msg you">Move the Acme deal to Negotiation.</p>
-            <div class="msg bot">Acme is now in Negotiation. The lines stay as you first logged them.
-              <div class="reply-card"><strong>Acme · Negotiation</strong><ul><li><span>Deal</span><span>Acme homepage</span></li><li><span>Stage</span><span>Negotiation</span></li><li><span>Status</span><span>Open</span></li></ul></div>
+            <p class="msg you">Change the homepage line on the Acme deal to €2,000.</p>
+            <div class="msg bot">The homepage line is now €2,000. The other lines stayed as they were.
+              <div class="reply-card"><strong>Acme · deal line updated</strong><ul><li><span>Homepage redesign</span><span>€2,000.00</span></li><li><span>Status</span><span>Open</span></li><li><span>Change</span><span>Price only</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-quotes-2">Move the Acme deal to Negotiation.</code>
+            <code id="talk-quotes-2">Change the homepage line on the Acme deal to €2,000.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-quotes-2" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -177,15 +177,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Sole trader · convert</p>
+          <p class="talk-kicker">Sole trader · send to accept</p>
           <div class="chat">
-            <p class="msg you">Turn the won Acme deal into a draft invoice.</p>
-            <div class="msg bot">Invoice draft ready from the won deal. Check the lines before I save it. Issuing still waits for you.
-              <div class="reply-card"><strong>Invoice draft from won deal</strong><ul><li><span>From deal</span><span>Acme homepage</span></li><li><span>Total</span><span>€2,178.00</span></li><li><span>Status</span><span>Draft</span></li></ul></div>
+            <p class="msg you">Send Acme the quote so they can accept it.</p>
+            <div class="msg bot">I can email Acme a page where they accept the quote. Confirm and I’ll send it.
+              <div class="reply-card"><strong>Acme · acceptance link</strong><ul><li><span>Quote</span><span>Acme homepage</span></li><li><span>Total</span><span>€2,178.00</span></li><li><span>Status</span><span>Waiting for you</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-quotes-5">Turn the won Acme deal into an invoice draft.</code>
+            <code id="talk-quotes-5">Send Acme the quote so they can accept it.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-quotes-5" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -232,14 +232,14 @@
         <div>
           <p class="label">You stay in control</p>
           <h2>Nothing official goes out without your OK.</h2>
-          <p>Your bot tracks the deal and can draft the invoice after a yes. Put VAT on each deal line when you log it. Existing deal lines cannot be edited from chat, so check the offer before you save it. A formal quote PDF stays in the web app, and issuing an invoice still waits for your confirmation.</p>
-          <ul class="ticks"><li>Open deals stay visible until you mark them won or lost</li><li>Log the price and VAT on the deal from the start</li><li>Invoice drafts from won deals still need your say-so</li></ul>
+          <p>Quote drafts show the totals before anything is saved. Emailing the client an acceptance link waits for your explicit yes. You can change a price on a deal line or a quote line from chat. An accepted quote can become a draft invoice, and issuing that invoice still waits for you.</p>
+          <ul class="ticks"><li>Quote totals are previewed before the draft is saved</li><li>The client is emailed only after you say yes</li><li>An accepted quote can become a draft invoice</li></ul>
         </div>
         <div class="guard">
-          <span class="lock">open deal</span>
-          <p class="msg bot">Saved as an open deal for Acme at €1,800 plus VAT. When they say yes, tell me and I’ll draft the invoice. A formatted quote PDF is made in the web app.</p>
-          <div class="reply-card"><strong>Acme · open deal</strong>
-            <ul><li><span>Homepage redesign</span><span>€1,800.00 + VAT</span></li><li><span>Status</span><span>Open</span></li><li><span>Quote PDF</span><span>Web app</span></li></ul>
+          <span class="lock">quote draft</span>
+          <p class="msg bot">Here’s the quote draft. Nothing is saved yet. Please check the totals.</p>
+          <div class="reply-card"><strong>Acme · quote draft</strong>
+            <ul><li><span>Homepage redesign</span><span>€1,800.00</span></li><li><span>VAT 21%</span><span>€378.00</span></li><li><span>Total</span><span>€2,178.00</span></li></ul>
           </div>
         </div>
       </div>
@@ -255,7 +255,7 @@
       <div class="related-grid">
           <a class="related-card" href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a>
           <a class="related-card" href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a>
-          <a class="related-card" href="/invoicing/"><b>Invoicing</b><span>Drafts, issuing and unpaid invoices</span></a>
+          <a class="related-card" href="/invoicing/"><b>Invoicing</b><span>Drafts, payments and invoice PDFs</span></a>
           <a class="related-card" href="/guide/"><b>Guide</b><span>New to AI bots? Read the beginner's guide</span></a>
       </div>
     </div>

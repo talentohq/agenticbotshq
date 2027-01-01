@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Document filing: AgenticBotsHQ</title>
-<meta name="description" content="Ask your bot which document categories you have, and file a PDF or photo when your chat can attach the file.">
+<meta name="description" content="List document categories, find a filed document, and file a PDF or photo when your chat can attach the file.">
 <link rel="canonical" href="https://agenticbotshq.com/documents/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Document filing: AgenticBotsHQ">
-<meta property="og:description" content="Ask your bot which document categories you have, and file a PDF or photo when your chat can attach the file.">
+<meta property="og:description" content="List document categories, find a filed document, and file a PDF or photo when your chat can attach the file.">
 <meta property="og:url" content="https://agenticbotshq.com/documents/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Document filing: AgenticBotsHQ">
-<meta name="twitter:description" content="Ask your bot which document categories you have, and file a PDF or photo when your chat can attach the file.">
+<meta name="twitter:description" content="List document categories, find a filed document, and file a PDF or photo when your chat can attach the file.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Drafts, issuing and unpaid invoices</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Deals you can turn into invoices</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and free times</span></a></li><li><a href="/documents/" aria-current="page"><b>Documents</b><span>Categories and filing from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Drafts, payments and invoice PDFs</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Quotes the client can accept</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Calendars, links and appointments</span></a></li><li><a href="/documents/" aria-current="page"><b>Documents</b><span>Find and file documents from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
             </ul>
           </li>
           <li><a href="/guide/">Guide</a></li>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro business · insurance</p>
+          <p class="talk-kicker">Micro business · find</p>
           <div class="chat">
-            <p class="msg you">File this insurance PDF under Insurance.</p>
-            <div class="msg bot">If the file is attached in this chat, I can file it under Insurance.
-              <div class="reply-card"><strong>Insurance PDF</strong><ul><li><span>Name</span><span>Insurance PDF</span></li><li><span>Category</span><span>Insurance</span></li><li><span>Type</span><span>PDF</span></li></ul></div>
+            <p class="msg you">Find the Nórdico contract I filed.</p>
+            <div class="msg bot">I can search the document archive by name or category and open a match.
+              <div class="reply-card"><strong>Document search</strong><ul><li><span>Name</span><span>Nórdico contract</span></li><li><span>Category</span><span>Contracts</span></li><li><span>Next</span><span>Open the match</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-documents-6">File this insurance PDF under Insurance.</code>
+            <code id="talk-documents-6">Find the Nórdico contract I filed.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-documents-6" data-copied-label="Copied" data-failed-label="Copy failed">Copy</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">You stay in control</p>
           <h2>Nothing official goes out without your OK.</h2>
-          <p>Your bot can list your document categories. Filing works when your chat can pass the attached file. It does not send a file to a client, and it cannot find or download a file that is already filed. Opening a filed document stays in the web app. Filing happens as soon as you ask, so check the name first.</p>
-          <ul class="ticks"><li>You attach the file in chat before it can be filed</li><li>You can give the file a name and a category</li><li>Finding a filed document is done in the web app</li></ul>
+          <p>Your bot can list categories and search filed documents. Filing works when your chat can pass the attached file. It does not send a file to a client. Filing happens as soon as you ask, so check the name first.</p>
+          <ul class="ticks"><li>You attach the file in chat before it can be filed</li><li>You can give the file a name and a category</li><li>You can ask your bot to find a filed document</li></ul>
         </div>
         <div class="guard">
           <span class="lock">You stay in control</span>

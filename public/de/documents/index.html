@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dokumentenablage — AgenticBotsHQ</title>
-<meta name="description" content="Fragen Sie Ihren Bot, welche Dokumentkategorien Sie haben, und legen Sie ein PDF oder Foto ab, wenn Ihr Chat die Datei anhängen kann.">
+<meta name="description" content="Dokumentkategorien auflisten, ein abgelegtes Dokument finden und ein PDF oder Foto ablegen, wenn Ihr Chat die Datei anhängen kann.">
 <link rel="canonical" href="https://agenticbotshq.com/de/documents/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Dokumentenablage — AgenticBotsHQ">
-<meta property="og:description" content="Fragen Sie Ihren Bot, welche Dokumentkategorien Sie haben, und legen Sie ein PDF oder Foto ab, wenn Ihr Chat die Datei anhängen kann.">
+<meta property="og:description" content="Dokumentkategorien auflisten, ein abgelegtes Dokument finden und ein PDF oder Foto ablegen, wenn Ihr Chat die Datei anhängen kann.">
 <meta property="og:url" content="https://agenticbotshq.com/de/documents/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Dokumentenablage — AgenticBotsHQ">
-<meta name="twitter:description" content="Fragen Sie Ihren Bot, welche Dokumentkategorien Sie haben, und legen Sie ein PDF oder Foto ab, wenn Ihr Chat die Datei anhängen kann.">
+<meta name="twitter:description" content="Dokumentkategorien auflisten, ein abgelegtes Dokument finden und ein PDF oder Foto ablegen, wenn Ihr Chat die Datei anhängen kann.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und freie Zeiten</span></a></li><li><a href="/de/documents/" aria-current="page"><b>Dokumente</b><span>Kategorien und Ablage aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Zahlungen und Rechnungs-PDFs</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Angebote, die der Kunde annehmen kann</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Kalender, Links und Termine</span></a></li><li><a href="/de/documents/" aria-current="page"><b>Dokumente</b><span>Finden und ablegen aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Kleinstunternehmen · Versicherung</p>
+          <p class="talk-kicker">Kleinstunternehmen · finden</p>
           <div class="chat">
-            <p class="msg you">Legen Sie dieses Versicherungs-PDF unter Versicherung ab.</p>
-            <div class="msg bot">Wenn die Datei in diesem Chat angehängt ist, kann ich sie unter Versicherung ablegen.
-              <div class="reply-card"><strong>Versicherungs-PDF</strong><ul><li><span>Name</span><span>Versicherungs-PDF</span></li><li><span>Kategorie</span><span>Versicherung</span></li><li><span>Art</span><span>PDF</span></li></ul></div>
+            <p class="msg you">Finden Sie den Nórdico-Vertrag, den ich abgelegt habe.</p>
+            <div class="msg bot">Ich kann das Dokumentenarchiv nach Name oder Kategorie durchsuchen und einen Treffer öffnen.
+              <div class="reply-card"><strong>Dokumentensuche</strong><ul><li><span>Name</span><span>Nórdico-Vertrag</span></li><li><span>Kategorie</span><span>Verträge</span></li><li><span>Danach</span><span>Treffer öffnen</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-documents-6">Legen Sie dieses Versicherungs-PDF unter Versicherung ab.</code>
+            <code id="talk-documents-6">Finden Sie den Nórdico-Vertrag, den ich abgelegt habe.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-documents-6" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Sie behalten die Kontrolle</p>
           <h2>Nichts Offizielles geht ohne Ihr OK raus.</h2>
-          <p>Ihr Bot kann Ihre Dokumentkategorien auflisten. Ablegen klappt, wenn Ihr Chat die angehängte Datei weitergeben kann. Er sendet keine Datei an einen Kunden und kann eine schon abgelegte Datei nicht finden oder herunterladen. Ein abgelegtes Dokument öffnen Sie in der Web-App. Das Ablegen passiert, sobald Sie darum bitten. Prüfen Sie deshalb zuerst den Namen.</p>
-          <ul class="ticks"><li>Sie hängen die Datei im Chat an, bevor sie abgelegt werden kann</li><li>Sie können der Datei einen Namen und eine Kategorie geben</li><li>Ein abgelegtes Dokument finden Sie in der Web-App</li></ul>
+          <p>Ihr Bot kann Kategorien auflisten und abgelegte Dokumente suchen. Ablegen klappt, wenn Ihr Chat die angehängte Datei weitergeben kann. Er sendet keine Datei an einen Kunden. Das Ablegen passiert, sobald Sie darum bitten. Prüfen Sie deshalb zuerst den Namen.</p>
+          <ul class="ticks"><li>Sie hängen die Datei im Chat an, bevor sie abgelegt werden kann</li><li>Sie können der Datei einen Namen und eine Kategorie geben</li><li>Sie können Ihren Bot bitten, ein abgelegtes Dokument zu finden</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Sie behalten die Kontrolle</span>

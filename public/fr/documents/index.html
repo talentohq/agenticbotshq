@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Classement des documents — AgenticBotsHQ</title>
-<meta name="description" content="Demandez à votre bot quelles catégories de documents vous avez, et classez un PDF ou une photo quand votre chat peut joindre le fichier.">
+<meta name="description" content="Listez les catégories, retrouvez un document classé et classez un PDF ou une photo quand votre chat peut joindre le fichier.">
 <link rel="canonical" href="https://agenticbotshq.com/fr/documents/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Classement des documents — AgenticBotsHQ">
-<meta property="og:description" content="Demandez à votre bot quelles catégories de documents vous avez, et classez un PDF ou une photo quand votre chat peut joindre le fichier.">
+<meta property="og:description" content="Listez les catégories, retrouvez un document classé et classez un PDF ou une photo quand votre chat peut joindre le fichier.">
 <meta property="og:url" content="https://agenticbotshq.com/fr/documents/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Classement des documents — AgenticBotsHQ">
-<meta name="twitter:description" content="Demandez à votre bot quelles catégories de documents vous avez, et classez un PDF ou une photo quand votre chat peut joindre le fichier.">
+<meta name="twitter:description" content="Listez les catégories, retrouvez un document classé et classez un PDF ou une photo quand votre chat peut joindre le fichier.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/"><b>Facturation</b><span>Brouillons, émission et impayés</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Affaires convertibles en facture</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Rendez-vous et créneaux libres</span></a></li><li><a href="/fr/documents/" aria-current="page"><b>Documents</b><span>Catégories et classement depuis le chat</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
+              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/"><b>Facturation</b><span>Brouillons, paiements et PDF de facture</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Devis que le client peut accepter</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Agendas, liens et rendez-vous</span></a></li><li><a href="/fr/documents/" aria-current="page"><b>Documents</b><span>Retrouver et classer depuis le chat</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
             </ul>
           </li>
           <li><a href="/fr/guide/">Guide</a></li>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro-entreprise · assurance</p>
+          <p class="talk-kicker">Micro-entreprise · retrouver</p>
           <div class="chat">
-            <p class="msg you">Classez ce PDF d’assurance dans Assurance.</p>
-            <div class="msg bot">Si le fichier est joint dans ce chat, je peux le classer dans Assurance.
-              <div class="reply-card"><strong>PDF d’assurance</strong><ul><li><span>Nom</span><span>PDF d’assurance</span></li><li><span>Catégorie</span><span>Assurance</span></li><li><span>Type</span><span>PDF</span></li></ul></div>
+            <p class="msg you">Retrouvez le contrat Nórdico que j’ai classé.</p>
+            <div class="msg bot">Je peux chercher dans l’archive par nom ou catégorie et ouvrir une correspondance.
+              <div class="reply-card"><strong>Recherche de documents</strong><ul><li><span>Nom</span><span>Contrat Nórdico</span></li><li><span>Catégorie</span><span>Contrats</span></li><li><span>Ensuite</span><span>Ouvrir la correspondance</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-documents-6">Classez ce PDF d’assurance dans Assurance.</code>
+            <code id="talk-documents-6">Retrouvez le contrat Nórdico que j’ai classé.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-documents-6" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Vous gardez la main</p>
           <h2>Rien d'officiel ne part sans votre accord.</h2>
-          <p>Votre bot peut lister vos catégories de documents. Le classement marche quand votre chat peut transmettre le fichier joint. Il n’envoie pas de fichier à un client, et il ne peut ni retrouver ni télécharger un document déjà classé. Ouvrir un document classé se fait dans l’appli web. Le classement se fait dès que vous le demandez : vérifiez d’abord le nom.</p>
-          <ul class="ticks"><li>Vous joignez le fichier dans le chat avant qu’il puisse être classé</li><li>Vous pouvez donner un nom et une catégorie au fichier</li><li>Retrouver un document classé se fait dans l’appli web</li></ul>
+          <p>Votre bot peut lister les catégories et chercher des documents classés. Le classement marche quand votre chat peut transmettre le fichier joint. Il n’envoie pas de fichier à un client. Le classement se fait dès que vous le demandez : vérifiez d’abord le nom.</p>
+          <ul class="ticks"><li>Vous joignez le fichier dans le chat avant qu’il puisse être classé</li><li>Vous pouvez donner un nom et une catégorie au fichier</li><li>Vous pouvez demander à votre bot de retrouver un document classé</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Vous gardez la main</span>

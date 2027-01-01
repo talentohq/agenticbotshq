@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Termine und freie Zeiten</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Kategorien und Ablage aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Zahlungen und Rechnungs-PDFs</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Angebote, die der Kunde annehmen kann</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/"><b>Buchungen</b><span>Kalender, Links und Termine</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Finden und ablegen aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -106,7 +106,7 @@
   <section class="mod-section">
     <div class="wrap">
       <div class="sec-head"><h2>Wie das jede Woche Stunden spart</h2></div>
-      <div class="hours-grid"><article class="hours-card"><b>Montag</b><p>Ein Morgenbriefing ersetzt zehn Minuten Suche nach Fälligkeiten.</p></article><article class="hours-card"><b>Unter der Woche</b><p>Angebote, Termine und Belege werden sofort erfasst, nicht erst am Sonntagabend.</p></article><article class="hours-card"><b>Freitag</b><p>Fragen Sie, wer Ihnen noch Geld schuldet und wie viele Stunden Sie diese Woche gearbeitet haben.</p></article></div>
+      <div class="hours-grid"><article class="hours-card"><b>Montag</b><p>Ein Morgenbriefing ersetzt zehn Minuten Suche nach Fälligkeiten.</p></article><article class="hours-card"><b>Unter der Woche</b><p>Angebote, Termine und Belege werden sofort erfasst, nicht erst am Sonntagabend.</p></article><article class="hours-card"><b>Freitag</b><p>Fragen Sie, wie der Monat lief, wer noch schuldet und wie viele Stunden Sie gearbeitet haben.</p></article></div>
     </div>
   </section>
 
@@ -185,7 +185,7 @@
             </div><div class="ask-item">
               <span class="ask-num">5</span>
               <div>
-                <p><code id="guide-ask-5">Notieren Sie ein Angebot über 650 € für das Kartendesign von Lena Vogel, plus MwSt.</code></p>
+                <p><code id="guide-ask-5">Machen Sie ein Angebot für Lena Vogel: Kartendesign, 650 € plus MwSt.</code></p>
                 <a href="/de/quotes/">Angebote</a>
               </div>
               <span class="copy">
@@ -195,7 +195,7 @@
             </div><div class="ask-item">
               <span class="ask-num">6</span>
               <div>
-                <p><code id="guide-ask-6">Wann bin ich nächste Woche für ein 30-minütiges Erstgespräch frei?</code></p>
+                <p><code id="guide-ask-6">Geben Sie mir den Buchungslink für 30-minütige Erstgespräche.</code></p>
                 <a href="/de/booking/">Buchungen</a>
               </div>
               <span class="copy">
@@ -277,7 +277,7 @@
           <div class="ask-list"><div class="ask-item">
               <span class="ask-num">13</span>
               <div>
-                <p><code id="guide-ask-13">Wer hat mich noch nicht bezahlt?</code></p>
+                <p><code id="guide-ask-13">Marta hat 200 von INV-0046 bezahlt.</code></p>
                 <a href="/de/invoicing/">Rechnungen</a>
               </div>
               <span class="copy">
@@ -287,8 +287,8 @@
             </div><div class="ask-item">
               <span class="ask-num">14</span>
               <div>
-                <p><code id="guide-ask-14">Wie viele Stunden habe ich diese Woche gearbeitet?</code></p>
-                <a href="/de/time-tracking/">Zeiterfassung</a>
+                <p><code id="guide-ask-14">Wie lief dieser Monat?</code></p>
+                <a href="/de/invoicing/">Rechnungen</a>
               </div>
               <span class="copy">
                 <button type="button" class="copy-button" command="--copy" commandfor="guide-ask-14" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
@@ -297,8 +297,8 @@
             </div><div class="ask-item">
               <span class="ask-num">15</span>
               <div>
-                <p><code id="guide-ask-15">Welche Angebote warten noch auf Antwort?</code></p>
-                <a href="/de/quotes/">Angebote</a>
+                <p><code id="guide-ask-15">Schicken Sie mir das PDF von INV-0046.</code></p>
+                <a href="/de/invoicing/">Rechnungen</a>
               </div>
               <span class="copy">
                 <button type="button" class="copy-button" command="--copy" commandfor="guide-ask-15" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>

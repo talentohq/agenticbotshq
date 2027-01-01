@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agendas de réservation et rendez-vous — AgenticBotsHQ</title>
-<meta name="description" content="Consultez l’agenda, trouvez un créneau et réservez ou annulez un rendez-vous en parlant à votre bot.">
+<meta name="description" content="Listez vos agendas de réservation, partagez un lien, trouvez un créneau et réservez ou annulez des rendez-vous en parlant à votre bot.">
 <link rel="canonical" href="https://agenticbotshq.com/fr/booking/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Agendas de réservation et rendez-vous — AgenticBotsHQ">
-<meta property="og:description" content="Consultez l’agenda, trouvez un créneau et réservez ou annulez un rendez-vous en parlant à votre bot.">
+<meta property="og:description" content="Listez vos agendas de réservation, partagez un lien, trouvez un créneau et réservez ou annulez des rendez-vous en parlant à votre bot.">
 <meta property="og:url" content="https://agenticbotshq.com/fr/booking/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Agendas de réservation et rendez-vous — AgenticBotsHQ">
-<meta name="twitter:description" content="Consultez l’agenda, trouvez un créneau et réservez ou annulez un rendez-vous en parlant à votre bot.">
+<meta name="twitter:description" content="Listez vos agendas de réservation, partagez un lien, trouvez un créneau et réservez ou annulez des rendez-vous en parlant à votre bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/"><b>Facturation</b><span>Brouillons, émission et impayés</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Affaires convertibles en facture</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a></li><li><a href="/fr/booking/" aria-current="page"><b>Réservations</b><span>Rendez-vous et créneaux libres</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Catégories et classement depuis le chat</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
+              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/"><b>Facturation</b><span>Brouillons, paiements et PDF de facture</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Devis que le client peut accepter</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a></li><li><a href="/fr/booking/" aria-current="page"><b>Réservations</b><span>Agendas, liens et rendez-vous</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Retrouver et classer depuis le chat</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
             </ul>
           </li>
           <li><a href="/fr/guide/">Guide</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Ce que cela vous enlève</h2>
-        <p>Réglez une fois dans l’appli web l’agenda et les horaires où l’on peut réserver. Ensuite, votre bot liste les rendez-vous, réserve les visites et vous dit si jeudi après-midi est libre.</p>
+        <p>Réglez une fois dans l’appli web l’agenda et les horaires où l’on peut réserver. Ensuite, votre bot liste vos agendas, partage un lien de réservation, réserve les visites et vous dit si jeudi après-midi est libre.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Le casse-tête quotidien</h2>
@@ -161,15 +161,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Freelance · la semaine prochaine</p>
+          <p class="talk-kicker">Freelance · lien de réservation</p>
           <div class="chat">
-            <p class="msg you">Quand suis-je libre la semaine prochaine pour un appel de 30 minutes ?</p>
-            <div class="msg bot">Mardi à 11 h et jeudi à 15 h sont libres sur l’agenda des premiers appels.
-              <div class="reply-card"><strong>Créneaux libres</strong><ul><li><span>Mardi</span><span>11 h</span></li><li><span>Jeudi</span><span>15 h</span></li><li><span>Durée</span><span>30 minutes</span></li></ul></div>
+            <p class="msg you">Donnez-moi le lien de réservation pour les appels de 30 minutes.</p>
+            <div class="msg bot">Voici le lien des premiers appels de votre agenda de 30 minutes. Vous pouvez le coller dans un mail ou sur votre site.
+              <div class="reply-card"><strong>Lien de réservation</strong><ul><li><span>Agenda</span><span>Premier appel 30 minutes</span></li><li><span>Durée</span><span>30 minutes</span></li><li><span>Lien</span><span>Prêt à partager</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-4">Quand suis-je libre la semaine prochaine pour un appel de 30 minutes ?</code>
+            <code id="talk-booking-4">Donnez-moi le lien de réservation pour les appels de 30 minutes.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-4" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Vous gardez la main</p>
           <h2>Rien d'officiel ne part sans votre accord.</h2>
-          <p>Votre bot peut consulter l’agenda et réserver une visite quand vous le demandez. Une nouvelle réservation est enregistrée comme confirmée tout de suite : vérifiez le client, la date et l’heure. Approuver, refuser ou annuler attend votre accord. Créer l’agenda, changer les disponibilités et obtenir le lien public restent dans l’appli web.</p>
-          <ul class="ticks"><li>Une nouvelle visite est enregistrée comme confirmée dès que vous demandez à la réserver</li><li>Approuver, refuser ou annuler attend votre accord</li><li>Les horaires réservables restent ceux que vous avez réglés dans l’appli web</li></ul>
+          <p>Votre bot peut lister vos agendas, partager un lien de réservation, consulter l’agenda et réserver une visite quand vous le demandez. Une nouvelle réservation est enregistrée comme confirmée tout de suite : vérifiez le client, la date et l’heure. Approuver, refuser ou annuler attend votre accord. Créer l’agenda et changer les disponibilités se font dans l’appli web. Votre bot ne peut pas bloquer du temps ni déplacer un rendez-vous. Pour changer l’heure, annulez après un oui et réservez le nouveau créneau.</p>
+          <ul class="ticks"><li>Une nouvelle visite est enregistrée comme confirmée dès que vous demandez à la réserver</li><li>Approuver, refuser ou annuler attend votre accord</li><li>Créer un agenda se fait dans l’appli web</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Vous gardez la main</span>

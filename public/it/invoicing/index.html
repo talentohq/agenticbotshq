@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fatturazione: AgenticBotsHQ</title>
-<meta name="description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere e vedi chi ti deve ancora.">
+<meta name="description" content="Prepara fatture, emettile dopo la conferma, registra un pagamento, prendi il PDF e vedi chi ti deve ancora, parlando con il bot.">
 <link rel="canonical" href="https://agenticbotshq.com/it/invoicing/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Fatturazione: AgenticBotsHQ">
-<meta property="og:description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere e vedi chi ti deve ancora.">
+<meta property="og:description" content="Prepara fatture, emettile dopo la conferma, registra un pagamento, prendi il PDF e vedi chi ti deve ancora, parlando con il bot.">
 <meta property="og:url" content="https://agenticbotshq.com/it/invoicing/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Fatturazione: AgenticBotsHQ">
-<meta name="twitter:description" content="Prepara fatture parlando, controlla i totali esatti, conferma prima di emettere e vedi chi ti deve ancora.">
+<meta name="twitter:description" content="Prepara fatture, emettile dopo la conferma, registra un pagamento, prendi il PDF e vedi chi ti deve ancora, parlando con il bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/" aria-current="page"><b>Fatturazione</b><span>Bozze, emissione e insoluti</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Lavori da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Appuntamenti e orari liberi</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Categorie e archivio dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
+              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/" aria-current="page"><b>Fatturazione</b><span>Bozze, pagamenti e PDF di fattura</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Preventivi che il cliente può accettare</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a></li><li><a href="/it/booking/"><b>Prenotazioni</b><span>Calendari, link e appuntamenti</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Trovare e archiviare dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
             </ul>
           </li>
           <li><a href="/it/guide/">Guida</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Cosa ti toglie di dosso</h2>
-        <p>Descrivi il lavoro con parole semplici. Il bot prepara una bozza, mostra ogni riga e il totale, e aspetta. Poi puoi chiedere chi non ha pagato o quali fatture sono scadute.</p>
+        <p>Descrivi il lavoro con parole semplici. Il bot prepara una bozza, mostra ogni riga e il totale, e aspetta. Poi puoi registrare un pagamento, chiedere il PDF o vedere chi non ha pagato.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Il mal di testa quotidiano</h2>
@@ -177,15 +177,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Ditta individuale · stato del pagamento</p>
+          <p class="talk-kicker">Ditta individuale · pagamento parziale</p>
           <div class="chat">
-            <p class="msg you">Marta ha pagato INV-0046?</p>
-            <div class="msg bot">Non ancora. INV-0046 è ancora insoluta, con 326,70 € aperti. Registrare il pagamento si fa nell’app web.
-              <div class="reply-card"><strong>INV-0046 · stato del pagamento</strong><ul><li><span>Fattura</span><span>INV-0046</span></li><li><span>Importo</span><span>326,70 €</span></li><li><span>Stato</span><span>Non pagata</span></li></ul></div>
+            <p class="msg you">Marta ha pagato 200 di INV-0046.</p>
+            <div class="msg bot">Ecco l’anteprima del pagamento. 200,00 € su INV-0046. Conferma e la segno come pagata in parte.
+              <div class="reply-card"><strong>INV-0046 · anteprima del pagamento</strong><ul><li><span>Fattura</span><span>INV-0046</span></li><li><span>Pagato ora</span><span>200,00 €</span></li><li><span>Ancora aperto</span><span>126,70 €</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-5">Marta ha pagato INV-0046?</code>
+            <code id="talk-invoicing-5">Marta ha pagato 200 di INV-0046.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-5" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
               <span class="tip" role="status"></span>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Microimpresa · bozza</p>
+          <p class="talk-kicker">Microimpresa · PDF</p>
           <div class="chat">
-            <p class="msg you">Prepara una bozza di fattura per Acme: 11,5 ore di design a 60 € l’ora.</p>
-            <div class="msg bot">Ecco la bozza. Non è ancora stato salvato nulla. Controlla i totali.
-              <div class="reply-card"><strong>Bozza · Acme</strong><ul><li><span>Acme · 11,5 h</span><span>690,00 €</span></li><li><span>IVA 21%</span><span>144,90 €</span></li><li><span>Totale</span><span>834,90 €</span></li></ul></div>
+            <p class="msg you">Mandami il PDF di INV-0046.</p>
+            <div class="msg bot">Ecco il link di download di INV-0046. Scade tra 15 minuti, quindi salvalo ora.
+              <div class="reply-card"><strong>INV-0046 · PDF</strong><ul><li><span>Fattura</span><span>INV-0046</span></li><li><span>Cliente</span><span>Marta Ruiz</span></li><li><span>Link</span><span>Valido 15 minuti</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-6">Prepara una bozza di fattura per Acme: 11,5 ore di design a 60 € l’ora.</code>
+            <code id="talk-invoicing-6">Mandami il PDF di INV-0046.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Il controllo resta tuo</p>
           <h2>Niente di ufficiale parte senza il tuo OK.</h2>
-          <p>Le bozze mostrano i totali esatti prima di salvare qualsiasi cosa. L’emissione aspetta sempre la tua conferma esplicita. Il bot non inventa dati di fatturazione né numeri fiscali. Può dirti chi non ha pagato. Segnare una fattura di vendita come pagata e scaricare il PDF restano nell’app web.</p>
-          <ul class="ticks"><li>Totali esatti visibili prima del salvataggio</li><li>Confermi tu prima che una fattura venga emessa</li><li>Il bot può leggere chi ti deve ancora</li></ul>
+          <p>Le bozze mostrano i totali esatti prima di salvare qualsiasi cosa. L’emissione aspetta sempre la tua conferma esplicita. Anche un pagamento mostra un’anteprima prima di essere registrato. Il bot non inventa dati di fatturazione né numeri fiscali.</p>
+          <ul class="ticks"><li>Totali esatti visibili prima del salvataggio</li><li>Confermi tu prima che una fattura venga emessa</li><li>Confermi tu prima che un pagamento venga registrato</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Bozza</span>
@@ -254,7 +254,7 @@
       </div>
       <div class="related-grid">
           <a class="related-card" href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a>
-          <a class="related-card" href="/it/quotes/"><b>Preventivi</b><span>Lavori da trasformare in fattura</span></a>
+          <a class="related-card" href="/it/quotes/"><b>Preventivi</b><span>Preventivi che il cliente può accettare</span></a>
           <a class="related-card" href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a>
           <a class="related-card" href="/it/guide/"><b>Guida</b><span>Nuovo con i bot di IA? Leggi la guida per principianti</span></a>
       </div>

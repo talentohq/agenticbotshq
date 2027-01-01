@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Facturation: AgenticBotsHQ</title>
-<meta name="description" content="Préparez des factures en langage courant, vérifiez les totaux exacts, confirmez avant d’émettre et voyez qui vous doit encore de l’argent.">
+<meta name="description" content="Préparez des factures, émettez-les après confirmation, enregistrez un paiement, obtenez le PDF et voyez qui vous doit encore, en parlant à votre bot.">
 <link rel="canonical" href="https://agenticbotshq.com/fr/invoicing/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/invoicing/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/invoicing/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Facturation: AgenticBotsHQ">
-<meta property="og:description" content="Préparez des factures en langage courant, vérifiez les totaux exacts, confirmez avant d’émettre et voyez qui vous doit encore de l’argent.">
+<meta property="og:description" content="Préparez des factures, émettez-les après confirmation, enregistrez un paiement, obtenez le PDF et voyez qui vous doit encore, en parlant à votre bot.">
 <meta property="og:url" content="https://agenticbotshq.com/fr/invoicing/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Facturation: AgenticBotsHQ">
-<meta name="twitter:description" content="Préparez des factures en langage courant, vérifiez les totaux exacts, confirmez avant d’émettre et voyez qui vous doit encore de l’argent.">
+<meta name="twitter:description" content="Préparez des factures, émettez-les après confirmation, enregistrez un paiement, obtenez le PDF et voyez qui vous doit encore, en parlant à votre bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/" aria-current="page"><b>Facturation</b><span>Brouillons, émission et impayés</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Affaires convertibles en facture</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Rendez-vous et créneaux libres</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Catégories et classement depuis le chat</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
+              <li><a href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a></li><li><a href="/fr/invoicing/" aria-current="page"><b>Facturation</b><span>Brouillons, paiements et PDF de facture</span></a></li><li><a href="/fr/expenses/"><b>Dépenses</b><span>Justificatifs, factures et fournisseurs</span></a></li><li><a href="/fr/quotes/"><b>Devis</b><span>Devis que le client peut accepter</span></a></li><li><a href="/fr/projects/"><b>Projets</b><span>Tâches, échéances et travail ouvert</span></a></li><li><a href="/fr/booking/"><b>Réservations</b><span>Agendas, liens et rendez-vous</span></a></li><li><a href="/fr/documents/"><b>Documents</b><span>Retrouver et classer depuis le chat</span></a></li><li><a href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a></li>
             </ul>
           </li>
           <li><a href="/fr/guide/">Guide</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Ce que cela vous enlève</h2>
-        <p>Vous décrivez le travail avec des mots simples. Votre bot prépare un brouillon, montre chaque ligne et le total, puis attend. Plus tard, vous demandez qui n’a pas payé, ou quelles factures sont en retard.</p>
+        <p>Vous décrivez le travail avec des mots simples. Votre bot prépare un brouillon, montre chaque ligne et le total, puis attend. Plus tard, vous pouvez enregistrer un paiement, demander le PDF ou voir qui n’a pas payé.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Le casse-tête quotidien</h2>
@@ -177,15 +177,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Indépendante · statut du paiement</p>
+          <p class="talk-kicker">Indépendante · paiement partiel</p>
           <div class="chat">
-            <p class="msg you">Marta a-t-elle payé INV-0046 ?</p>
-            <div class="msg bot">Pas encore. INV-0046 est toujours impayée, 326,70 € ouverts. L’enregistrement du paiement se fait dans l’appli web.
-              <div class="reply-card"><strong>INV-0046 · statut du paiement</strong><ul><li><span>Facture</span><span>INV-0046</span></li><li><span>Montant</span><span>326,70 €</span></li><li><span>Statut</span><span>Impayée</span></li></ul></div>
+            <p class="msg you">Marta a payé 200 sur INV-0046.</p>
+            <div class="msg bot">Voici l’aperçu du paiement. 200,00 € sur INV-0046. Confirmez et je la marque comme partiellement payée.
+              <div class="reply-card"><strong>INV-0046 · aperçu du paiement</strong><ul><li><span>Facture</span><span>INV-0046</span></li><li><span>Payé maintenant</span><span>200,00 €</span></li><li><span>Encore ouvert</span><span>126,70 €</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-5">Marta a-t-elle payé INV-0046 ?</code>
+            <code id="talk-invoicing-5">Marta a payé 200 sur INV-0046.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-5" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Micro-entreprise · brouillon</p>
+          <p class="talk-kicker">Micro-entreprise · PDF</p>
           <div class="chat">
-            <p class="msg you">Préparez un brouillon de facture pour Acme : 11,5 heures de design à 60 € de l’heure.</p>
-            <div class="msg bot">Voici le brouillon. Rien n’est encore enregistré. Vérifiez les totaux.
-              <div class="reply-card"><strong>Brouillon · Acme</strong><ul><li><span>Acme · 11,5 h</span><span>690,00 €</span></li><li><span>TVA 21 %</span><span>144,90 €</span></li><li><span>Total</span><span>834,90 €</span></li></ul></div>
+            <p class="msg you">Envoyez-moi le PDF d’INV-0046.</p>
+            <div class="msg bot">Voici le lien de téléchargement d’INV-0046. Il expire dans 15 minutes, enregistrez-le maintenant.
+              <div class="reply-card"><strong>INV-0046 · PDF</strong><ul><li><span>Facture</span><span>INV-0046</span></li><li><span>Cliente</span><span>Marta Ruiz</span></li><li><span>Lien</span><span>Valable 15 minutes</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-invoicing-6">Préparez un brouillon de facture pour Acme : 11,5 heures de design à 60 € de l’heure.</code>
+            <code id="talk-invoicing-6">Envoyez-moi le PDF d’INV-0046.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-invoicing-6" data-copied-label="Copié" data-failed-label="Échec de la copie">Copier</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Vous gardez la main</p>
           <h2>Rien d'officiel ne part sans votre accord.</h2>
-          <p>Les brouillons montrent les totaux exacts avant tout enregistrement. L’émission attend toujours votre confirmation explicite. Votre bot n’invente ni coordonnées de facturation ni numéros fiscaux. Il peut dire qui n’a pas payé. Marquer une facture de vente comme payée, et télécharger le PDF, restent dans l’appli web.</p>
-          <ul class="ticks"><li>Totaux exacts visibles avant enregistrement</li><li>Vous confirmez avant qu’une facture soit émise</li><li>Votre bot peut lire qui vous doit encore de l’argent</li></ul>
+          <p>Les brouillons montrent les totaux exacts avant tout enregistrement. L’émission attend toujours votre confirmation explicite. Un paiement montre aussi un aperçu avant d’être enregistré. Votre bot n’invente ni coordonnées de facturation ni numéros fiscaux.</p>
+          <ul class="ticks"><li>Totaux exacts visibles avant enregistrement</li><li>Vous confirmez avant qu’une facture soit émise</li><li>Vous confirmez avant qu’un paiement soit enregistré</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Brouillon</span>
@@ -254,7 +254,7 @@
       </div>
       <div class="related-grid">
           <a class="related-card" href="/fr/time-tracking/"><b>Suivi du temps</b><span>Pointages et heures travaillées</span></a>
-          <a class="related-card" href="/fr/quotes/"><b>Devis</b><span>Affaires convertibles en facture</span></a>
+          <a class="related-card" href="/fr/quotes/"><b>Devis</b><span>Devis que le client peut accepter</span></a>
           <a class="related-card" href="/fr/crm/"><b>CRM</b><span>Clients, contacts et relances</span></a>
           <a class="related-card" href="/fr/guide/"><b>Guide</b><span>Nouveau avec les bots d'IA ? Lisez le guide débutant</span></a>
       </div>

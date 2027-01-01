@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buchungskalender und Termine — AgenticBotsHQ</title>
-<meta name="description" content="Den Kalender prüfen, eine freie Zeit finden und Termine buchen oder stornieren, im Gespräch mit Ihrem Bot. Für Beratung, Studios und Handwerk.">
+<meta name="description" content="Buchungskalender auflisten, einen Buchungslink teilen, eine freie Zeit finden und Termine buchen oder stornieren, im Gespräch mit Ihrem Bot.">
 <link rel="canonical" href="https://agenticbotshq.com/de/booking/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Buchungskalender und Termine — AgenticBotsHQ">
-<meta property="og:description" content="Den Kalender prüfen, eine freie Zeit finden und Termine buchen oder stornieren, im Gespräch mit Ihrem Bot. Für Beratung, Studios und Handwerk.">
+<meta property="og:description" content="Buchungskalender auflisten, einen Buchungslink teilen, eine freie Zeit finden und Termine buchen oder stornieren, im Gespräch mit Ihrem Bot.">
 <meta property="og:url" content="https://agenticbotshq.com/de/booking/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Buchungskalender und Termine — AgenticBotsHQ">
-<meta name="twitter:description" content="Den Kalender prüfen, eine freie Zeit finden und Termine buchen oder stornieren, im Gespräch mit Ihrem Bot. Für Beratung, Studios und Handwerk.">
+<meta name="twitter:description" content="Buchungskalender auflisten, einen Buchungslink teilen, eine freie Zeit finden und Termine buchen oder stornieren, im Gespräch mit Ihrem Bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Ausstellung und offene Beträge</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Aufträge, die zur Rechnung werden</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/" aria-current="page"><b>Buchungen</b><span>Termine und freie Zeiten</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Kategorien und Ablage aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
+              <li><a href="/de/crm/"><b>CRM</b><span>Kunden, Kontakte und Nachfassen</span></a></li><li><a href="/de/invoicing/"><b>Rechnungen</b><span>Entwürfe, Zahlungen und Rechnungs-PDFs</span></a></li><li><a href="/de/expenses/"><b>Ausgaben</b><span>Belege, Rechnungen und Lieferanten</span></a></li><li><a href="/de/quotes/"><b>Angebote</b><span>Angebote, die der Kunde annehmen kann</span></a></li><li><a href="/de/projects/"><b>Projekte</b><span>Aufgaben, Fristen und offene Arbeit</span></a></li><li><a href="/de/booking/" aria-current="page"><b>Buchungen</b><span>Kalender, Links und Termine</span></a></li><li><a href="/de/documents/"><b>Dokumente</b><span>Finden und ablegen aus dem Chat</span></a></li><li><a href="/de/time-tracking/"><b>Zeiterfassung</b><span>Einstempeln und Arbeitsstunden</span></a></li>
             </ul>
           </li>
           <li><a href="/de/guide/">Leitfaden</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Was Ihnen das abnimmt</h2>
-        <p>Legen Sie Kalender und buchbare Zeiten einmal in der Web-App fest. Danach listet Ihr Bot Termine, bucht Besuche und sagt Ihnen, ob Donnerstagnachmittag frei ist.</p>
+        <p>Legen Sie Kalender und buchbare Zeiten einmal in der Web-App fest. Danach listet Ihr Bot Ihre Kalender, teilt einen Buchungslink, bucht Besuche und sagt Ihnen, ob Donnerstagnachmittag frei ist.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Der tägliche Ärger</h2>
@@ -161,15 +161,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Freelancer · nächste Woche</p>
+          <p class="talk-kicker">Freelancer · Buchungslink</p>
           <div class="chat">
-            <p class="msg you">Wann bin ich nächste Woche für ein 30-minütiges Erstgespräch frei?</p>
-            <div class="msg bot">Dienstag um 11:00 und Donnerstag um 15:00 sind im Kalender für Erstgespräche frei.
-              <div class="reply-card"><strong>Freie Zeiten</strong><ul><li><span>Dienstag</span><span>11:00</span></li><li><span>Donnerstag</span><span>15:00</span></li><li><span>Dauer</span><span>30 Minuten</span></li></ul></div>
+            <p class="msg you">Geben Sie mir den Buchungslink für 30-minütige Erstgespräche.</p>
+            <div class="msg bot">Hier ist der Link für Erstgespräche aus Ihrem 30-Minuten-Kalender. Sie können ihn in eine Mail oder auf Ihre Website setzen.
+              <div class="reply-card"><strong>Buchungslink</strong><ul><li><span>Kalender</span><span>Erstgespräch 30 Minuten</span></li><li><span>Dauer</span><span>30 Minuten</span></li><li><span>Link</span><span>Bereit zum Teilen</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-4">Wann bin ich nächste Woche für ein 30-minütiges Erstgespräch frei?</code>
+            <code id="talk-booking-4">Geben Sie mir den Buchungslink für 30-minütige Erstgespräche.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-4" data-copied-label="Kopiert" data-failed-label="Kopieren fehlgeschlagen">Kopieren</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Sie behalten die Kontrolle</p>
           <h2>Nichts Offizielles geht ohne Ihr OK raus.</h2>
-          <p>Ihr Bot kann den Kalender prüfen und einen Besuch buchen, wenn Sie darum bitten. Eine neue Buchung wird sofort als bestätigt gespeichert. Prüfen Sie deshalb Gast, Datum und Uhrzeit. Genehmigen, Ablehnen oder Stornieren wartet auf Ihr OK. Kalender anlegen, Verfügbarkeit ändern und den öffentlichen Buchungslink holen bleiben in der Web-App.</p>
-          <ul class="ticks"><li>Ein neuer Besuch wird bestätigt gespeichert, sobald Sie ihn buchen lassen</li><li>Genehmigen, Ablehnen oder Stornieren wartet auf Ihr OK</li><li>Buchbare Zeiten bleiben so, wie Sie sie in der Web-App festgelegt haben</li></ul>
+          <p>Ihr Bot kann Ihre Kalender auflisten, einen Buchungslink teilen, den Kalender prüfen und einen Besuch buchen, wenn Sie darum bitten. Eine neue Buchung wird sofort als bestätigt gespeichert. Prüfen Sie deshalb Gast, Datum und Uhrzeit. Genehmigen, Ablehnen oder Stornieren wartet auf Ihr OK. Kalender anlegen und Verfügbarkeit ändern bleiben in der Web-App. Ihr Bot kann keine Zeit blockieren und keinen Termin verschieben. Für eine neue Zeit stornieren Sie nach einem Ja und buchen den neuen Termin.</p>
+          <ul class="ticks"><li>Ein neuer Besuch wird bestätigt gespeichert, sobald Sie ihn buchen lassen</li><li>Genehmigen, Ablehnen oder Stornieren wartet auf Ihr OK</li><li>Einen Kalender anlegen bleibt in der Web-App</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Sie behalten die Kontrolle</span>

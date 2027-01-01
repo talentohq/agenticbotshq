@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calendari di prenotazione e appuntamenti — AgenticBotsHQ</title>
-<meta name="description" content="Controlla l’agenda, trova un orario libero e prenota o cancella appuntamenti parlando con il tuo bot.">
+<meta name="description" content="Elenca i calendari di prenotazione, condividi un link, trova un orario libero e prenota o cancella appuntamenti parlando con il bot.">
 <link rel="canonical" href="https://agenticbotshq.com/it/booking/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/booking/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/booking/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Calendari di prenotazione e appuntamenti — AgenticBotsHQ">
-<meta property="og:description" content="Controlla l’agenda, trova un orario libero e prenota o cancella appuntamenti parlando con il tuo bot.">
+<meta property="og:description" content="Elenca i calendari di prenotazione, condividi un link, trova un orario libero e prenota o cancella appuntamenti parlando con il bot.">
 <meta property="og:url" content="https://agenticbotshq.com/it/booking/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Calendari di prenotazione e appuntamenti — AgenticBotsHQ">
-<meta name="twitter:description" content="Controlla l’agenda, trova un orario libero e prenota o cancella appuntamenti parlando con il tuo bot.">
+<meta name="twitter:description" content="Elenca i calendari di prenotazione, condividi un link, trova un orario libero e prenota o cancella appuntamenti parlando con il bot.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Bozze, emissione e insoluti</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Lavori da trasformare in fattura</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a></li><li><a href="/it/booking/" aria-current="page"><b>Prenotazioni</b><span>Appuntamenti e orari liberi</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Categorie e archivio dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
+              <li><a href="/it/crm/"><b>CRM</b><span>Clienti, contatti e follow-up</span></a></li><li><a href="/it/invoicing/"><b>Fatturazione</b><span>Bozze, pagamenti e PDF di fattura</span></a></li><li><a href="/it/expenses/"><b>Spese</b><span>Ricevute, fatture e fornitori</span></a></li><li><a href="/it/quotes/"><b>Preventivi</b><span>Preventivi che il cliente può accettare</span></a></li><li><a href="/it/projects/"><b>Progetti</b><span>Attività, scadenze e lavoro aperto</span></a></li><li><a href="/it/booking/" aria-current="page"><b>Prenotazioni</b><span>Calendari, link e appuntamenti</span></a></li><li><a href="/it/documents/"><b>Documenti</b><span>Trovare e archiviare dalla chat</span></a></li><li><a href="/it/time-tracking/"><b>Registrazione ore</b><span>Timbrature e ore lavorate</span></a></li>
             </ul>
           </li>
           <li><a href="/it/guide/">Guida</a></li>
@@ -96,7 +96,7 @@
     <div class="wrap mod-intro-grid">
       <article class="mod-panel">
         <h2>Cosa ti toglie di dosso</h2>
-        <p>Imposta una volta nell’app web il calendario e gli orari in cui si può prenotare. Poi il bot elenca gli appuntamenti, prenota le visite e ti dice se giovedì pomeriggio è libero.</p>
+        <p>Imposta una volta nell’app web il calendario e gli orari in cui si può prenotare. Poi il bot elenca i tuoi calendari, condivide un link di prenotazione, prenota le visite e ti dice se giovedì pomeriggio è libero.</p>
       </article>
       <article class="mod-panel soft">
         <h2>Il mal di testa quotidiano</h2>
@@ -161,15 +161,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Freelance · la settimana prossima</p>
+          <p class="talk-kicker">Freelance · link di prenotazione</p>
           <div class="chat">
-            <p class="msg you">Quando sono libero la settimana prossima per una chiamata da 30 minuti?</p>
-            <div class="msg bot">Martedì alle 11:00 e giovedì alle 15:00 sono liberi sul calendario delle chiamate introduttive.
-              <div class="reply-card"><strong>Orari liberi</strong><ul><li><span>Martedì</span><span>11:00</span></li><li><span>Giovedì</span><span>15:00</span></li><li><span>Durata</span><span>30 minuti</span></li></ul></div>
+            <p class="msg you">Dammi il link di prenotazione per le chiamate da 30 minuti.</p>
+            <div class="msg bot">Ecco il link delle chiamate introduttive del tuo calendario da 30 minuti. Puoi incollarlo in una mail o sul sito.
+              <div class="reply-card"><strong>Link di prenotazione</strong><ul><li><span>Calendario</span><span>Chiamata da 30 minuti</span></li><li><span>Durata</span><span>30 minuti</span></li><li><span>Link</span><span>Pronto da condividere</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-booking-4">Quando sono libero la settimana prossima per una chiamata da 30 minuti?</code>
+            <code id="talk-booking-4">Dammi il link di prenotazione per le chiamate da 30 minuti.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-booking-4" data-copied-label="Copiato" data-failed-label="Errore di copia">Copia</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Il controllo resta tuo</p>
           <h2>Niente di ufficiale parte senza il tuo OK.</h2>
-          <p>Il bot può controllare l’agenda e prenotare una visita quando glielo chiedi. Una nuova prenotazione si salva subito come confermata: controlla cliente, data e ora. Approvare, rifiutare o cancellare aspetta il tuo OK. Creare il calendario, cambiare la disponibilità e ottenere il link pubblico restano nell’app web.</p>
-          <ul class="ticks"><li>Una nuova visita si salva già confermata quando chiedi di prenotarla</li><li>Approvare, rifiutare o cancellare aspetta il tuo OK</li><li>Gli orari prenotabili restano quelli che hai impostato nell’app web</li></ul>
+          <p>Il bot può elencare i tuoi calendari, condividere un link di prenotazione, controllare l’agenda e prenotare una visita quando glielo chiedi. Una nuova prenotazione si salva subito come confermata: controlla cliente, data e ora. Approvare, rifiutare o cancellare aspetta il tuo OK. Creare il calendario e cambiare la disponibilità restano nell’app web. Il bot non può bloccare tempo né spostare un appuntamento. Per cambiare l’ora, cancella dopo un sì e prenota il nuovo orario.</p>
+          <ul class="ticks"><li>Una nuova visita si salva già confermata quando chiedi di prenotarla</li><li>Approvare, rifiutare o cancellare aspetta il tuo OK</li><li>Creare un calendario resta nell’app web</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Il controllo resta tuo</span>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Archivo de documentos — AgenticBotsHQ</title>
-<meta name="description" content="Pregunta a tu bot qué categorías de documentos tienes, y archiva un PDF o una foto cuando tu chat pueda adjuntar el archivo.">
+<meta name="description" content="Lista las categorías, encuentra un documento archivado y archiva un PDF o una foto cuando tu chat pueda adjuntar el archivo.">
 <link rel="canonical" href="https://agenticbotshq.com/es/documents/">
 <link rel="alternate" hreflang="en" href="https://agenticbotshq.com/documents/">
 <link rel="alternate" hreflang="es" href="https://agenticbotshq.com/es/documents/">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="AgenticBotsHQ">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Archivo de documentos — AgenticBotsHQ">
-<meta property="og:description" content="Pregunta a tu bot qué categorías de documentos tienes, y archiva un PDF o una foto cuando tu chat pueda adjuntar el archivo.">
+<meta property="og:description" content="Lista las categorías, encuentra un documento archivado y archiva un PDF o una foto cuando tu chat pueda adjuntar el archivo.">
 <meta property="og:url" content="https://agenticbotshq.com/es/documents/">
 <meta property="og:image" content="https://agenticbotshq.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agenticbotshq">
 <meta name="twitter:title" content="Archivo de documentos — AgenticBotsHQ">
-<meta name="twitter:description" content="Pregunta a tu bot qué categorías de documentos tienes, y archiva un PDF o una foto cuando tu chat pueda adjuntar el archivo.">
+<meta name="twitter:description" content="Lista las categorías, encuentra un documento archivado y archiva un PDF o una foto cuando tu chat pueda adjuntar el archivo.">
 <meta name="twitter:image" content="https://agenticbotshq.com/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
@@ -49,7 +49,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/es/crm/"><b>CRM</b><span>Clientes, contactos y seguimientos</span></a></li><li><a href="/es/invoicing/"><b>Facturación</b><span>Borradores, emisión e impagos</span></a></li><li><a href="/es/expenses/"><b>Gastos</b><span>Tickets, facturas y proveedores</span></a></li><li><a href="/es/quotes/"><b>Presupuestos</b><span>Trabajos que pasan a factura</span></a></li><li><a href="/es/projects/"><b>Proyectos</b><span>Tareas, plazos y trabajo abierto</span></a></li><li><a href="/es/booking/"><b>Reservas</b><span>Citas y huecos libres</span></a></li><li><a href="/es/documents/" aria-current="page"><b>Documentos</b><span>Categorías y archivo desde el chat</span></a></li><li><a href="/es/time-tracking/"><b>Control horario</b><span>Fichajes y horas trabajadas</span></a></li>
+              <li><a href="/es/crm/"><b>CRM</b><span>Clientes, contactos y seguimientos</span></a></li><li><a href="/es/invoicing/"><b>Facturación</b><span>Borradores, cobros y PDF de factura</span></a></li><li><a href="/es/expenses/"><b>Gastos</b><span>Tickets, facturas y proveedores</span></a></li><li><a href="/es/quotes/"><b>Presupuestos</b><span>Presupuestos que el cliente puede aceptar</span></a></li><li><a href="/es/projects/"><b>Proyectos</b><span>Tareas, plazos y trabajo abierto</span></a></li><li><a href="/es/booking/"><b>Reservas</b><span>Calendarios, enlaces y citas</span></a></li><li><a href="/es/documents/" aria-current="page"><b>Documentos</b><span>Buscar y archivar desde el chat</span></a></li><li><a href="/es/time-tracking/"><b>Control horario</b><span>Fichajes y horas trabajadas</span></a></li>
             </ul>
           </li>
           <li><a href="/es/guide/">Guía</a></li>
@@ -193,15 +193,15 @@
           </div>
         </article>
         <article class="talk-card">
-          <p class="talk-kicker">Microempresa · seguro</p>
+          <p class="talk-kicker">Microempresa · buscar</p>
           <div class="chat">
-            <p class="msg you">Archiva este PDF del seguro en Seguros.</p>
-            <div class="msg bot">Si el archivo está adjunto en este chat, puedo archivarlo en Seguros.
-              <div class="reply-card"><strong>PDF del seguro</strong><ul><li><span>Nombre</span><span>PDF del seguro</span></li><li><span>Categoría</span><span>Seguros</span></li><li><span>Tipo</span><span>PDF</span></li></ul></div>
+            <p class="msg you">Busca el contrato Nórdico que archivé.</p>
+            <div class="msg bot">Puedo buscar en el archivo por nombre o categoría y abrir una coincidencia.
+              <div class="reply-card"><strong>Búsqueda de documentos</strong><ul><li><span>Nombre</span><span>Contrato Nórdico</span></li><li><span>Categoría</span><span>Contratos</span></li><li><span>Siguiente</span><span>Abrir la coincidencia</span></li></ul></div>
             </div>
           </div>
           <div class="prompt-chip">
-            <code id="talk-documents-6">Archiva este PDF del seguro en Seguros.</code>
+            <code id="talk-documents-6">Busca el contrato Nórdico que archivé.</code>
             <span class="copy">
               <button type="button" class="copy-button" command="--copy" commandfor="talk-documents-6" data-copied-label="Copiado" data-failed-label="Error al copiar">Copiar</button>
               <span class="tip" role="status"></span>
@@ -232,8 +232,8 @@
         <div>
           <p class="label">Tú tienes el control</p>
           <h2>Nada oficial sale sin tu visto bueno.</h2>
-          <p>Tu bot puede listar las categorías de documentos. Archivar funciona cuando tu chat puede pasar el archivo adjunto. No envía un archivo a un cliente y no puede buscar ni descargar un documento ya archivado. Abrir un documento archivado se hace en la web. El archivo se guarda en cuanto lo pides, así que revisa el nombre primero.</p>
-          <ul class="ticks"><li>Adjuntas el archivo en el chat antes de poder archivarlo</li><li>Puedes poner nombre y categoría al archivo</li><li>Buscar un documento archivado se hace en la web</li></ul>
+          <p>Tu bot puede listar categorías y buscar documentos archivados. Archivar funciona cuando tu chat puede pasar el archivo adjunto. No envía un archivo a un cliente. El archivo se guarda en cuanto lo pides, así que revisa el nombre primero.</p>
+          <ul class="ticks"><li>Adjuntas el archivo en el chat antes de poder archivarlo</li><li>Puedes poner nombre y categoría al archivo</li><li>Puedes pedir a tu bot que busque un documento archivado</li></ul>
         </div>
         <div class="guard">
           <span class="lock">Tú tienes el control</span>
