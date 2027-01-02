@@ -1,27 +1,27 @@
 # AgenticBotsHQ
 
-> AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
+> AgenticBotsHQ is invoicing, quotes, payments, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
 
 ## What it is
-AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
+AgenticBotsHQ is invoicing, quotes, payments, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
 
 This is invoicing, expenses and bookkeeping basics. It does not produce formal accounting reports.
 
 ## What your bot can do
 - Draft a sales invoice with VAT on each line, show the totals, edit the draft, and issue it only after the owner confirms. Example: "Bill Marta for 6 hours of design at €45 an hour, VAT 21%."
-- List invoices and open one to see whether it is paid, partly paid, or still open. Example: "Who hasn't paid me?"
+- List invoices, open one, return the invoice PDF, and record a full or partial payment after the owner confirms. Example: "Marta paid 200 of INV-0046."
 - Reopen a sent invoice back to draft when the owner asks and confirms, if the invoice can still be reopened.
-- Track a proposal as a deal, update the lines, mark it won or lost, and turn a won deal into a draft invoice. Example: "Mark the Acme redesign as won, then draft the invoice."
+- Create a quote with a preview, save the draft, return the quote PDF, and after the quote is approved send the client an acceptance link only after the owner confirms. Example: "Make a quote for Acme: homepage redesign, €1,800 plus VAT."
+- Edit deal lines and invoice lines, and turn an accepted quote or a won deal into a draft invoice.
 - Add and update clients, contacts, leads, suppliers, expenses, purchase invoices and purchase orders. Example: "Log a €38.60 train ticket" or "Add the Oak & Pine supplier bill."
-- Keep projects and tasks, list appointments, check free slots, book a visit, and approve or cancel after a yes.
-- File a PDF or photo the owner attached in chat, list document categories, and clock time in and out.
+- Keep projects and tasks, list booking calendars and booking links, check free slots, book a visit, and approve or cancel after a yes.
+- List document categories, find a filed document, file a PDF or photo the owner attached in chat, and clock time in and out.
+- Answer a monthly summary: issued sales, cash collected, unpaid invoices, quotes, supplier bills and expenses. Example: "How did I do this month?"
 
 ## Limits
-- Web app only: company legal and tax details, invoice numbering series, logo, PDF branding and IBAN, creating booking calendars, and subscription billing.
-- Formal quote PDFs live in the web app. The bot tracks proposals as opportunities and converts won ones to draft invoices.
-- The bot can see payment status. Recording a customer payment on a sales invoice is not a live bot command.
+- Done in the web app: company legal and tax details, invoice numbering series, logo, PDF branding and IBAN, creating booking calendars, and subscription billing.
 - No formal accounting reports, no VAT returns, and no country tax filing.
-- The bot confirms before issuing or sending an invoice, and before any irreversible action.
+- The bot confirms before issuing an invoice, sending a quote acceptance link, or any irreversible action.
 - Only use tools the live tool list returns. Never invent a command.
 
 ## Pricing

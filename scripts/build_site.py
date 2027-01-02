@@ -383,108 +383,7 @@ def replace_chrome(html: str, lang: str, slug: str = "", store: bool = False, ho
     return html
 
 
-HOME_CARD_FIXES = {
-    "en": [
-        (
-            "Draft, preview and issue. Record a payment, get the PDF, and see who still owes you.",
-            "Draft with VAT on each line, preview the totals, and issue only after you confirm. See who still owes you.",
-        ),
-        ("Marta paid 200 of INV-0046", "Who hasn't paid me?"),
-        (
-            "Draft a quote, send the client a link to accept it, and turn a yes into a draft invoice.",
-            "Track the proposal as a deal. When they say yes, turn it into a draft invoice. The formal quote PDF stays in the web app.",
-        ),
-        ("Make a €1,800 quote for Acme", "Mark the Acme redesign as won."),
-        (
-            "See the diary, share a booking link, find a free time, and book a visit.",
-            "See who is booked, find a free time, and book a visit on a calendar already set up.",
-        ),
-        (
-            "Find a filed document, list categories, and file a PDF when your chat can attach it.",
-            "List document categories, and file a PDF or photo when your chat can attach it.",
-        ),
-    ],
-    "es": [
-        (
-            "Borrador, vista previa y emisión. Registra un cobro, pide el PDF y mira quién te debe.",
-            "Borrador con IVA en cada línea, vista previa y emisión solo cuando confirmas. Mira quién te debe.",
-        ),
-        ("Marta ha pagado 200 de la INV-0046", "¿Quién no me ha pagado?"),
-        (
-            "Prepara un presupuesto, envía al cliente un enlace para aceptarlo y convierte un sí en borrador de factura.",
-            "Sigue la propuesta como un trabajo. Cuando digan que sí, pásalo a borrador de factura. El PDF formal se hace en la web.",
-        ),
-        ("Haz un presupuesto de 1.800 € para Acme", "Marca el rediseño de Acme como ganado."),
-        (
-            "Mira la agenda, comparte un enlace de reserva, encuentra un hueco y reserva una visita.",
-            "Mira quién viene, encuentra un hueco y reserva una visita en un calendario ya creado.",
-        ),
-        (
-            "Busca un documento archivado, consulta las categorías y archiva un PDF cuando tu chat pueda adjuntarlo.",
-            "Consulta las categorías y archiva un PDF o una foto cuando tu chat pueda adjuntarlo.",
-        ),
-    ],
-    "de": [
-        (
-            "Entwerfen, prüfen und ausstellen. Eine Zahlung erfassen, das PDF holen und sehen, wer noch schuldet.",
-            "Mit MwSt. auf jeder Zeile entwerfen, Summen prüfen und erst nach Ihrer Bestätigung ausstellen. Sehen, wer noch schuldet.",
-        ),
-        ("Marta hat 200 von INV-0046 bezahlt", "Wer hat noch nicht bezahlt?"),
-        (
-            "Ein Angebot entwerfen, dem Kunden einen Link zum Annehmen schicken und aus einem Ja einen Rechnungsentwurf machen.",
-            "Das Angebot als Auftrag führen. Nach einem Ja wird daraus ein Rechnungsentwurf. Das formelle Angebots-PDF bleibt in der Web-App.",
-        ),
-        ("Ein Angebot über 1.800 € für Acme machen", "Den Acme-Auftrag als gewonnen markieren."),
-        (
-            "Den Kalender sehen, einen Buchungslink teilen, eine freie Zeit finden und einen Besuch buchen.",
-            "Sehen, wer gebucht ist, eine freie Zeit finden und einen Besuch in einem bestehenden Kalender buchen.",
-        ),
-        (
-            "Ein abgelegtes Dokument finden, Kategorien auflisten und ein PDF ablegen, wenn Ihr Chat es anhängen kann.",
-            "Kategorien auflisten und ein PDF oder Foto ablegen, wenn Ihr Chat es anhängen kann.",
-        ),
-    ],
-    "fr": [
-        (
-            "Brouillon, aperçu et émission. Enregistrez un paiement, obtenez le PDF et voyez qui vous doit encore.",
-            "Brouillon avec la TVA sur chaque ligne, aperçu, et émission seulement après votre accord. Voyez qui vous doit encore.",
-        ),
-        ("Marta a payé 200 sur INV-0046", "Qui ne m’a pas payé ?"),
-        (
-            "Préparez un devis, envoyez au client un lien pour l’accepter et transformez un oui en brouillon de facture.",
-            "Suivez la proposition comme une affaire. Après un oui, passez-la en brouillon de facture. Le PDF formel reste dans l’appli web.",
-        ),
-        ("Faites un devis de 1 800 € pour Acme", "Marquez l’affaire Acme comme gagnée."),
-        (
-            "Consultez l’agenda, partagez un lien de réservation, trouvez un créneau et réservez une visite.",
-            "Voyez qui est prévu, trouvez un créneau et réservez une visite sur un agenda déjà créé.",
-        ),
-        (
-            "Retrouvez un document classé, listez les catégories et classez un PDF quand votre chat peut le joindre.",
-            "Listez les catégories et classez un PDF ou une photo quand votre chat peut le joindre.",
-        ),
-    ],
-    "it": [
-        (
-            "Bozza, anteprima ed emissione. Registra un pagamento, prendi il PDF e vedi chi ti deve ancora.",
-            "Bozza con IVA su ogni riga, anteprima ed emissione solo dopo la tua conferma. Vedi chi ti deve ancora.",
-        ),
-        ("Marta ha pagato 200 di INV-0046", "Chi non mi ha pagato?"),
-        (
-            "Prepara un preventivo, invia al cliente un link per accettarlo e trasforma un sì in bozza di fattura.",
-            "Segui la proposta come un lavoro. Dopo un sì, trasformala in bozza di fattura. Il PDF formale resta nell’app web.",
-        ),
-        ("Fai un preventivo da 1.800 € per Acme", "Segna il lavoro Acme come vinto."),
-        (
-            "Guarda l’agenda, condividi un link di prenotazione, trova un orario libero e prenota una visita.",
-            "Guarda chi è in agenda, trova un orario libero e prenota una visita su un calendario già creato.",
-        ),
-        (
-            "Trova un documento archiviato, elenca le categorie e archivia un PDF quando la chat può allegarlo.",
-            "Elenca le categorie e archivia un PDF o una foto quando la chat può allegarlo.",
-        ),
-    ],
-}
+HOME_CARD_FIXES = {lang: [] for lang in ("en", "es", "de", "fr", "it")}
 
 
 def patch_homepage_seo(html: str, lang: str) -> str:
@@ -603,11 +502,11 @@ def patch_store(path: Path) -> None:
         )
         html = html.replace(
             "<li>Ask your bot to add a client, draft an invoice, log an expense, or check unpaid invoices.</li>",
-            "<li>Answer a short interview in your own language. Your bot can add a first client or proposal, and say plainly when a step still needs the TalentoHQ web app.</li>",
+            "<li>Answer a short interview in your own language. Your bot can add a first client or quote, and say plainly when a step still needs the TalentoHQ web app.</li>",
         )
         html = html.replace(
-            "Your bot can read and fill in company details, add a first client or quote, and say plainly when a step still needs the TalentoHQ web app.",
             "Your bot can add a first client or proposal, and say plainly when a step still needs the TalentoHQ web app.",
+            "Your bot can add a first client or quote, and say plainly when a step still needs the TalentoHQ web app.",
         )
         html = html.replace(
             "A public Glama (or equivalent MCP directory) link will be added here when the listing is live. Until then, use the MCP endpoint and setup guide above.",
@@ -615,11 +514,11 @@ def patch_store(path: Path) -> None:
         )
         html = html.replace(
             "CRM, sales invoicing, payments, invoice PDFs, quotes, expenses and purchases, projects and tasks, booking calendars and appointments, documents, time tracking, and a monthly business summary. Creating a booking calendar, changing availability, the company street address, the logo, default VAT and modules still need the TalentoHQ web app. Receipts and documents need the chat to pass the attached file. The CLI cannot upload files. HR modules are switched off. Accounting reports are not included in v1. Supported currencies: EUR, USD, GBP.",
-            "Invoicing with VAT on each line, proposals tracked as deals, expenses and purchases, clients, projects, appointments, documents and time tracking. Company legal and tax details, numbering, logo, PDF branding, IBAN, creating a booking calendar, formal quote PDFs and billing stay in the web app. Documents need the chat to pass the attached file. The CLI cannot upload files. There are no formal accounting reports. Supported currencies: EUR, USD, GBP.",
+            "CRM, sales invoicing, payments, invoice PDFs, quotes with PDF and acceptance link, expenses and purchases, projects and tasks, booking calendars and appointments, documents, time tracking, and a monthly business summary. Company legal and tax details, numbering series, logo, PDF branding, IBAN, creating a booking calendar, and billing are done in the web app. Receipts and documents need the chat to pass the attached file. The CLI cannot upload files. There are no formal accounting reports. Supported currencies: EUR, USD, GBP.",
         )
         html = html.replace(
-            "Draft invoices and quotes show exact totals before saving. Issuing an invoice or emailing a quote acceptance link requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.",
             "Draft invoices show exact totals before saving. Issuing an invoice requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.",
+            "Draft invoices and quotes show exact totals before saving. Issuing an invoice or emailing a quote acceptance link requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.",
         )
         if UI["en"]["prompt_hint"] not in html:
             html = html.replace(
@@ -673,7 +572,7 @@ def write_sitemap() -> None:
     (PUBLIC / "sitemap.xml").write_text(xml, encoding="utf-8")
 
 
-ANSWER_FIRST = """AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ."""
+ANSWER_FIRST = """AgenticBotsHQ is invoicing, quotes, payments, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ."""
 
 
 def write_llms() -> None:
@@ -694,19 +593,19 @@ This is invoicing, expenses and bookkeeping basics. It does not produce formal a
 
 ## What your bot can do
 - Draft a sales invoice with VAT on each line, show the totals, edit the draft, and issue it only after the owner confirms. Example: "Bill Marta for 6 hours of design at €45 an hour, VAT 21%."
-- List invoices and open one to see whether it is paid, partly paid, or still open. Example: "Who hasn't paid me?"
+- List invoices, open one, return the invoice PDF, and record a full or partial payment after the owner confirms. Example: "Marta paid 200 of INV-0046."
 - Reopen a sent invoice back to draft when the owner asks and confirms, if the invoice can still be reopened.
-- Track a proposal as a deal, update the lines, mark it won or lost, and turn a won deal into a draft invoice. Example: "Mark the Acme redesign as won, then draft the invoice."
+- Create a quote with a preview, save the draft, return the quote PDF, and after the quote is approved send the client an acceptance link only after the owner confirms. Example: "Make a quote for Acme: homepage redesign, €1,800 plus VAT."
+- Edit deal lines and invoice lines, and turn an accepted quote or a won deal into a draft invoice.
 - Add and update clients, contacts, leads, suppliers, expenses, purchase invoices and purchase orders. Example: "Log a €38.60 train ticket" or "Add the Oak & Pine supplier bill."
-- Keep projects and tasks, list appointments, check free slots, book a visit, and approve or cancel after a yes.
-- File a PDF or photo the owner attached in chat, list document categories, and clock time in and out.
+- Keep projects and tasks, list booking calendars and booking links, check free slots, book a visit, and approve or cancel after a yes.
+- List document categories, find a filed document, file a PDF or photo the owner attached in chat, and clock time in and out.
+- Answer a monthly summary: issued sales, cash collected, unpaid invoices, quotes, supplier bills and expenses. Example: "How did I do this month?"
 
 ## Limits
-- Web app only: company legal and tax details, invoice numbering series, logo, PDF branding and IBAN, creating booking calendars, and subscription billing.
-- Formal quote PDFs live in the web app. The bot tracks proposals as opportunities and converts won ones to draft invoices.
-- The bot can see payment status. Recording a customer payment on a sales invoice is not a live bot command.
+- Done in the web app: company legal and tax details, invoice numbering series, logo, PDF branding and IBAN, creating booking calendars, and subscription billing.
 - No formal accounting reports, no VAT returns, and no country tax filing.
-- The bot confirms before issuing or sending an invoice, and before any irreversible action.
+- The bot confirms before issuing an invoice, sending a quote acceptance link, or any irreversible action.
 - Only use tools the live tool list returns. Never invent a command.
 
 ## Pricing
@@ -798,36 +697,45 @@ Say "invoicing, expenses and bookkeeping basics". There are no formal accounting
 What the bot can do:
 - Create a draft sales invoice with VAT on each line (`tax_percentage`, for example 21, 10 or 4).
 - Show the previewed totals. Do not recompute them.
-- Edit a draft invoice.
+- Edit a draft invoice, including its lines.
 - Issue a draft invoice only after the owner confirms.
 - List invoices and get one invoice, including payment status, taxes and totals.
+- Return the invoice PDF.
+- Record a full or partial payment on an issued invoice after a preview and the owner's confirmation.
 - Reopen a sent invoice to draft after confirmation, when that invoice can still be reopened.
 - Prepare a rectification draft when the owner asks to correct an issued invoice.
 
 Example requests:
 - "Bill Marta for 6 hours of design at €45 an hour, with 21% VAT."
+- "Marta paid 200 of INV-0046."
+- "Send me the PDF of INV-0046."
 - "Who hasn't paid me?"
 - "Issue the Marta draft. I checked the totals."
 
 Limits:
 - Confirm before issuing or sending.
-- Company legal and tax details, numbering series, logo, PDF branding and IBAN stay in the web app.
-- Recording a customer payment on a sales invoice is not a live bot command. The bot can report payment status.
+- Company legal and tax details, numbering series, logo, PDF branding and IBAN are set in the web app.
 - No VAT returns and no country tax filing.
 
 ## Quotes and proposals
 What the bot can do:
-- Create and update a sales opportunity for a proposal, with VAT on the lines.
-- List opportunities, move stage, mark won or lost, and reopen a closed one after a note.
-- Convert a won opportunity into a draft invoice after a preview.
+- Create a quote with a preview and save it as a draft.
+- Edit a draft quote, including its lines.
+- Return the quote PDF.
+- After the quote is approved, send the client an acceptance link only after the owner confirms.
+- Record the client's accept or decline.
+- Turn an accepted quote into a draft invoice after a preview.
+- Also track a deal, edit deal lines, mark it won or lost, and turn a won deal into a draft invoice.
 
 Example requests:
-- "Track a proposal for Acme: homepage redesign, €1,800 plus VAT."
-- "Mark the Acme redesign as won and draft the invoice."
+- "Make a quote for Acme: homepage redesign, €1,800 plus VAT."
+- "Send Acme the quote so they can accept it."
+- "Acme accepted. Draft the invoice."
 
 Limits:
-- Formal quote PDFs live in the web app.
-- The bot does not email a quote acceptance link.
+- Preview the quote before saving.
+- Send the acceptance link only after the owner's explicit yes.
+- Issuing the resulting invoice still waits for the owner.
 
 ## Expenses, suppliers and purchases
 What the bot can do:
@@ -879,30 +787,39 @@ Example requests:
 
 ## Booking calendars and appointments
 What the bot can do:
-- List appointments, open one appointment, show free slots on a named calendar, book an appointment, and approve, decline, cancel or delete after a preview.
+- List booking calendars and the public booking link, list appointments, open one appointment, show free slots, book an appointment, and approve, decline, cancel or delete after a preview.
 
 Example requests:
 - "Who am I seeing today?"
+- "Give me the booking link for 30-minute intro calls."
 - "Is Friday afternoon free on the intro-call calendar?"
 - "Book a site visit with García on Thursday at 9."
 
 Limits:
-- Creating booking calendars and changing availability stay in the web app.
+- Creating booking calendars and changing availability are done in the web app.
 - A new booking saves as confirmed. Check guest, date and time first.
 - Approving, declining or cancelling waits for the owner's yes.
 
 ## Documents
 What the bot can do:
 - List document categories.
+- Find a filed document and open or download it.
 - File a PDF or image the owner attached in the chat.
 
 Example requests:
 - "What document categories do I have?"
+- "Find the Nórdico contract I filed."
 - "File this PDF under Contracts."
 
 Limits:
 - Filing works only when the chat can pass the attached file. The CLI cannot upload a local file.
-- Finding or downloading a filed document is not a live bot command.
+
+## Monthly summary
+What the bot can do:
+- Summarise the month: issued sales, cash collected, unpaid and overdue invoices, quotes, supplier bills and expenses.
+
+Example requests:
+- "How did I do this month?"
 
 ## Catalogue
 What the bot can do:

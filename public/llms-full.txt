@@ -1,6 +1,6 @@
 # AgenticBotsHQ full capability reference
 
-> AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
+> AgenticBotsHQ is invoicing, quotes, payments, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
 
 This file is for bots and agents. Speak to the owner in their language. Use only tools the live tool list returns.
 
@@ -19,36 +19,45 @@ Say "invoicing, expenses and bookkeeping basics". There are no formal accounting
 What the bot can do:
 - Create a draft sales invoice with VAT on each line (`tax_percentage`, for example 21, 10 or 4).
 - Show the previewed totals. Do not recompute them.
-- Edit a draft invoice.
+- Edit a draft invoice, including its lines.
 - Issue a draft invoice only after the owner confirms.
 - List invoices and get one invoice, including payment status, taxes and totals.
+- Return the invoice PDF.
+- Record a full or partial payment on an issued invoice after a preview and the owner's confirmation.
 - Reopen a sent invoice to draft after confirmation, when that invoice can still be reopened.
 - Prepare a rectification draft when the owner asks to correct an issued invoice.
 
 Example requests:
 - "Bill Marta for 6 hours of design at €45 an hour, with 21% VAT."
+- "Marta paid 200 of INV-0046."
+- "Send me the PDF of INV-0046."
 - "Who hasn't paid me?"
 - "Issue the Marta draft. I checked the totals."
 
 Limits:
 - Confirm before issuing or sending.
-- Company legal and tax details, numbering series, logo, PDF branding and IBAN stay in the web app.
-- Recording a customer payment on a sales invoice is not a live bot command. The bot can report payment status.
+- Company legal and tax details, numbering series, logo, PDF branding and IBAN are set in the web app.
 - No VAT returns and no country tax filing.
 
 ## Quotes and proposals
 What the bot can do:
-- Create and update a sales opportunity for a proposal, with VAT on the lines.
-- List opportunities, move stage, mark won or lost, and reopen a closed one after a note.
-- Convert a won opportunity into a draft invoice after a preview.
+- Create a quote with a preview and save it as a draft.
+- Edit a draft quote, including its lines.
+- Return the quote PDF.
+- After the quote is approved, send the client an acceptance link only after the owner confirms.
+- Record the client's accept or decline.
+- Turn an accepted quote into a draft invoice after a preview.
+- Also track a deal, edit deal lines, mark it won or lost, and turn a won deal into a draft invoice.
 
 Example requests:
-- "Track a proposal for Acme: homepage redesign, €1,800 plus VAT."
-- "Mark the Acme redesign as won and draft the invoice."
+- "Make a quote for Acme: homepage redesign, €1,800 plus VAT."
+- "Send Acme the quote so they can accept it."
+- "Acme accepted. Draft the invoice."
 
 Limits:
-- Formal quote PDFs live in the web app.
-- The bot does not email a quote acceptance link.
+- Preview the quote before saving.
+- Send the acceptance link only after the owner's explicit yes.
+- Issuing the resulting invoice still waits for the owner.
 
 ## Expenses, suppliers and purchases
 What the bot can do:
@@ -100,30 +109,39 @@ Example requests:
 
 ## Booking calendars and appointments
 What the bot can do:
-- List appointments, open one appointment, show free slots on a named calendar, book an appointment, and approve, decline, cancel or delete after a preview.
+- List booking calendars and the public booking link, list appointments, open one appointment, show free slots, book an appointment, and approve, decline, cancel or delete after a preview.
 
 Example requests:
 - "Who am I seeing today?"
+- "Give me the booking link for 30-minute intro calls."
 - "Is Friday afternoon free on the intro-call calendar?"
 - "Book a site visit with García on Thursday at 9."
 
 Limits:
-- Creating booking calendars and changing availability stay in the web app.
+- Creating booking calendars and changing availability are done in the web app.
 - A new booking saves as confirmed. Check guest, date and time first.
 - Approving, declining or cancelling waits for the owner's yes.
 
 ## Documents
 What the bot can do:
 - List document categories.
+- Find a filed document and open or download it.
 - File a PDF or image the owner attached in the chat.
 
 Example requests:
 - "What document categories do I have?"
+- "Find the Nórdico contract I filed."
 - "File this PDF under Contracts."
 
 Limits:
 - Filing works only when the chat can pass the attached file. The CLI cannot upload a local file.
-- Finding or downloading a filed document is not a live bot command.
+
+## Monthly summary
+What the bot can do:
+- Summarise the month: issued sales, cash collected, unpaid and overdue invoices, quotes, supplier bills and expenses.
+
+Example requests:
+- "How did I do this month?"
 
 ## Catalogue
 What the bot can do:
