@@ -1520,6 +1520,17 @@ a.feat:hover h3 { color: var(--brand-2); }
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.1rem;
+}
+.glama-link {
+  color: var(--muted, #6b6578);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
 .powered b { color: var(--ink); }
 
 /* Inner pages */

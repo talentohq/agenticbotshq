@@ -60,6 +60,7 @@ UI = {
         "home_label": "Home",
         "modules_label": "Modules",
         "pricing_note": "14-day free trial, no credit card. Then €10/month or €100/year. Tools only — bring your own bot.",
+        "glama": "Listed on Glama",
     },
     "es": {
         "skip": "Saltar al contenido",
@@ -99,6 +100,7 @@ UI = {
         "home_label": "Inicio",
         "modules_label": "Módulos",
         "pricing_note": "14 días de prueba, sin tarjeta. Después 10 €/mes o 100 €/año. Solo herramientas: tú traes tu bot.",
+        "glama": "En Glama",
     },
     "de": {
         "skip": "Zum Inhalt springen",
@@ -138,6 +140,7 @@ UI = {
         "home_label": "Start",
         "modules_label": "Module",
         "pricing_note": "14 Tage kostenlos, ohne Kreditkarte. Danach 10 €/Monat oder 100 €/Jahr. Nur Werkzeuge — Sie bringen Ihren Bot mit.",
+        "glama": "Auf Glama gelistet",
     },
     "fr": {
         "skip": "Aller au contenu",
@@ -177,6 +180,7 @@ UI = {
         "home_label": "Accueil",
         "modules_label": "Modules",
         "pricing_note": "Essai de 14 jours, sans carte. Puis 10 €/mois ou 100 €/an. Uniquement les outils — vous apportez votre bot.",
+        "glama": "Référencé sur Glama",
     },
     "it": {
         "skip": "Vai al contenuto",
@@ -216,58 +220,59 @@ UI = {
         "home_label": "Home",
         "modules_label": "Moduli",
         "pricing_note": "14 giorni di prova, senza carta. Poi 10 €/mese o 100 €/anno. Solo strumenti: il bot lo porti tu.",
+        "glama": "Presente su Glama",
     },
 }
 
 MODULE_NAV = {
     "en": {
         "crm": ("CRM", "Clients, contacts and follow-ups"),
-        "invoicing": ("Invoicing", "Drafts, payments and invoice PDFs"),
+        "invoicing": ("Invoicing", "Drafts, VAT lines and who still owes you"),
         "expenses": ("Expenses", "Receipts, bills and suppliers"),
-        "quotes": ("Quotes", "Quotes the client can accept"),
+        "quotes": ("Quotes", "Proposals tracked until a yes becomes a draft invoice"),
         "projects": ("Projects", "Tasks, deadlines and open work"),
-        "booking": ("Booking", "Calendars, links and appointments"),
-        "documents": ("Documents", "Find and file documents from chat"),
+        "booking": ("Booking", "Appointments and free times"),
+        "documents": ("Documents", "File a PDF or photo from chat"),
         "time-tracking": ("Time tracking", "Clock-ins and worked hours"),
     },
     "es": {
         "crm": ("CRM", "Clientes, contactos y seguimientos"),
-        "invoicing": ("Facturación", "Borradores, cobros y PDF de factura"),
+        "invoicing": ("Facturación", "Borradores, IVA en cada línea y quién te debe"),
         "expenses": ("Gastos", "Tickets, facturas y proveedores"),
-        "quotes": ("Presupuestos", "Presupuestos que el cliente puede aceptar"),
+        "quotes": ("Presupuestos", "Propuestas seguidas hasta que un sí pasa a factura"),
         "projects": ("Proyectos", "Tareas, plazos y trabajo abierto"),
-        "booking": ("Reservas", "Calendarios, enlaces y citas"),
-        "documents": ("Documentos", "Buscar y archivar desde el chat"),
+        "booking": ("Reservas", "Citas y huecos libres"),
+        "documents": ("Documentos", "Archivar un PDF o una foto desde el chat"),
         "time-tracking": ("Control horario", "Fichajes y horas trabajadas"),
     },
     "de": {
         "crm": ("CRM", "Kunden, Kontakte und Nachfassen"),
-        "invoicing": ("Rechnungen", "Entwürfe, Zahlungen und Rechnungs-PDFs"),
+        "invoicing": ("Rechnungen", "Entwürfe, MwSt.-Zeilen und offene Beträge"),
         "expenses": ("Ausgaben", "Belege, Rechnungen und Lieferanten"),
-        "quotes": ("Angebote", "Angebote, die der Kunde annehmen kann"),
+        "quotes": ("Angebote", "Angebote führen, bis ein Ja zum Entwurf wird"),
         "projects": ("Projekte", "Aufgaben, Fristen und offene Arbeit"),
-        "booking": ("Buchungen", "Kalender, Links und Termine"),
-        "documents": ("Dokumente", "Finden und ablegen aus dem Chat"),
+        "booking": ("Buchungen", "Termine und freie Zeiten"),
+        "documents": ("Dokumente", "Ein PDF oder Foto aus dem Chat ablegen"),
         "time-tracking": ("Zeiterfassung", "Einstempeln und Arbeitsstunden"),
     },
     "fr": {
         "crm": ("CRM", "Clients, contacts et relances"),
-        "invoicing": ("Facturation", "Brouillons, paiements et PDF de facture"),
+        "invoicing": ("Facturation", "Brouillons, TVA par ligne et impayés"),
         "expenses": ("Dépenses", "Justificatifs, factures et fournisseurs"),
-        "quotes": ("Devis", "Devis que le client peut accepter"),
+        "quotes": ("Devis", "Propositions suivies jusqu’au brouillon de facture"),
         "projects": ("Projets", "Tâches, échéances et travail ouvert"),
-        "booking": ("Réservations", "Agendas, liens et rendez-vous"),
-        "documents": ("Documents", "Retrouver et classer depuis le chat"),
+        "booking": ("Réservations", "Rendez-vous et créneaux libres"),
+        "documents": ("Documents", "Classer un PDF ou une photo depuis le chat"),
         "time-tracking": ("Suivi du temps", "Pointages et heures travaillées"),
     },
     "it": {
         "crm": ("CRM", "Clienti, contatti e follow-up"),
-        "invoicing": ("Fatturazione", "Bozze, pagamenti e PDF di fattura"),
+        "invoicing": ("Fatturazione", "Bozze, IVA su ogni riga e chi ti deve"),
         "expenses": ("Spese", "Ricevute, fatture e fornitori"),
-        "quotes": ("Preventivi", "Preventivi che il cliente può accettare"),
+        "quotes": ("Preventivi", "Proposte seguite fino alla bozza di fattura"),
         "projects": ("Progetti", "Attività, scadenze e lavoro aperto"),
-        "booking": ("Prenotazioni", "Calendari, link e appuntamenti"),
-        "documents": ("Documenti", "Trovare e archiviare dalla chat"),
+        "booking": ("Prenotazioni", "Appuntamenti e orari liberi"),
+        "documents": ("Documenti", "Archiviare un PDF o una foto dalla chat"),
         "time-tracking": ("Registrazione ore", "Timbrature e ore lavorate"),
     },
 }
@@ -322,7 +327,7 @@ def hreflang_tags(slug, store=False):
     return "\n".join(lines)
 
 
-def head(lang, slug, title, description, store=False):
+def head(lang, slug, title, description, store=False, json_ld=""):
     canonical = ORIGIN + page_url("en" if store else lang, slug if not store else slug)
     if store:
         canonical = ORIGIN + page_url("en", slug)
@@ -358,6 +363,7 @@ def head(lang, slug, title, description, store=False):
 <meta name="twitter:image" content="{ORIGIN}/assets/og-card.png">
 <link rel="stylesheet" href="/assets/styles.css">
 <script src="/assets/app.js" defer></script>
+{json_ld}
 </head>"""
 
 
@@ -445,6 +451,7 @@ def footer(lang, slug="", store=False):
             <li><a href="/setup/">{ui["setup"]}</a></li>
             <li><a href="/setup.md">/setup.md</a></li>
             <li><a href="/llms.txt">/llms.txt</a></li>
+            <li><a href="/llms-full.txt">/llms-full.txt</a></li>
           </ul>
         </nav>
         <nav class="footer-col" aria-label="{ui["footer_trust"]}">
@@ -462,7 +469,10 @@ def footer(lang, slug="", store=False):
       <ul class="footer-langs" aria-label="{ui["langs"]}">
             {langs}
           </ul>
-      <span class="powered">Powered by <b>TalentoHQ</b></span>
+      <span class="footer-meta">
+        <a class="glama-link" href="https://glama.ai/mcp/connectors/com.agenticbotshq/mcp">{ui["glama"]}</a>
+        <span class="powered">Powered by <b>TalentoHQ</b></span>
+      </span>
     </div>
   </div>
 </footer>"""

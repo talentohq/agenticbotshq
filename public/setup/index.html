@@ -42,7 +42,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <ul id="modules-menu" class="nav-drop-panel">
-              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Drafts, payments and invoice PDFs</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Quotes the client can accept</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Calendars, links and appointments</span></a></li><li><a href="/documents/"><b>Documents</b><span>Find and file documents from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
+              <li><a href="/crm/"><b>CRM</b><span>Clients, contacts and follow-ups</span></a></li><li><a href="/invoicing/"><b>Invoicing</b><span>Drafts, VAT lines and who still owes you</span></a></li><li><a href="/expenses/"><b>Expenses</b><span>Receipts, bills and suppliers</span></a></li><li><a href="/quotes/"><b>Quotes</b><span>Proposals tracked until a yes becomes a draft invoice</span></a></li><li><a href="/projects/"><b>Projects</b><span>Tasks, deadlines and open work</span></a></li><li><a href="/booking/"><b>Booking</b><span>Appointments and free times</span></a></li><li><a href="/documents/"><b>Documents</b><span>File a PDF or photo from chat</span></a></li><li><a href="/time-tracking/"><b>Time tracking</b><span>Clock-ins and worked hours</span></a></li>
             </ul>
           </li>
           <li><a href="/guide/">Guide</a></li>
@@ -100,7 +100,7 @@
         <li>Paste the prompt into Grok Bot, Codex, Claude Code, or your MCP assistant.</li>
         <li>If you need an account, the signup form goes in this order: enter your email and continue; enter your business name and a password of at least 9 characters; click Start free trial; then enter the 6-digit code from your email. The trial lasts 14 days and does not need a credit card.</li>
         <li>Approve access when your bot asks.</li>
-        <li>Answer a short interview in your own language. Your bot can read and fill in company details, add a first client or quote, and say plainly when a step still needs the TalentoHQ web app.</li>
+        <li>Answer a short interview in your own language. Your bot can add a first client or proposal, and say plainly when a step still needs the TalentoHQ web app.</li>
       </ol>
       <p>Direct signup: <a href="https://talentohq.com/signup-redirect?locale=en&amp;bundle=agentic-bots">talentohq.com/signup-redirect?locale=en&amp;bundle=agentic-bots</a>. Spanish, German, French and Italian use <code>locale=es</code>, <code>de</code>, <code>fr</code> and <code>it</code>.</p>
 
@@ -126,10 +126,10 @@
       </ul>
 
       <h2>What your bot can run</h2>
-      <p>CRM, sales invoicing, payments, invoice PDFs, quotes, expenses and purchases, projects and tasks, booking calendars and appointments, documents, time tracking, and a monthly business summary. Creating a booking calendar, changing availability, the company street address, the logo, default VAT and modules still need the TalentoHQ web app. Receipts and documents need the chat to pass the attached file. The CLI cannot upload files. HR modules are switched off. Accounting reports are not included in v1. Supported currencies: EUR, USD, GBP.</p>
+      <p>Invoicing with VAT on each line, proposals tracked as deals, expenses and purchases, clients, projects, appointments, documents and time tracking. Company legal and tax details, numbering, logo, PDF branding, IBAN, creating a booking calendar, formal quote PDFs and billing stay in the web app. Documents need the chat to pass the attached file. The CLI cannot upload files. There are no formal accounting reports. Supported currencies: EUR, USD, GBP.</p>
 
       <h2>You stay in control</h2>
-      <p>Draft invoices and quotes show exact totals before saving. Issuing an invoice or emailing a quote acceptance link requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.</p>
+      <p>Draft invoices show exact totals before saving. Issuing an invoice requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.</p>
 
       <h2>Integrations and directory</h2>
       <p>AgenticBotsHQ is built for plugin stores and MCP registries. Listing assets:</p>
@@ -141,7 +141,7 @@
       </ul>
       <div class="directory-slot">
         <strong>Directory listing</strong>
-        <p>A public Glama (or equivalent MCP directory) link will be added here when the listing is live. Until then, use the MCP endpoint and setup guide above.</p>
+        <p>See the <a href="https://glama.ai/mcp/connectors/com.agenticbotshq/mcp">AgenticBotsHQ listing on Glama</a>.</p>
       </div>
 
       <div class="page-cta">
@@ -180,6 +180,7 @@
             <li><a href="/setup/">Setup</a></li>
             <li><a href="/setup.md">/setup.md</a></li>
             <li><a href="/llms.txt">/llms.txt</a></li>
+            <li><a href="/llms-full.txt">/llms-full.txt</a></li>
           </ul>
         </nav>
         <nav class="footer-col" aria-label="Trust">
@@ -201,7 +202,10 @@
             <li><a href="/fr/" hreflang="fr">FR</a></li>
             <li><a href="/it/" hreflang="it">IT</a></li>
           </ul>
-      <span class="powered">Powered by <b>TalentoHQ</b></span>
+      <span class="footer-meta">
+        <a class="glama-link" href="https://glama.ai/mcp/connectors/com.agenticbotshq/mcp">Listed on Glama</a>
+        <span class="powered">Powered by <b>TalentoHQ</b></span>
+      </span>
     </div>
   </div>
 </footer>

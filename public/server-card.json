@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.agenticbotshq/mcp",
+  "version": "1.2.6",
+  "title": "AgenticBotsHQ",
+  "description": "Invoicing for European freelancers and micro businesses: invoices with VAT, expenses, and quotes",
+  "websiteUrl": "https://agenticbotshq.com/",
+  "repository": {
+    "url": "https://github.com/talentohq/agenticbotshq-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.talentohq.com/mcp"
+    }
+  ],
+  "_meta": {
+    "com.pulsemcp/remotes": [
+      {
+        "url": "https://mcp.talentohq.com/mcp",
+        "authentication": "oauth",
+        "cost": "free_trial"
+      }
+    ]
+  }
+}

@@ -1,20 +1,55 @@
 # AgenticBotsHQ
 
-> CRM, invoicing, expenses, quotes, projects, booking calendars, documents, and time tracking — managed by your own AI bot in any language. Powered by TalentoHQ.
+> AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
+
+## What it is
+AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
+
+This is invoicing, expenses and bookkeeping basics. It does not produce formal accounting reports.
+
+## What your bot can do
+- Draft a sales invoice with VAT on each line, show the totals, edit the draft, and issue it only after the owner confirms. Example: "Bill Marta for 6 hours of design at €45 an hour, VAT 21%."
+- List invoices and open one to see whether it is paid, partly paid, or still open. Example: "Who hasn't paid me?"
+- Reopen a sent invoice back to draft when the owner asks and confirms, if the invoice can still be reopened.
+- Track a proposal as a deal, update the lines, mark it won or lost, and turn a won deal into a draft invoice. Example: "Mark the Acme redesign as won, then draft the invoice."
+- Add and update clients, contacts, leads, suppliers, expenses, purchase invoices and purchase orders. Example: "Log a €38.60 train ticket" or "Add the Oak & Pine supplier bill."
+- Keep projects and tasks, list appointments, check free slots, book a visit, and approve or cancel after a yes.
+- File a PDF or photo the owner attached in chat, list document categories, and clock time in and out.
+
+## Limits
+- Web app only: company legal and tax details, invoice numbering series, logo, PDF branding and IBAN, creating booking calendars, and subscription billing.
+- Formal quote PDFs live in the web app. The bot tracks proposals as opportunities and converts won ones to draft invoices.
+- The bot can see payment status. Recording a customer payment on a sales invoice is not a live bot command.
+- No formal accounting reports, no VAT returns, and no country tax filing.
+- The bot confirms before issuing or sending an invoice, and before any irreversible action.
+- Only use tools the live tool list returns. Never invent a command.
+
+## Pricing
+€10/month or €100/year flat. 14-day free trial, no card. Zero AI charges. Bring your own bot.
+
+## Signup
+https://talentohq.com/signup-redirect?locale=<lang>&bundle=agentic-bots
+Use locale en, es, de, fr or it.
+
+## Connection
+- MCP: https://mcp.talentohq.com/mcp with OAuth.
+- CLI: `talento`.
+- Fuller capability reference: https://agenticbotshq.com/llms-full.txt
+- Setup steps: https://agenticbotshq.com/setup.md
 
 ## Product Summary
-- **Target audience:** Sole traders, freelancers, and micro businesses (<10 people) worldwide who already use an AI bot.
+- **Target audience:** Freelancers and micro businesses (under 10 people), with a special focus on Europe, usable worldwide.
 - **Offer:** 14-day free trial (no credit card), then €10/month or €100/year flat.
-- **Model:** Tools only — bring your own AI bot. €0 AI credits, €0 usage charges, no built-in assistant.
+- **Model:** Tools only. Bring your own AI bot. Zero AI charges, no built-in assistant.
 - **Supported currencies:** EUR, USD, GBP.
-- **Languages:** Site pages ship in EN, ES, DE, FR, and IT; users can talk to their bot in any language worldwide.
-- **v1 scope:** CRM, sales invoicing (draft, issue, payments, PDF links, unpaid lookups), quotes, expenses and purchases, projects and tasks, booking calendars and appointments, documents, time tracking, company settings and a monthly business summary. HR modules are switched off; accounting reports are not in v1.
-- **Safety:** Draft invoices and quotes preview exact totals before saving. Issuing an invoice or emailing a quote acceptance link requires explicit owner confirmation. Many CRM, project, task and expense records save as soon as the owner asks. Creating booking calendars, the company street address, logo, default VAT and modules stay in the TalentoHQ web app.
-- **Onboarding:** Bot-first. Create the account (email, then business name and password of at least 9 characters, then Start free trial, then the 6-digit code), connect, interview the owner in their language, and do the work with verified tools. Say plainly when something still needs the TalentoHQ web app.
+- **Languages:** Site pages ship in EN, ES, DE, FR, and IT. Users can talk to their bot in any language.
+- **Safety:** Draft invoices show exact totals before saving. Issuing an invoice requires the owner's explicit confirmation.
+- **Onboarding:** Bot-first. Create the account (email, then business name and password of at least 9 characters, then Start free trial, then the 6-digit code), connect, interview the owner in their language, and do the work with verified tools.
 - **Attribution:** Powered by TalentoHQ.
 
 ## Automated Setup for Bots
-- [Bot Setup Guide (/setup.md)](https://agenticbotshq.com/setup.md): Canonical English instructions for bot-first onboarding: signup in order (email, business name and password, Start free trial, 6-digit code), MCP or CLI connection, tool discovery, guided interview, company settings, catalogue, quotes, invoices, payments, PDFs, expenses, appointments, documents, time tracking and a monthly summary, plus a web-app checklist for the street address, logo, default VAT, modules, booking calendar setup, file limits, and subscription billing.
+- [Bot Setup Guide (/setup.md)](https://agenticbotshq.com/setup.md): Canonical English instructions for bot-first onboarding.
+- [Full capability reference (/llms-full.txt)](https://agenticbotshq.com/llms-full.txt): Per-module actions, example requests, and limits.
 - [Human setup guide (/setup)](https://agenticbotshq.com/setup/): Setup companion for people.
 
 ## Beginner's Guide
@@ -87,6 +122,9 @@
 - [Support](https://agenticbotshq.com/support/)
 - [Security](https://agenticbotshq.com/security/)
 - [MCP discovery](https://agenticbotshq.com/.well-known/mcp/server.json)
+- [AI catalog](https://agenticbotshq.com/.well-known/ai-catalog.json)
+- [Server card](https://agenticbotshq.com/server-card.json)
+- [Glama listing](https://glama.ai/mcp/connectors/com.agenticbotshq/mcp)
 - Square logo SVG: https://agenticbotshq.com/assets/logos/brand.svg
 - Square logo PNG 512×512: https://agenticbotshq.com/assets/logos/brand-512.png
 - Store icon SVG 512×512: https://agenticbotshq.com/assets/icon.svg

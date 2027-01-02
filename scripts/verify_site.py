@@ -2,6 +2,7 @@
 """Check internal links, assets, hreflang, and language-switcher URLs."""
 from __future__ import annotations
 
+import json
 import re
 import sys
 from html.parser import HTMLParser
@@ -119,6 +120,40 @@ def main() -> int:
             target = local_path(parser.canonical, page)
             if target is None or not target.exists():
                 errors.append(f"{rel}: canonical missing {parser.canonical}")
+        html = page.read_text(encoding="utf-8")
+        blocks = re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>',
+            html,
+            flags=re.S,
+        )
+        marketing = (
+            page.name == "index.html"
+            and "privacy" not in str(rel)
+            and "terms" not in str(rel)
+            and "support" not in str(rel)
+            and "security" not in str(rel)
+            and "setup" not in str(rel)
+        )
+        if marketing:
+            if not blocks:
+                errors.append(f"{rel}: missing JSON-LD")
+            for block in blocks:
+                try:
+                    data = json.loads(block)
+                except json.JSONDecodeError as exc:
+                    errors.append(f"{rel}: JSON-LD parse error {exc}")
+                    continue
+                graph = data.get("@graph", [data])
+                types = {item.get("@type") for item in graph}
+                if "SoftwareApplication" not in types or "FAQPage" not in types:
+                    errors.append(f"{rel}: JSON-LD missing SoftwareApplication or FAQPage")
+                faq = next((item for item in graph if item.get("@type") == "FAQPage"), None)
+                if faq:
+                    for entity in faq.get("mainEntity", []):
+                        question = entity.get("name", "")
+                        answer = entity.get("acceptedAnswer", {}).get("text", "")
+                        if question not in html or answer not in html:
+                            errors.append(f"{rel}: FAQ schema text missing from page: {question}")
 
     # required new files
     required = []
@@ -128,6 +163,9 @@ def main() -> int:
     for path in required:
         if not path.exists():
             errors.append(f"missing required page {path.relative_to(ROOT)}")
+    for name in ("llms.txt", "llms-full.txt", "setup.md", "robots.txt", "sitemap.xml"):
+        if not (ROOT / name).is_file():
+            errors.append(f"missing required file {name}")
 
     if errors:
         print("\n".join(errors))

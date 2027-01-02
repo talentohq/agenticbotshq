@@ -1,0 +1,137 @@
+# AgenticBotsHQ full capability reference
+
+> AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ.
+
+This file is for bots and agents. Speak to the owner in their language. Use only tools the live tool list returns.
+
+Pricing: €10/month or €100/year flat. 14-day free trial, no card. Zero AI charges. Bring your own bot.
+Signup: https://talentohq.com/signup-redirect?locale=<lang>&bundle=agentic-bots
+MCP: https://mcp.talentohq.com/mcp (OAuth). CLI: talento.
+Setup: https://agenticbotshq.com/setup.md
+Discovery: https://agenticbotshq.com/.well-known/mcp/server.json
+AI catalog: https://agenticbotshq.com/.well-known/ai-catalog.json
+Server card: https://agenticbotshq.com/server-card.json
+Glama: https://glama.ai/mcp/connectors/com.agenticbotshq/mcp
+
+Say "invoicing, expenses and bookkeeping basics". There are no formal accounting reports.
+
+## Invoicing
+What the bot can do:
+- Create a draft sales invoice with VAT on each line (`tax_percentage`, for example 21, 10 or 4).
+- Show the previewed totals. Do not recompute them.
+- Edit a draft invoice.
+- Issue a draft invoice only after the owner confirms.
+- List invoices and get one invoice, including payment status, taxes and totals.
+- Reopen a sent invoice to draft after confirmation, when that invoice can still be reopened.
+- Prepare a rectification draft when the owner asks to correct an issued invoice.
+
+Example requests:
+- "Bill Marta for 6 hours of design at €45 an hour, with 21% VAT."
+- "Who hasn't paid me?"
+- "Issue the Marta draft. I checked the totals."
+
+Limits:
+- Confirm before issuing or sending.
+- Company legal and tax details, numbering series, logo, PDF branding and IBAN stay in the web app.
+- Recording a customer payment on a sales invoice is not a live bot command. The bot can report payment status.
+- No VAT returns and no country tax filing.
+
+## Quotes and proposals
+What the bot can do:
+- Create and update a sales opportunity for a proposal, with VAT on the lines.
+- List opportunities, move stage, mark won or lost, and reopen a closed one after a note.
+- Convert a won opportunity into a draft invoice after a preview.
+
+Example requests:
+- "Track a proposal for Acme: homepage redesign, €1,800 plus VAT."
+- "Mark the Acme redesign as won and draft the invoice."
+
+Limits:
+- Formal quote PDFs live in the web app.
+- The bot does not email a quote acceptance link.
+
+## Expenses, suppliers and purchases
+What the bot can do:
+- List expense categories, create an expense, and list expenses.
+- Create, list and update suppliers.
+- Create, list, get and edit purchase invoices, including marking one paid.
+- Create, list, get, edit and move a purchase order after a preview.
+
+Example requests:
+- "Log a €38.60 train ticket for the Acme workshop."
+- "Add the Oak & Pine timber invoice for €246.80, due Friday."
+
+Limits:
+- An expense saves when the owner asks, so confirm the amount first.
+- A purchase invoice or order waits for a preview and a yes.
+
+## Customers and CRM
+What the bot can do:
+- Create, list, get, update and summarise customers.
+- Create, list and update contacts.
+- Create, list, update, qualify, disqualify and convert leads.
+- Log calls and meetings, add comments, and read the CRM dashboard and action queue.
+
+Example requests:
+- "Add Lena Vogel as a client. She runs a bakery in Leeds."
+- "Give me a quick summary of Marta Ruiz."
+
+Limits:
+- A new client saves when the owner asks. Confirm the name first.
+- Do not invent phone numbers, tax IDs or email addresses.
+
+## Projects
+What the bot can do:
+- Create, list, update and delete a project after confirmation.
+- Create, list and update tasks, including marking progress.
+
+Example requests:
+- "Open a project for the Acme homepage, deadline 28 April."
+- "What's due this week?"
+
+## Time tracking
+What the bot can do:
+- Start and stop the timer, check whether the owner is clocked in, list clock-ins, add a missed clock-in, and correct one.
+- If the timer needs a work schedule, list the schedule catalogue and assign one after a preview.
+
+Example requests:
+- "Start tracking the Nórdico job."
+- "How many hours did I work this week?"
+
+## Booking calendars and appointments
+What the bot can do:
+- List appointments, open one appointment, show free slots on a named calendar, book an appointment, and approve, decline, cancel or delete after a preview.
+
+Example requests:
+- "Who am I seeing today?"
+- "Is Friday afternoon free on the intro-call calendar?"
+- "Book a site visit with García on Thursday at 9."
+
+Limits:
+- Creating booking calendars and changing availability stay in the web app.
+- A new booking saves as confirmed. Check guest, date and time first.
+- Approving, declining or cancelling waits for the owner's yes.
+
+## Documents
+What the bot can do:
+- List document categories.
+- File a PDF or image the owner attached in the chat.
+
+Example requests:
+- "What document categories do I have?"
+- "File this PDF under Contracts."
+
+Limits:
+- Filing works only when the chat can pass the attached file. The CLI cannot upload a local file.
+- Finding or downloading a filed document is not a live bot command.
+
+## Catalogue
+What the bot can do:
+- List, create and update catalogue items for products and services.
+
+## Always
+- Confirm before issuing an invoice or any irreversible action.
+- Never invent billing details, tax IDs, VAT rates, invoice numbers or bank details.
+- Say plainly when a step needs the web app.
+
+Powered by TalentoHQ

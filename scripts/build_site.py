@@ -16,6 +16,7 @@ from content_fr import GUIDE as GUIDE_FR
 from content_fr import MODULES as MODULES_FR
 from content_it import GUIDE as GUIDE_IT
 from content_it import MODULES as MODULES_IT
+from seo import HOME, faq_html, json_ld
 from site_chrome import (
     LANGS,
     MODULE_NAV,
@@ -127,7 +128,7 @@ def render_module(lang: str, slug: str) -> str:
     )
     points = "".join(f"<li>{escape(p)}</li>" for p in data["control_points"])
     name = MODULE_NAV[lang][slug][0]
-    return f"""{head(lang, slug, data["title"], data["description"])}
+    return f"""{head(lang, slug, data["title"], data["description"], json_ld=json_ld(lang, slug))}
 <body>
 {header(lang, slug)}
 <main id="main">
@@ -214,6 +215,8 @@ def render_module(lang: str, slug: str) -> str:
     </div>
   </section>
 
+{faq_html(lang)}
+
   <section class="mod-cta">
     <div class="wrap">
       <div class="final-card">
@@ -271,7 +274,7 @@ def render_guide(lang: str) -> str:
           <div class="ask-list">{"".join(items)}</div>
         </article>"""
         )
-    return f"""{head(lang, "guide", data["title"], data["description"])}
+    return f"""{head(lang, "guide", data["title"], data["description"], json_ld=json_ld(lang, "guide"))}
 <body>
 {header(lang, "guide")}
 <main id="main">
@@ -329,6 +332,8 @@ def render_guide(lang: str) -> str:
     </div>
   </section>
 
+{faq_html(lang)}
+
   <section class="mod-cta">
     <div class="wrap">
       <div class="final-card">
@@ -378,12 +383,180 @@ def replace_chrome(html: str, lang: str, slug: str = "", store: bool = False, ho
     return html
 
 
+HOME_CARD_FIXES = {
+    "en": [
+        (
+            "Draft, preview and issue. Record a payment, get the PDF, and see who still owes you.",
+            "Draft with VAT on each line, preview the totals, and issue only after you confirm. See who still owes you.",
+        ),
+        ("Marta paid 200 of INV-0046", "Who hasn't paid me?"),
+        (
+            "Draft a quote, send the client a link to accept it, and turn a yes into a draft invoice.",
+            "Track the proposal as a deal. When they say yes, turn it into a draft invoice. The formal quote PDF stays in the web app.",
+        ),
+        ("Make a €1,800 quote for Acme", "Mark the Acme redesign as won."),
+        (
+            "See the diary, share a booking link, find a free time, and book a visit.",
+            "See who is booked, find a free time, and book a visit on a calendar already set up.",
+        ),
+        (
+            "Find a filed document, list categories, and file a PDF when your chat can attach it.",
+            "List document categories, and file a PDF or photo when your chat can attach it.",
+        ),
+    ],
+    "es": [
+        (
+            "Borrador, vista previa y emisión. Registra un cobro, pide el PDF y mira quién te debe.",
+            "Borrador con IVA en cada línea, vista previa y emisión solo cuando confirmas. Mira quién te debe.",
+        ),
+        ("Marta ha pagado 200 de la INV-0046", "¿Quién no me ha pagado?"),
+        (
+            "Prepara un presupuesto, envía al cliente un enlace para aceptarlo y convierte un sí en borrador de factura.",
+            "Sigue la propuesta como un trabajo. Cuando digan que sí, pásalo a borrador de factura. El PDF formal se hace en la web.",
+        ),
+        ("Haz un presupuesto de 1.800 € para Acme", "Marca el rediseño de Acme como ganado."),
+        (
+            "Mira la agenda, comparte un enlace de reserva, encuentra un hueco y reserva una visita.",
+            "Mira quién viene, encuentra un hueco y reserva una visita en un calendario ya creado.",
+        ),
+        (
+            "Busca un documento archivado, consulta las categorías y archiva un PDF cuando tu chat pueda adjuntarlo.",
+            "Consulta las categorías y archiva un PDF o una foto cuando tu chat pueda adjuntarlo.",
+        ),
+    ],
+    "de": [
+        (
+            "Entwerfen, prüfen und ausstellen. Eine Zahlung erfassen, das PDF holen und sehen, wer noch schuldet.",
+            "Mit MwSt. auf jeder Zeile entwerfen, Summen prüfen und erst nach Ihrer Bestätigung ausstellen. Sehen, wer noch schuldet.",
+        ),
+        ("Marta hat 200 von INV-0046 bezahlt", "Wer hat noch nicht bezahlt?"),
+        (
+            "Ein Angebot entwerfen, dem Kunden einen Link zum Annehmen schicken und aus einem Ja einen Rechnungsentwurf machen.",
+            "Das Angebot als Auftrag führen. Nach einem Ja wird daraus ein Rechnungsentwurf. Das formelle Angebots-PDF bleibt in der Web-App.",
+        ),
+        ("Ein Angebot über 1.800 € für Acme machen", "Den Acme-Auftrag als gewonnen markieren."),
+        (
+            "Den Kalender sehen, einen Buchungslink teilen, eine freie Zeit finden und einen Besuch buchen.",
+            "Sehen, wer gebucht ist, eine freie Zeit finden und einen Besuch in einem bestehenden Kalender buchen.",
+        ),
+        (
+            "Ein abgelegtes Dokument finden, Kategorien auflisten und ein PDF ablegen, wenn Ihr Chat es anhängen kann.",
+            "Kategorien auflisten und ein PDF oder Foto ablegen, wenn Ihr Chat es anhängen kann.",
+        ),
+    ],
+    "fr": [
+        (
+            "Brouillon, aperçu et émission. Enregistrez un paiement, obtenez le PDF et voyez qui vous doit encore.",
+            "Brouillon avec la TVA sur chaque ligne, aperçu, et émission seulement après votre accord. Voyez qui vous doit encore.",
+        ),
+        ("Marta a payé 200 sur INV-0046", "Qui ne m’a pas payé ?"),
+        (
+            "Préparez un devis, envoyez au client un lien pour l’accepter et transformez un oui en brouillon de facture.",
+            "Suivez la proposition comme une affaire. Après un oui, passez-la en brouillon de facture. Le PDF formel reste dans l’appli web.",
+        ),
+        ("Faites un devis de 1 800 € pour Acme", "Marquez l’affaire Acme comme gagnée."),
+        (
+            "Consultez l’agenda, partagez un lien de réservation, trouvez un créneau et réservez une visite.",
+            "Voyez qui est prévu, trouvez un créneau et réservez une visite sur un agenda déjà créé.",
+        ),
+        (
+            "Retrouvez un document classé, listez les catégories et classez un PDF quand votre chat peut le joindre.",
+            "Listez les catégories et classez un PDF ou une photo quand votre chat peut le joindre.",
+        ),
+    ],
+    "it": [
+        (
+            "Bozza, anteprima ed emissione. Registra un pagamento, prendi il PDF e vedi chi ti deve ancora.",
+            "Bozza con IVA su ogni riga, anteprima ed emissione solo dopo la tua conferma. Vedi chi ti deve ancora.",
+        ),
+        ("Marta ha pagato 200 di INV-0046", "Chi non mi ha pagato?"),
+        (
+            "Prepara un preventivo, invia al cliente un link per accettarlo e trasforma un sì in bozza di fattura.",
+            "Segui la proposta come un lavoro. Dopo un sì, trasformala in bozza di fattura. Il PDF formale resta nell’app web.",
+        ),
+        ("Fai un preventivo da 1.800 € per Acme", "Segna il lavoro Acme come vinto."),
+        (
+            "Guarda l’agenda, condividi un link di prenotazione, trova un orario libero e prenota una visita.",
+            "Guarda chi è in agenda, trova un orario libero e prenota una visita su un calendario già creato.",
+        ),
+        (
+            "Trova un documento archiviato, elenca le categorie e archivia un PDF quando la chat può allegarlo.",
+            "Elenca le categorie e archivia un PDF o una foto quando la chat può allegarlo.",
+        ),
+    ],
+}
+
+
+def patch_homepage_seo(html: str, lang: str) -> str:
+    data = HOME[lang]
+    html = re.sub(r"<title>.*?</title>", f"<title>{data['title']}</title>", html, count=1)
+    html = re.sub(
+        r'<meta name="description" content="[^"]*">',
+        f'<meta name="description" content="{data["description"]}">',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'<meta property="og:title" content="[^"]*">',
+        f'<meta property="og:title" content="{data["title"]}">',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'<meta property="og:description" content="[^"]*">',
+        f'<meta property="og:description" content="{data["description"]}">',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'<meta name="twitter:title" content="[^"]*">',
+        f'<meta name="twitter:title" content="{data["title"]}">',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'<meta name="twitter:description" content="[^"]*">',
+        f'<meta name="twitter:description" content="{data["description"]}">',
+        html,
+        count=1,
+    )
+    html = re.sub(r"<h1>.*?</h1>", f"<h1>{data['h1']}</h1>", html, count=1)
+    html = re.sub(
+        r'<p class="scope">.*?</p>',
+        f'<p class="scope">{data["scope"]}</p>',
+        html,
+        count=1,
+    )
+    html = re.sub(
+        r'  <section class="faq" id="faq">.*?</section>',
+        faq_html(lang),
+        html,
+        count=1,
+        flags=re.S,
+    )
+    for old, new in HOME_CARD_FIXES[lang]:
+        html = html.replace(old, new)
+    block = json_ld(lang)
+    if 'application/ld+json' in html:
+        html = re.sub(
+            r'<script type="application/ld\+json">.*?</script>',
+            block,
+            html,
+            count=1,
+            flags=re.S,
+        )
+    else:
+        html = html.replace("</head>", block + "\n</head>", 1)
+    return html
+
+
 def patch_homepage(lang: str) -> None:
     path = HOME_FILES[lang]
     html = path.read_text(encoding="utf-8")
     html = replace_chrome(html, lang, home=True)
     html = rewrite_signup_urls(html)
     html = html.replace(OLD_PROMPTS[lang], UI[lang]["prompt"])
+    html = patch_homepage_seo(html, lang)
     # feature cards -> links
     hrefs = [page_url(lang, slug) for slug in FEAT_HREFS]
     parts = html.split('<article class="feat">')
@@ -430,7 +603,23 @@ def patch_store(path: Path) -> None:
         )
         html = html.replace(
             "<li>Ask your bot to add a client, draft an invoice, log an expense, or check unpaid invoices.</li>",
-            "<li>Answer a short interview in your own language. Your bot can read and fill in company details, add a first client or quote, and say plainly when a step still needs the TalentoHQ web app.</li>",
+            "<li>Answer a short interview in your own language. Your bot can add a first client or proposal, and say plainly when a step still needs the TalentoHQ web app.</li>",
+        )
+        html = html.replace(
+            "Your bot can read and fill in company details, add a first client or quote, and say plainly when a step still needs the TalentoHQ web app.",
+            "Your bot can add a first client or proposal, and say plainly when a step still needs the TalentoHQ web app.",
+        )
+        html = html.replace(
+            "A public Glama (or equivalent MCP directory) link will be added here when the listing is live. Until then, use the MCP endpoint and setup guide above.",
+            'See the <a href="https://glama.ai/mcp/connectors/com.agenticbotshq/mcp">AgenticBotsHQ listing on Glama</a>.',
+        )
+        html = html.replace(
+            "CRM, sales invoicing, payments, invoice PDFs, quotes, expenses and purchases, projects and tasks, booking calendars and appointments, documents, time tracking, and a monthly business summary. Creating a booking calendar, changing availability, the company street address, the logo, default VAT and modules still need the TalentoHQ web app. Receipts and documents need the chat to pass the attached file. The CLI cannot upload files. HR modules are switched off. Accounting reports are not included in v1. Supported currencies: EUR, USD, GBP.",
+            "Invoicing with VAT on each line, proposals tracked as deals, expenses and purchases, clients, projects, appointments, documents and time tracking. Company legal and tax details, numbering, logo, PDF branding, IBAN, creating a booking calendar, formal quote PDFs and billing stay in the web app. Documents need the chat to pass the attached file. The CLI cannot upload files. There are no formal accounting reports. Supported currencies: EUR, USD, GBP.",
+        )
+        html = html.replace(
+            "Draft invoices and quotes show exact totals before saving. Issuing an invoice or emailing a quote acceptance link requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.",
+            "Draft invoices show exact totals before saving. Issuing an invoice requires your explicit confirmation. Some records, such as a new client or a booked appointment, save immediately, so the bot should confirm the details first. The bot must never invent missing billing details.",
         )
         if UI["en"]["prompt_hint"] not in html:
             html = html.replace(
@@ -472,7 +661,7 @@ def write_sitemap() -> None:
     for slug in list(MODULES) + ["guide"]:
         for lang in LANGS:
             urls.append(block(abs_url(lang, slug), slug, True))
-    for extra in ("setup/", "setup.md", "llms.txt", "privacy/", "terms/", "support/", "security/"):
+    for extra in ("setup/", "setup.md", "llms.txt", "llms-full.txt", "privacy/", "terms/", "support/", "security/"):
         urls.append(f"  <url><loc>{ORIGIN}/{extra}</loc></url>")
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -484,6 +673,9 @@ def write_sitemap() -> None:
     (PUBLIC / "sitemap.xml").write_text(xml, encoding="utf-8")
 
 
+ANSWER_FIRST = """AgenticBotsHQ is invoicing, proposals and quotes, payment status, expenses, supplier and purchase invoices, customers, CRM, projects, time tracking, booking calendars and documents for freelancers and micro businesses (under 10 people). It is built for Europe: VAT on invoice lines, euro pricing, and a site in English, Spanish, German, French and Italian. It is usable worldwide, with invoices in EUR, USD or GBP. The owner runs it by talking to their own AI bot. Powered by TalentoHQ."""
+
+
 def write_llms() -> None:
     module_lines = []
     for slug in MODULES:
@@ -493,21 +685,56 @@ def write_llms() -> None:
     guide_lines = "\n".join(f"- [{lang.upper()}]({abs_url(lang, 'guide')})" for lang in LANGS)
     text = f"""# AgenticBotsHQ
 
-> CRM, invoicing, expenses, quotes, projects, booking calendars, documents, and time tracking — managed by your own AI bot in any language. Powered by TalentoHQ.
+> {ANSWER_FIRST}
+
+## What it is
+{ANSWER_FIRST}
+
+This is invoicing, expenses and bookkeeping basics. It does not produce formal accounting reports.
+
+## What your bot can do
+- Draft a sales invoice with VAT on each line, show the totals, edit the draft, and issue it only after the owner confirms. Example: "Bill Marta for 6 hours of design at €45 an hour, VAT 21%."
+- List invoices and open one to see whether it is paid, partly paid, or still open. Example: "Who hasn't paid me?"
+- Reopen a sent invoice back to draft when the owner asks and confirms, if the invoice can still be reopened.
+- Track a proposal as a deal, update the lines, mark it won or lost, and turn a won deal into a draft invoice. Example: "Mark the Acme redesign as won, then draft the invoice."
+- Add and update clients, contacts, leads, suppliers, expenses, purchase invoices and purchase orders. Example: "Log a €38.60 train ticket" or "Add the Oak & Pine supplier bill."
+- Keep projects and tasks, list appointments, check free slots, book a visit, and approve or cancel after a yes.
+- File a PDF or photo the owner attached in chat, list document categories, and clock time in and out.
+
+## Limits
+- Web app only: company legal and tax details, invoice numbering series, logo, PDF branding and IBAN, creating booking calendars, and subscription billing.
+- Formal quote PDFs live in the web app. The bot tracks proposals as opportunities and converts won ones to draft invoices.
+- The bot can see payment status. Recording a customer payment on a sales invoice is not a live bot command.
+- No formal accounting reports, no VAT returns, and no country tax filing.
+- The bot confirms before issuing or sending an invoice, and before any irreversible action.
+- Only use tools the live tool list returns. Never invent a command.
+
+## Pricing
+€10/month or €100/year flat. 14-day free trial, no card. Zero AI charges. Bring your own bot.
+
+## Signup
+https://talentohq.com/signup-redirect?locale=<lang>&bundle=agentic-bots
+Use locale en, es, de, fr or it.
+
+## Connection
+- MCP: https://mcp.talentohq.com/mcp with OAuth.
+- CLI: `talento`.
+- Fuller capability reference: {ORIGIN}/llms-full.txt
+- Setup steps: {ORIGIN}/setup.md
 
 ## Product Summary
-- **Target audience:** Sole traders, freelancers, and micro businesses (<10 people) worldwide who already use an AI bot.
+- **Target audience:** Freelancers and micro businesses (under 10 people), with a special focus on Europe, usable worldwide.
 - **Offer:** 14-day free trial (no credit card), then €10/month or €100/year flat.
-- **Model:** Tools only — bring your own AI bot. €0 AI credits, €0 usage charges, no built-in assistant.
+- **Model:** Tools only. Bring your own AI bot. Zero AI charges, no built-in assistant.
 - **Supported currencies:** EUR, USD, GBP.
-- **Languages:** Site pages ship in EN, ES, DE, FR, and IT; users can talk to their bot in any language worldwide.
-- **v1 scope:** CRM, sales invoicing (draft, issue, payments, PDF links, unpaid lookups), quotes, expenses and purchases, projects and tasks, booking calendars and appointments, documents, time tracking, company settings and a monthly business summary. HR modules are switched off; accounting reports are not in v1.
-- **Safety:** Draft invoices and quotes preview exact totals before saving. Issuing an invoice or emailing a quote acceptance link requires explicit owner confirmation. Many CRM, project, task and expense records save as soon as the owner asks. Creating booking calendars, the company street address, logo, default VAT and modules stay in the TalentoHQ web app.
-- **Onboarding:** Bot-first. Create the account (email, then business name and password of at least 9 characters, then Start free trial, then the 6-digit code), connect, interview the owner in their language, and do the work with verified tools. Say plainly when something still needs the TalentoHQ web app.
+- **Languages:** Site pages ship in EN, ES, DE, FR, and IT. Users can talk to their bot in any language.
+- **Safety:** Draft invoices show exact totals before saving. Issuing an invoice requires the owner's explicit confirmation.
+- **Onboarding:** Bot-first. Create the account (email, then business name and password of at least 9 characters, then Start free trial, then the 6-digit code), connect, interview the owner in their language, and do the work with verified tools.
 - **Attribution:** Powered by TalentoHQ.
 
 ## Automated Setup for Bots
-- [Bot Setup Guide (/setup.md)]({ORIGIN}/setup.md): Canonical English instructions for bot-first onboarding: signup in order (email, business name and password, Start free trial, 6-digit code), MCP or CLI connection, tool discovery, guided interview, company settings, catalogue, quotes, invoices, payments, PDFs, expenses, appointments, documents, time tracking and a monthly summary, plus a web-app checklist for the street address, logo, default VAT, modules, booking calendar setup, file limits, and subscription billing.
+- [Bot Setup Guide (/setup.md)]({ORIGIN}/setup.md): Canonical English instructions for bot-first onboarding.
+- [Full capability reference (/llms-full.txt)]({ORIGIN}/llms-full.txt): Per-module actions, example requests, and limits.
 - [Human setup guide (/setup)]({ORIGIN}/setup/): Setup companion for people.
 
 ## Beginner's Guide
@@ -529,6 +756,9 @@ def write_llms() -> None:
 - [Support]({ORIGIN}/support/)
 - [Security]({ORIGIN}/security/)
 - [MCP discovery]({ORIGIN}/.well-known/mcp/server.json)
+- [AI catalog]({ORIGIN}/.well-known/ai-catalog.json)
+- [Server card]({ORIGIN}/server-card.json)
+- [Glama listing](https://glama.ai/mcp/connectors/com.agenticbotshq/mcp)
 - Square logo SVG: {ORIGIN}/assets/logos/brand.svg
 - Square logo PNG 512×512: {ORIGIN}/assets/logos/brand-512.png
 - Store icon SVG 512×512: {ORIGIN}/assets/icon.svg
@@ -544,6 +774,181 @@ def write_llms() -> None:
 - Italian: https://talentohq.com/signup-redirect?locale=it&bundle=agentic-bots
 """
     (PUBLIC / "llms.txt").write_text(text, encoding="utf-8")
+
+
+def write_llms_full() -> None:
+    text = f"""# AgenticBotsHQ full capability reference
+
+> {ANSWER_FIRST}
+
+This file is for bots and agents. Speak to the owner in their language. Use only tools the live tool list returns.
+
+Pricing: €10/month or €100/year flat. 14-day free trial, no card. Zero AI charges. Bring your own bot.
+Signup: https://talentohq.com/signup-redirect?locale=<lang>&bundle=agentic-bots
+MCP: https://mcp.talentohq.com/mcp (OAuth). CLI: talento.
+Setup: {ORIGIN}/setup.md
+Discovery: {ORIGIN}/.well-known/mcp/server.json
+AI catalog: {ORIGIN}/.well-known/ai-catalog.json
+Server card: {ORIGIN}/server-card.json
+Glama: https://glama.ai/mcp/connectors/com.agenticbotshq/mcp
+
+Say "invoicing, expenses and bookkeeping basics". There are no formal accounting reports.
+
+## Invoicing
+What the bot can do:
+- Create a draft sales invoice with VAT on each line (`tax_percentage`, for example 21, 10 or 4).
+- Show the previewed totals. Do not recompute them.
+- Edit a draft invoice.
+- Issue a draft invoice only after the owner confirms.
+- List invoices and get one invoice, including payment status, taxes and totals.
+- Reopen a sent invoice to draft after confirmation, when that invoice can still be reopened.
+- Prepare a rectification draft when the owner asks to correct an issued invoice.
+
+Example requests:
+- "Bill Marta for 6 hours of design at €45 an hour, with 21% VAT."
+- "Who hasn't paid me?"
+- "Issue the Marta draft. I checked the totals."
+
+Limits:
+- Confirm before issuing or sending.
+- Company legal and tax details, numbering series, logo, PDF branding and IBAN stay in the web app.
+- Recording a customer payment on a sales invoice is not a live bot command. The bot can report payment status.
+- No VAT returns and no country tax filing.
+
+## Quotes and proposals
+What the bot can do:
+- Create and update a sales opportunity for a proposal, with VAT on the lines.
+- List opportunities, move stage, mark won or lost, and reopen a closed one after a note.
+- Convert a won opportunity into a draft invoice after a preview.
+
+Example requests:
+- "Track a proposal for Acme: homepage redesign, €1,800 plus VAT."
+- "Mark the Acme redesign as won and draft the invoice."
+
+Limits:
+- Formal quote PDFs live in the web app.
+- The bot does not email a quote acceptance link.
+
+## Expenses, suppliers and purchases
+What the bot can do:
+- List expense categories, create an expense, and list expenses.
+- Create, list and update suppliers.
+- Create, list, get and edit purchase invoices, including marking one paid.
+- Create, list, get, edit and move a purchase order after a preview.
+
+Example requests:
+- "Log a €38.60 train ticket for the Acme workshop."
+- "Add the Oak & Pine timber invoice for €246.80, due Friday."
+
+Limits:
+- An expense saves when the owner asks, so confirm the amount first.
+- A purchase invoice or order waits for a preview and a yes.
+
+## Customers and CRM
+What the bot can do:
+- Create, list, get, update and summarise customers.
+- Create, list and update contacts.
+- Create, list, update, qualify, disqualify and convert leads.
+- Log calls and meetings, add comments, and read the CRM dashboard and action queue.
+
+Example requests:
+- "Add Lena Vogel as a client. She runs a bakery in Leeds."
+- "Give me a quick summary of Marta Ruiz."
+
+Limits:
+- A new client saves when the owner asks. Confirm the name first.
+- Do not invent phone numbers, tax IDs or email addresses.
+
+## Projects
+What the bot can do:
+- Create, list, update and delete a project after confirmation.
+- Create, list and update tasks, including marking progress.
+
+Example requests:
+- "Open a project for the Acme homepage, deadline 28 April."
+- "What's due this week?"
+
+## Time tracking
+What the bot can do:
+- Start and stop the timer, check whether the owner is clocked in, list clock-ins, add a missed clock-in, and correct one.
+- If the timer needs a work schedule, list the schedule catalogue and assign one after a preview.
+
+Example requests:
+- "Start tracking the Nórdico job."
+- "How many hours did I work this week?"
+
+## Booking calendars and appointments
+What the bot can do:
+- List appointments, open one appointment, show free slots on a named calendar, book an appointment, and approve, decline, cancel or delete after a preview.
+
+Example requests:
+- "Who am I seeing today?"
+- "Is Friday afternoon free on the intro-call calendar?"
+- "Book a site visit with García on Thursday at 9."
+
+Limits:
+- Creating booking calendars and changing availability stay in the web app.
+- A new booking saves as confirmed. Check guest, date and time first.
+- Approving, declining or cancelling waits for the owner's yes.
+
+## Documents
+What the bot can do:
+- List document categories.
+- File a PDF or image the owner attached in the chat.
+
+Example requests:
+- "What document categories do I have?"
+- "File this PDF under Contracts."
+
+Limits:
+- Filing works only when the chat can pass the attached file. The CLI cannot upload a local file.
+- Finding or downloading a filed document is not a live bot command.
+
+## Catalogue
+What the bot can do:
+- List, create and update catalogue items for products and services.
+
+## Always
+- Confirm before issuing an invoice or any irreversible action.
+- Never invent billing details, tax IDs, VAT rates, invoice numbers or bank details.
+- Say plainly when a step needs the web app.
+
+Powered by TalentoHQ
+"""
+    (PUBLIC / "llms-full.txt").write_text(text, encoding="utf-8")
+
+
+def write_robots() -> None:
+    bots = [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "ClaudeBot",
+        "Claude-User",
+        "Claude-SearchBot",
+        "anthropic-ai",
+        "PerplexityBot",
+        "Perplexity-User",
+        "Google-Extended",
+        "Applebot-Extended",
+        "CCBot",
+        "Bytespider",
+        "meta-externalagent",
+        "Amazonbot",
+        "YouBot",
+        "cohere-ai",
+        "Diffbot",
+        "ImagesiftBot",
+        "omgili",
+        "Timpibot",
+    ]
+    blocks = ["User-agent: *", "Allow: /", "Allow: /.well-known/", ""]
+    for bot in bots:
+        blocks.extend([f"User-agent: {bot}", "Allow: /", ""])
+    blocks.append("Sitemap: https://agenticbotshq.com/sitemap.xml")
+    blocks.append("")
+    (PUBLIC / "robots.txt").write_text("\n".join(blocks), encoding="utf-8")
+
 
 
 def update_nginx() -> None:
@@ -609,7 +1014,9 @@ def main() -> None:
             write(path, updated)
     write_sitemap()
     write_llms()
-    print("Generated module pages, guides, chrome, sitemap, and llms.txt")
+    write_llms_full()
+    write_robots()
+    print("Generated module pages, guides, chrome, sitemap, robots, llms.txt, and llms-full.txt")
 
 
 if __name__ == "__main__":

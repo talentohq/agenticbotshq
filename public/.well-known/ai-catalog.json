@@ -1,0 +1,16 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "AgenticBotsHQ",
+    "identifier": "https://agenticbotshq.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:agenticbotshq.com:mcp:agenticbotshq",
+      "type": "application/mcp-server-card+json",
+      "displayName": "AgenticBotsHQ",
+      "description": "Invoicing for European freelancers and micro businesses: invoices with VAT, expenses, and quotes",
+      "url": "https://agenticbotshq.com/server-card.json"
+    }
+  ]
+}
